@@ -1,0 +1,3570 @@
+{
+    "_meta": {
+        "hash": {
+            "sha256": "011941a2465a7a068142de2255a4eb8486d3bb33311ece45d12ec9195b8b7ed0"
+        },
+        "pipfile-spec": 6,
+        "requires": {
+            "python_version": "3.9"
+        },
+        "sources": [
+            {
+                "name": "pypi",
+                "url": "https://pypi.org/simple",
+                "verify_ssl": true
+            }
+        ]
+    },
+    "default": {
+        "setuptools": {
+            "hashes": [
+                "sha256:16ccf598aab3b506593c17378473978908a2734d7336755a8769b480906bec1c",
+                "sha256:b440ee5f7e607bb8c9de15259dba2583dd41a38879a7abc1d43a71c59524da48"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==67.2.0"
+        },
+        "wheel": {
+            "hashes": [
+                "sha256:965f5259b566725405b05e7cf774052044b1ed30119b5d586b2703aafe8719ac",
+                "sha256:b60533f3f5d530e971d6737ca6d58681ee434818fab630c83a734bb10c083ce8"
+            ],
+            "index": "pypi",
+            "version": "==0.38.4"
+        }
+    },
+    "develop": {
+        "aenum": {
+            "hashes": [
+                "sha256:12ae89967f2e25c0ce28c293955d643f891603488bc3d9946158ba2b35203638",
+                "sha256:525b4870a27d0b471c265bda692bc657f1e0dd7597ad4186d072c59f9db666f6",
+                "sha256:aed2c273547ae72a0d5ee869719c02a643da16bf507c80958faadc7e038e3f73"
+            ],
+            "version": "==3.1.11"
+        },
+        "aiohttp": {
+            "hashes": [
+                "sha256:01d7bdb774a9acc838e6b8f1d114f45303841b89b95984cbb7d80ea41172a9e3",
+                "sha256:03a6d5349c9ee8f79ab3ff3694d6ce1cfc3ced1c9d36200cb8f08ba06bd3b782",
+                "sha256:04d48b8ce6ab3cf2097b1855e1505181bdd05586ca275f2505514a6e274e8e75",
+                "sha256:0770e2806a30e744b4e21c9d73b7bee18a1cfa3c47991ee2e5a65b887c49d5cf",
+                "sha256:07b05cd3305e8a73112103c834e91cd27ce5b4bd07850c4b4dbd1877d3f45be7",
+                "sha256:086f92daf51a032d062ec5f58af5ca6a44d082c35299c96376a41cbb33034675",
+                "sha256:099ebd2c37ac74cce10a3527d2b49af80243e2a4fa39e7bce41617fbc35fa3c1",
+                "sha256:0c7ebbbde809ff4e970824b2b6cb7e4222be6b95a296e46c03cf050878fc1785",
+                "sha256:102e487eeb82afac440581e5d7f8f44560b36cf0bdd11abc51a46c1cd88914d4",
+                "sha256:11691cf4dc5b94236ccc609b70fec991234e7ef8d4c02dd0c9668d1e486f5abf",
+                "sha256:11a67c0d562e07067c4e86bffc1553f2cf5b664d6111c894671b2b8712f3aba5",
+                "sha256:12de6add4038df8f72fac606dff775791a60f113a725c960f2bab01d8b8e6b15",
+                "sha256:13487abd2f761d4be7c8ff9080de2671e53fff69711d46de703c310c4c9317ca",
+                "sha256:15b09b06dae900777833fe7fc4b4aa426556ce95847a3e8d7548e2d19e34edb8",
+                "sha256:1c182cb873bc91b411e184dab7a2b664d4fea2743df0e4d57402f7f3fa644bac",
+                "sha256:1ed0b6477896559f17b9eaeb6d38e07f7f9ffe40b9f0f9627ae8b9926ae260a8",
+                "sha256:28d490af82bc6b7ce53ff31337a18a10498303fe66f701ab65ef27e143c3b0ef",
+                "sha256:2e5d962cf7e1d426aa0e528a7e198658cdc8aa4fe87f781d039ad75dcd52c516",
+                "sha256:2ed076098b171573161eb146afcb9129b5ff63308960aeca4b676d9d3c35e700",
+                "sha256:2f2f69dca064926e79997f45b2f34e202b320fd3782f17a91941f7eb85502ee2",
+                "sha256:31560d268ff62143e92423ef183680b9829b1b482c011713ae941997921eebc8",
+                "sha256:31d1e1c0dbf19ebccbfd62eff461518dcb1e307b195e93bba60c965a4dcf1ba0",
+                "sha256:37951ad2f4a6df6506750a23f7cbabad24c73c65f23f72e95897bb2cecbae676",
+                "sha256:3af642b43ce56c24d063325dd2cf20ee012d2b9ba4c3c008755a301aaea720ad",
+                "sha256:44db35a9e15d6fe5c40d74952e803b1d96e964f683b5a78c3cc64eb177878155",
+                "sha256:473d93d4450880fe278696549f2e7aed8cd23708c3c1997981464475f32137db",
+                "sha256:477c3ea0ba410b2b56b7efb072c36fa91b1e6fc331761798fa3f28bb224830dd",
+                "sha256:4a4a4e30bf1edcad13fb0804300557aedd07a92cabc74382fdd0ba6ca2661091",
+                "sha256:4aed991a28ea3ce320dc8ce655875e1e00a11bdd29fe9444dd4f88c30d558602",
+                "sha256:51467000f3647d519272392f484126aa716f747859794ac9924a7aafa86cd411",
+                "sha256:55c3d1072704d27401c92339144d199d9de7b52627f724a949fc7d5fc56d8b93",
+                "sha256:589c72667a5febd36f1315aa6e5f56dd4aa4862df295cb51c769d16142ddd7cd",
+                "sha256:5bfde62d1d2641a1f5173b8c8c2d96ceb4854f54a44c23102e2ccc7e02f003ec",
+                "sha256:5c23b1ad869653bc818e972b7a3a79852d0e494e9ab7e1a701a3decc49c20d51",
+                "sha256:61bfc23df345d8c9716d03717c2ed5e27374e0fe6f659ea64edcd27b4b044cf7",
+                "sha256:6ae828d3a003f03ae31915c31fa684b9890ea44c9c989056fea96e3d12a9fa17",
+                "sha256:6c7cefb4b0640703eb1069835c02486669312bf2f12b48a748e0a7756d0de33d",
+                "sha256:6d69f36d445c45cda7b3b26afef2fc34ef5ac0cdc75584a87ef307ee3c8c6d00",
+                "sha256:6f0d5f33feb5f69ddd57a4a4bd3d56c719a141080b445cbf18f238973c5c9923",
+                "sha256:6f8b01295e26c68b3a1b90efb7a89029110d3a4139270b24fda961893216c440",
+                "sha256:713ac174a629d39b7c6a3aa757b337599798da4c1157114a314e4e391cd28e32",
+                "sha256:718626a174e7e467f0558954f94af117b7d4695d48eb980146016afa4b580b2e",
+                "sha256:7187a76598bdb895af0adbd2fb7474d7f6025d170bc0a1130242da817ce9e7d1",
+                "sha256:71927042ed6365a09a98a6377501af5c9f0a4d38083652bcd2281a06a5976724",
+                "sha256:7d08744e9bae2ca9c382581f7dce1273fe3c9bae94ff572c3626e8da5b193c6a",
+                "sha256:7dadf3c307b31e0e61689cbf9e06be7a867c563d5a63ce9dca578f956609abf8",
+                "sha256:81e3d8c34c623ca4e36c46524a3530e99c0bc95ed068fd6e9b55cb721d408fb2",
+                "sha256:844a9b460871ee0a0b0b68a64890dae9c415e513db0f4a7e3cab41a0f2fedf33",
+                "sha256:8b7ef7cbd4fec9a1e811a5de813311ed4f7ac7d93e0fda233c9b3e1428f7dd7b",
+                "sha256:97ef77eb6b044134c0b3a96e16abcb05ecce892965a2124c566af0fd60f717e2",
+                "sha256:99b5eeae8e019e7aad8af8bb314fb908dd2e028b3cdaad87ec05095394cce632",
+                "sha256:a25fa703a527158aaf10dafd956f7d42ac6d30ec80e9a70846253dd13e2f067b",
+                "sha256:a2f635ce61a89c5732537a7896b6319a8fcfa23ba09bec36e1b1ac0ab31270d2",
+                "sha256:a79004bb58748f31ae1cbe9fa891054baaa46fb106c2dc7af9f8e3304dc30316",
+                "sha256:a996d01ca39b8dfe77440f3cd600825d05841088fd6bc0144cc6c2ec14cc5f74",
+                "sha256:b0e20cddbd676ab8a64c774fefa0ad787cc506afd844de95da56060348021e96",
+                "sha256:b6613280ccedf24354406caf785db748bebbddcf31408b20c0b48cb86af76866",
+                "sha256:b9d00268fcb9f66fbcc7cd9fe423741d90c75ee029a1d15c09b22d23253c0a44",
+                "sha256:bb01ba6b0d3f6c68b89fce7305080145d4877ad3acaed424bae4d4ee75faa950",
+                "sha256:c2aef4703f1f2ddc6df17519885dbfa3514929149d3ff900b73f45998f2532fa",
+                "sha256:c34dc4958b232ef6188c4318cb7b2c2d80521c9a56c52449f8f93ab7bc2a8a1c",
+                "sha256:c3630c3ef435c0a7c549ba170a0633a56e92629aeed0e707fec832dee313fb7a",
+                "sha256:c3d6a4d0619e09dcd61021debf7059955c2004fa29f48788a3dfaf9c9901a7cd",
+                "sha256:d15367ce87c8e9e09b0f989bfd72dc641bcd04ba091c68cd305312d00962addd",
+                "sha256:d2f9b69293c33aaa53d923032fe227feac867f81682f002ce33ffae978f0a9a9",
+                "sha256:e999f2d0e12eea01caeecb17b653f3713d758f6dcc770417cf29ef08d3931421",
+                "sha256:ea302f34477fda3f85560a06d9ebdc7fa41e82420e892fc50b577e35fc6a50b2",
+                "sha256:eaba923151d9deea315be1f3e2b31cc39a6d1d2f682f942905951f4e40200922",
+                "sha256:ef9612483cb35171d51d9173647eed5d0069eaa2ee812793a75373447d487aa4",
+                "sha256:f5315a2eb0239185af1bddb1abf472d877fede3cc8d143c6cddad37678293237",
+                "sha256:fa0ffcace9b3aa34d205d8130f7873fcfefcb6a4dd3dd705b0dab69af6712642",
+                "sha256:fc5471e1a54de15ef71c1bc6ebe80d4dc681ea600e68bfd1cbce40427f0b7578"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==3.8.1"
+        },
+        "aiosignal": {
+            "hashes": [
+                "sha256:54cd96e15e1649b75d6c87526a6ff0b6c1b0dd3459f43d9ca11d48c339b68cfc",
+                "sha256:f8376fb07dd1e86a584e4fcdec80b36b7f81aac666ebc724e2c090300dd83b17"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.3.1"
+        },
+        "asn1crypto": {
+            "hashes": [
+                "sha256:13ae38502be632115abf8a24cbe5f4da52e3b5231990aff31123c805306ccb9c",
+                "sha256:db4e40728b728508912cbb3d44f19ce188f218e9eba635821bb4b68564f8fd67"
+            ],
+            "version": "==1.5.1"
+        },
+        "async-timeout": {
+            "hashes": [
+                "sha256:2163e1640ddb52b7a8c80d0a67a08587e5d245cc9c553a74a847056bc2976b15",
+                "sha256:8ca1e4fcf50d07413d66d1a5e416e42cfdf5851c981d679a09851a6853383b3c"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==4.0.2"
+        },
+        "attrs": {
+            "hashes": [
+                "sha256:29e95c7f6778868dbd49170f98f8818f78f3dc5e0e37c0b1f474e3561b240836",
+                "sha256:c9227bfc2f01993c03f68db37d1d15c9690188323c067c641f1a35ca58185f99"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==22.2.0"
+        },
+        "aws-lambda-powertools": {
+            "hashes": [
+                "sha256:17228143e87161ee77bf334d16ef63beb77b2495b94b738ccb8583c4deb62cff",
+                "sha256:ee03973e4866a333da703cbead9a7f31173be372db9efb9e0d89be2c7dad6247"
+            ],
+            "index": "pypi",
+            "version": "==1.31.1"
+        },
+        "aws-xray-sdk": {
+            "hashes": [
+                "sha256:693fa3a4c790e131fe1e20814ede415a9eeeab5c3b7c868686d3e3c696b8524d",
+                "sha256:78835fc841f03e550858f18a9973eab8618f47f22d2f59edf130578fa545a867"
+            ],
+            "version": "==2.11.0"
+        },
+        "awswrangler": {
+            "hashes": [
+                "sha256:c130d451659a5539266374198643c214efd056b64d376e0ee399a69292887c44",
+                "sha256:e8806dce7b42140feb0317a19318dbf55a3a8011e73b7f3815833761b029af79"
+            ],
+            "index": "pypi",
+            "version": "==2.17.0"
+        },
+        "backoff": {
+            "hashes": [
+                "sha256:03f829f5bb1923180821643f8753b0502c3b682293992485b0eef2807afa5cba",
+                "sha256:63579f9a0628e06278f7e47b7d7d5b6ce20dc65c5e96a6f3ca99a6adca0396e8"
+            ],
+            "markers": "python_version >= '3.7' and python_version < '4.0'",
+            "version": "==2.2.1"
+        },
+        "beautifulsoup4": {
+            "hashes": [
+                "sha256:0e79446b10b3ecb499c1556f7e228a53e64a2bfcebd455f370d8927cb5b59e39",
+                "sha256:bc4bdda6717de5a2987436fb8d72f45dc90dd856bdfd512a1314ce90349a0106"
+            ],
+            "markers": "python_full_version >= '3.6.0'",
+            "version": "==4.11.2"
+        },
+        "boto3": {
+            "hashes": [
+                "sha256:6b8899542cff82becceb3498a2240bf77c96def0515b0a31f7f6a9d5b92e7a3d",
+                "sha256:748c055214c629744c34c7f94bfa888733dfac0b92e1daef9c243e1391ea4f53"
+            ],
+            "index": "pypi",
+            "version": "==1.24.96"
+        },
+        "boto3-stubs": {
+            "extras": [
+                "all"
+            ],
+            "hashes": [
+                "sha256:2a4a24d4a0fdc47d4dc2dcf1c245d378ba79b570be9a8a7dd30217ddf774ac9a",
+                "sha256:8fd7c48fcc54c75a2579565275fee2ee763cb9f862f0edfce896104d0aa9d954"
+            ],
+            "index": "pypi",
+            "version": "==1.24.96"
+        },
+        "botocore": {
+            "hashes": [
+                "sha256:e41a81a18511f2f9181b2a9ab302a55c0effecccbef846c55aad0c47bfdbefb9",
+                "sha256:fc0a13ef6042e890e361cf408759230f8574409bb51f81740d2e5d8ad5d1fbea"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.27.96"
+        },
+        "botocore-stubs": {
+            "hashes": [
+                "sha256:05696ecab532fea49b477beea17583ffae865f309862ec5c2843d2fd9b2f00c9",
+                "sha256:a549d151a2fc9728301a6ec5ca1238cd72bbc37645ae64fb4b4dbe47249ed0ea"
+            ],
+            "markers": "python_version >= '3.7' and python_version < '4.0'",
+            "version": "==1.29.89"
+        },
+        "certifi": {
+            "hashes": [
+                "sha256:35824b4c3a97115964b408844d64aa14db1cc518f6562e8d7261699d1350a9e3",
+                "sha256:4ad3232f5e926d6718ec31cfc1fcadfde020920e278684144551c91769c7bc18"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==2022.12.7"
+        },
+        "cffi": {
+            "hashes": [
+                "sha256:00a9ed42e88df81ffae7a8ab6d9356b371399b91dbdf0c3cb1e84c03a13aceb5",
+                "sha256:03425bdae262c76aad70202debd780501fabeaca237cdfddc008987c0e0f59ef",
+                "sha256:04ed324bda3cda42b9b695d51bb7d54b680b9719cfab04227cdd1e04e5de3104",
+                "sha256:0e2642fe3142e4cc4af0799748233ad6da94c62a8bec3a6648bf8ee68b1c7426",
+                "sha256:173379135477dc8cac4bc58f45db08ab45d228b3363adb7af79436135d028405",
+                "sha256:198caafb44239b60e252492445da556afafc7d1e3ab7a1fb3f0584ef6d742375",
+                "sha256:1e74c6b51a9ed6589199c787bf5f9875612ca4a8a0785fb2d4a84429badaf22a",
+                "sha256:2012c72d854c2d03e45d06ae57f40d78e5770d252f195b93f581acf3ba44496e",
+                "sha256:21157295583fe8943475029ed5abdcf71eb3911894724e360acff1d61c1d54bc",
+                "sha256:2470043b93ff09bf8fb1d46d1cb756ce6132c54826661a32d4e4d132e1977adf",
+                "sha256:285d29981935eb726a4399badae8f0ffdff4f5050eaa6d0cfc3f64b857b77185",
+                "sha256:30d78fbc8ebf9c92c9b7823ee18eb92f2e6ef79b45ac84db507f52fbe3ec4497",
+                "sha256:320dab6e7cb2eacdf0e658569d2575c4dad258c0fcc794f46215e1e39f90f2c3",
+                "sha256:33ab79603146aace82c2427da5ca6e58f2b3f2fb5da893ceac0c42218a40be35",
+                "sha256:3548db281cd7d2561c9ad9984681c95f7b0e38881201e157833a2342c30d5e8c",
+                "sha256:3799aecf2e17cf585d977b780ce79ff0dc9b78d799fc694221ce814c2c19db83",
+                "sha256:39d39875251ca8f612b6f33e6b1195af86d1b3e60086068be9cc053aa4376e21",
+                "sha256:3b926aa83d1edb5aa5b427b4053dc420ec295a08e40911296b9eb1b6170f6cca",
+                "sha256:3bcde07039e586f91b45c88f8583ea7cf7a0770df3a1649627bf598332cb6984",
+                "sha256:3d08afd128ddaa624a48cf2b859afef385b720bb4b43df214f85616922e6a5ac",
+                "sha256:3eb6971dcff08619f8d91607cfc726518b6fa2a9eba42856be181c6d0d9515fd",
+                "sha256:40f4774f5a9d4f5e344f31a32b5096977b5d48560c5592e2f3d2c4374bd543ee",
+                "sha256:4289fc34b2f5316fbb762d75362931e351941fa95fa18789191b33fc4cf9504a",
+                "sha256:470c103ae716238bbe698d67ad020e1db9d9dba34fa5a899b5e21577e6d52ed2",
+                "sha256:4f2c9f67e9821cad2e5f480bc8d83b8742896f1242dba247911072d4fa94c192",
+                "sha256:50a74364d85fd319352182ef59c5c790484a336f6db772c1a9231f1c3ed0cbd7",
+                "sha256:54a2db7b78338edd780e7ef7f9f6c442500fb0d41a5a4ea24fff1c929d5af585",
+                "sha256:5635bd9cb9731e6d4a1132a498dd34f764034a8ce60cef4f5319c0541159392f",
+                "sha256:59c0b02d0a6c384d453fece7566d1c7e6b7bae4fc5874ef2ef46d56776d61c9e",
+                "sha256:5d598b938678ebf3c67377cdd45e09d431369c3b1a5b331058c338e201f12b27",
+                "sha256:5df2768244d19ab7f60546d0c7c63ce1581f7af8b5de3eb3004b9b6fc8a9f84b",
+                "sha256:5ef34d190326c3b1f822a5b7a45f6c4535e2f47ed06fec77d3d799c450b2651e",
+                "sha256:6975a3fac6bc83c4a65c9f9fcab9e47019a11d3d2cf7f3c0d03431bf145a941e",
+                "sha256:6c9a799e985904922a4d207a94eae35c78ebae90e128f0c4e521ce339396be9d",
+                "sha256:70df4e3b545a17496c9b3f41f5115e69a4f2e77e94e1d2a8e1070bc0c38c8a3c",
+                "sha256:7473e861101c9e72452f9bf8acb984947aa1661a7704553a9f6e4baa5ba64415",
+                "sha256:8102eaf27e1e448db915d08afa8b41d6c7ca7a04b7d73af6514df10a3e74bd82",
+                "sha256:87c450779d0914f2861b8526e035c5e6da0a3199d8f1add1a665e1cbc6fc6d02",
+                "sha256:8b7ee99e510d7b66cdb6c593f21c043c248537a32e0bedf02e01e9553a172314",
+                "sha256:91fc98adde3d7881af9b59ed0294046f3806221863722ba7d8d120c575314325",
+                "sha256:94411f22c3985acaec6f83c6df553f2dbe17b698cc7f8ae751ff2237d96b9e3c",
+                "sha256:98d85c6a2bef81588d9227dde12db8a7f47f639f4a17c9ae08e773aa9c697bf3",
+                "sha256:9ad5db27f9cabae298d151c85cf2bad1d359a1b9c686a275df03385758e2f914",
+                "sha256:a0b71b1b8fbf2b96e41c4d990244165e2c9be83d54962a9a1d118fd8657d2045",
+                "sha256:a0f100c8912c114ff53e1202d0078b425bee3649ae34d7b070e9697f93c5d52d",
+                "sha256:a591fe9e525846e4d154205572a029f653ada1a78b93697f3b5a8f1f2bc055b9",
+                "sha256:a5c84c68147988265e60416b57fc83425a78058853509c1b0629c180094904a5",
+                "sha256:a66d3508133af6e8548451b25058d5812812ec3798c886bf38ed24a98216fab2",
+                "sha256:a8c4917bd7ad33e8eb21e9a5bbba979b49d9a97acb3a803092cbc1133e20343c",
+                "sha256:b3bbeb01c2b273cca1e1e0c5df57f12dce9a4dd331b4fa1635b8bec26350bde3",
+                "sha256:cba9d6b9a7d64d4bd46167096fc9d2f835e25d7e4c121fb2ddfc6528fb0413b2",
+                "sha256:cc4d65aeeaa04136a12677d3dd0b1c0c94dc43abac5860ab33cceb42b801c1e8",
+                "sha256:ce4bcc037df4fc5e3d184794f27bdaab018943698f4ca31630bc7f84a7b69c6d",
+                "sha256:cec7d9412a9102bdc577382c3929b337320c4c4c4849f2c5cdd14d7368c5562d",
+                "sha256:d400bfb9a37b1351253cb402671cea7e89bdecc294e8016a707f6d1d8ac934f9",
+                "sha256:d61f4695e6c866a23a21acab0509af1cdfd2c013cf256bbf5b6b5e2695827162",
+                "sha256:db0fbb9c62743ce59a9ff687eb5f4afbe77e5e8403d6697f7446e5f609976f76",
+                "sha256:dd86c085fae2efd48ac91dd7ccffcfc0571387fe1193d33b6394db7ef31fe2a4",
+                "sha256:e00b098126fd45523dd056d2efba6c5a63b71ffe9f2bbe1a4fe1716e1d0c331e",
+                "sha256:e229a521186c75c8ad9490854fd8bbdd9a0c9aa3a524326b55be83b54d4e0ad9",
+                "sha256:e263d77ee3dd201c3a142934a086a4450861778baaeeb45db4591ef65550b0a6",
+                "sha256:ed9cb427ba5504c1dc15ede7d516b84757c3e3d7868ccc85121d9310d27eed0b",
+                "sha256:fa6693661a4c91757f4412306191b6dc88c1703f780c8234035eac011922bc01",
+                "sha256:fcd131dd944808b5bdb38e6f5b53013c5aa4f334c5cad0c72742f6eba4b73db0"
+            ],
+            "version": "==1.15.1"
+        },
+        "charset-normalizer": {
+            "hashes": [
+                "sha256:5a3d016c7c547f69d6f81fb0db9449ce888b418b5b9952cc5e6e66843e9dd845",
+                "sha256:83e9a75d1911279afd89352c68b45348559d1fc0506b054b346651b5e7fee29f"
+            ],
+            "markers": "python_full_version >= '3.6.0'",
+            "version": "==2.1.1"
+        },
+        "cryptography": {
+            "hashes": [
+                "sha256:103e8f7155f3ce2ffa0049fe60169878d47a4364b277906386f8de21c9234aa1",
+                "sha256:23df8ca3f24699167daf3e23e51f7ba7334d504af63a94af468f468b975b7dd7",
+                "sha256:2725672bb53bb92dc7b4150d233cd4b8c59615cd8288d495eaa86db00d4e5c06",
+                "sha256:30b1d1bfd00f6fc80d11300a29f1d8ab2b8d9febb6ed4a38a76880ec564fae84",
+                "sha256:35d658536b0a4117c885728d1a7032bdc9a5974722ae298d6c533755a6ee3915",
+                "sha256:50cadb9b2f961757e712a9737ef33d89b8190c3ea34d0fb6675e00edbe35d074",
+                "sha256:5f8c682e736513db7d04349b4f6693690170f95aac449c56f97415c6980edef5",
+                "sha256:6236a9610c912b129610eb1a274bdc1350b5df834d124fa84729ebeaf7da42c3",
+                "sha256:788b3921d763ee35dfdb04248d0e3de11e3ca8eb22e2e48fef880c42e1f3c8f9",
+                "sha256:8bc0008ef798231fac03fe7d26e82d601d15bd16f3afaad1c6113771566570f3",
+                "sha256:8f35c17bd4faed2bc7797d2a66cbb4f986242ce2e30340ab832e5d99ae60e011",
+                "sha256:b49a88ff802e1993b7f749b1eeb31134f03c8d5c956e3c125c75558955cda536",
+                "sha256:bc0521cce2c1d541634b19f3ac661d7a64f9555135e9d8af3980965be717fd4a",
+                "sha256:bc5b871e977c8ee5a1bbc42fa8d19bcc08baf0c51cbf1586b0e87a2694dde42f",
+                "sha256:c43ac224aabcbf83a947eeb8b17eaf1547bce3767ee2d70093b461f31729a480",
+                "sha256:d15809e0dbdad486f4ad0979753518f47980020b7a34e9fc56e8be4f60702fac",
+                "sha256:d7d84a512a59f4412ca8549b01f94be4161c94efc598bf09d027d67826beddc0",
+                "sha256:e029b844c21116564b8b61216befabca4b500e6816fa9f0ba49527653cae2108",
+                "sha256:e8a0772016feeb106efd28d4a328e77dc2edae84dfbac06061319fdb669ff828",
+                "sha256:e944fe07b6f229f4c1a06a7ef906a19652bdd9fd54c761b0ff87e83ae7a30354",
+                "sha256:eb40fe69cfc6f5cdab9a5ebd022131ba21453cf7b8a7fd3631f45bbf52bed612",
+                "sha256:fa507318e427169ade4e9eccef39e9011cdc19534f55ca2f36ec3f388c1f70f3",
+                "sha256:ffd394c7896ed7821a6d13b24657c6a34b6e2650bd84ae063cf11ccffa4f1a97"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.6'",
+            "version": "==39.0.2"
+        },
+        "decorator": {
+            "hashes": [
+                "sha256:637996211036b6385ef91435e4fae22989472f9d571faba8927ba8253acbc330",
+                "sha256:b8c3f85900b9dc423225913c5aace94729fe1fa9763b38939a95226f02d37186"
+            ],
+            "markers": "python_version >= '3.5'",
+            "version": "==5.1.1"
+        },
+        "et-xmlfile": {
+            "hashes": [
+                "sha256:8eb9e2bc2f8c97e37a2dc85a09ecdcdec9d8a396530a6d5a33b30b9a92da0c5c",
+                "sha256:a2ba85d1d6a74ef63837eed693bcb89c3f752169b0e3e7ae5b16ca5e1b3deada"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==1.1.0"
+        },
+        "exceptiongroup": {
+            "hashes": [
+                "sha256:232c37c63e4f682982c8b6459f33a8981039e5fb8756b2074364e5055c498c9e",
+                "sha256:d484c3090ba2889ae2928419117447a14daf3c1231d5e30d0aae34f354f01785"
+            ],
+            "markers": "python_version < '3.11'",
+            "version": "==1.1.1"
+        },
+        "fastjsonschema": {
+            "hashes": [
+                "sha256:04fbecc94300436f628517b05741b7ea009506ce8f946d40996567c669318490",
+                "sha256:4a30d6315a68c253cfa8f963b9697246315aa3db89f98b97235e345dedfb0b8e"
+            ],
+            "version": "==2.16.3"
+        },
+        "flake8": {
+            "hashes": [
+                "sha256:6fbe320aad8d6b95cec8b8e47bc933004678dc63095be98528b7bdd2a9f510db",
+                "sha256:7a1cf6b73744f5806ab95e526f6f0d8c01c66d7bbe349562d22dfca20610b248"
+            ],
+            "index": "pypi",
+            "version": "==5.0.4"
+        },
+        "frozenlist": {
+            "hashes": [
+                "sha256:008a054b75d77c995ea26629ab3a0c0d7281341f2fa7e1e85fa6153ae29ae99c",
+                "sha256:02c9ac843e3390826a265e331105efeab489ffaf4dd86384595ee8ce6d35ae7f",
+                "sha256:034a5c08d36649591be1cbb10e09da9f531034acfe29275fc5454a3b101ce41a",
+                "sha256:05cdb16d09a0832eedf770cb7bd1fe57d8cf4eaf5aced29c4e41e3f20b30a784",
+                "sha256:0693c609e9742c66ba4870bcee1ad5ff35462d5ffec18710b4ac89337ff16e27",
+                "sha256:0771aed7f596c7d73444c847a1c16288937ef988dc04fb9f7be4b2aa91db609d",
+                "sha256:0af2e7c87d35b38732e810befb9d797a99279cbb85374d42ea61c1e9d23094b3",
+                "sha256:14143ae966a6229350021384870458e4777d1eae4c28d1a7aa47f24d030e6678",
+                "sha256:180c00c66bde6146a860cbb81b54ee0df350d2daf13ca85b275123bbf85de18a",
+                "sha256:1841e200fdafc3d51f974d9d377c079a0694a8f06de2e67b48150328d66d5483",
+                "sha256:23d16d9f477bb55b6154654e0e74557040575d9d19fe78a161bd33d7d76808e8",
+                "sha256:2b07ae0c1edaa0a36339ec6cce700f51b14a3fc6545fdd32930d2c83917332cf",
+                "sha256:2c926450857408e42f0bbc295e84395722ce74bae69a3b2aa2a65fe22cb14b99",
+                "sha256:2e24900aa13212e75e5b366cb9065e78bbf3893d4baab6052d1aca10d46d944c",
+                "sha256:303e04d422e9b911a09ad499b0368dc551e8c3cd15293c99160c7f1f07b59a48",
+                "sha256:352bd4c8c72d508778cf05ab491f6ef36149f4d0cb3c56b1b4302852255d05d5",
+                "sha256:3843f84a6c465a36559161e6c59dce2f2ac10943040c2fd021cfb70d58c4ad56",
+                "sha256:394c9c242113bfb4b9aa36e2b80a05ffa163a30691c7b5a29eba82e937895d5e",
+                "sha256:3bbdf44855ed8f0fbcd102ef05ec3012d6a4fd7c7562403f76ce6a52aeffb2b1",
+                "sha256:40de71985e9042ca00b7953c4f41eabc3dc514a2d1ff534027f091bc74416401",
+                "sha256:41fe21dc74ad3a779c3d73a2786bdf622ea81234bdd4faf90b8b03cad0c2c0b4",
+                "sha256:47df36a9fe24054b950bbc2db630d508cca3aa27ed0566c0baf661225e52c18e",
+                "sha256:4ea42116ceb6bb16dbb7d526e242cb6747b08b7710d9782aa3d6732bd8d27649",
+                "sha256:58bcc55721e8a90b88332d6cd441261ebb22342e238296bb330968952fbb3a6a",
+                "sha256:5c11e43016b9024240212d2a65043b70ed8dfd3b52678a1271972702d990ac6d",
+                "sha256:5cf820485f1b4c91e0417ea0afd41ce5cf5965011b3c22c400f6d144296ccbc0",
+                "sha256:5d8860749e813a6f65bad8285a0520607c9500caa23fea6ee407e63debcdbef6",
+                "sha256:6327eb8e419f7d9c38f333cde41b9ae348bec26d840927332f17e887a8dcb70d",
+                "sha256:65a5e4d3aa679610ac6e3569e865425b23b372277f89b5ef06cf2cdaf1ebf22b",
+                "sha256:66080ec69883597e4d026f2f71a231a1ee9887835902dbe6b6467d5a89216cf6",
+                "sha256:783263a4eaad7c49983fe4b2e7b53fa9770c136c270d2d4bbb6d2192bf4d9caf",
+                "sha256:7f44e24fa70f6fbc74aeec3e971f60a14dde85da364aa87f15d1be94ae75aeef",
+                "sha256:7fdfc24dcfce5b48109867c13b4cb15e4660e7bd7661741a391f821f23dfdca7",
+                "sha256:810860bb4bdce7557bc0febb84bbd88198b9dbc2022d8eebe5b3590b2ad6c842",
+                "sha256:841ea19b43d438a80b4de62ac6ab21cfe6827bb8a9dc62b896acc88eaf9cecba",
+                "sha256:84610c1502b2461255b4c9b7d5e9c48052601a8957cd0aea6ec7a7a1e1fb9420",
+                "sha256:899c5e1928eec13fd6f6d8dc51be23f0d09c5281e40d9cf4273d188d9feeaf9b",
+                "sha256:8bae29d60768bfa8fb92244b74502b18fae55a80eac13c88eb0b496d4268fd2d",
+                "sha256:8df3de3a9ab8325f94f646609a66cbeeede263910c5c0de0101079ad541af332",
+                "sha256:8fa3c6e3305aa1146b59a09b32b2e04074945ffcfb2f0931836d103a2c38f936",
+                "sha256:924620eef691990dfb56dc4709f280f40baee568c794b5c1885800c3ecc69816",
+                "sha256:9309869032abb23d196cb4e4db574232abe8b8be1339026f489eeb34a4acfd91",
+                "sha256:9545a33965d0d377b0bc823dcabf26980e77f1b6a7caa368a365a9497fb09420",
+                "sha256:9ac5995f2b408017b0be26d4a1d7c61bce106ff3d9e3324374d66b5964325448",
+                "sha256:9bbbcedd75acdfecf2159663b87f1bb5cfc80e7cd99f7ddd9d66eb98b14a8411",
+                "sha256:a4ae8135b11652b08a8baf07631d3ebfe65a4c87909dbef5fa0cdde440444ee4",
+                "sha256:a6394d7dadd3cfe3f4b3b186e54d5d8504d44f2d58dcc89d693698e8b7132b32",
+                "sha256:a97b4fe50b5890d36300820abd305694cb865ddb7885049587a5678215782a6b",
+                "sha256:ae4dc05c465a08a866b7a1baf360747078b362e6a6dbeb0c57f234db0ef88ae0",
+                "sha256:b1c63e8d377d039ac769cd0926558bb7068a1f7abb0f003e3717ee003ad85530",
+                "sha256:b1e2c1185858d7e10ff045c496bbf90ae752c28b365fef2c09cf0fa309291669",
+                "sha256:b4395e2f8d83fbe0c627b2b696acce67868793d7d9750e90e39592b3626691b7",
+                "sha256:b756072364347cb6aa5b60f9bc18e94b2f79632de3b0190253ad770c5df17db1",
+                "sha256:ba64dc2b3b7b158c6660d49cdb1d872d1d0bf4e42043ad8d5006099479a194e5",
+                "sha256:bed331fe18f58d844d39ceb398b77d6ac0b010d571cba8267c2e7165806b00ce",
+                "sha256:c188512b43542b1e91cadc3c6c915a82a5eb95929134faf7fd109f14f9892ce4",
+                "sha256:c21b9aa40e08e4f63a2f92ff3748e6b6c84d717d033c7b3438dd3123ee18f70e",
+                "sha256:ca713d4af15bae6e5d79b15c10c8522859a9a89d3b361a50b817c98c2fb402a2",
+                "sha256:cd4210baef299717db0a600d7a3cac81d46ef0e007f88c9335db79f8979c0d3d",
+                "sha256:cfe33efc9cb900a4c46f91a5ceba26d6df370ffddd9ca386eb1d4f0ad97b9ea9",
+                "sha256:d5cd3ab21acbdb414bb6c31958d7b06b85eeb40f66463c264a9b343a4e238642",
+                "sha256:dfbac4c2dfcc082fcf8d942d1e49b6aa0766c19d3358bd86e2000bf0fa4a9cf0",
+                "sha256:e235688f42b36be2b6b06fc37ac2126a73b75fb8d6bc66dd632aa35286238703",
+                "sha256:eb82dbba47a8318e75f679690190c10a5e1f447fbf9df41cbc4c3afd726d88cb",
+                "sha256:ebb86518203e12e96af765ee89034a1dbb0c3c65052d1b0c19bbbd6af8a145e1",
+                "sha256:ee78feb9d293c323b59a6f2dd441b63339a30edf35abcb51187d2fc26e696d13",
+                "sha256:eedab4c310c0299961ac285591acd53dc6723a1ebd90a57207c71f6e0c2153ab",
+                "sha256:efa568b885bca461f7c7b9e032655c0c143d305bf01c30caf6db2854a4532b38",
+                "sha256:efce6ae830831ab6a22b9b4091d411698145cb9b8fc869e1397ccf4b4b6455cb",
+                "sha256:f163d2fd041c630fed01bc48d28c3ed4a3b003c00acd396900e11ee5316b56bb",
+                "sha256:f20380df709d91525e4bee04746ba612a4df0972c1b8f8e1e8af997e678c7b81",
+                "sha256:f30f1928162e189091cf4d9da2eac617bfe78ef907a761614ff577ef4edfb3c8",
+                "sha256:f470c92737afa7d4c3aacc001e335062d582053d4dbe73cda126f2d7031068dd",
+                "sha256:ff8bf625fe85e119553b5383ba0fb6aa3d0ec2ae980295aaefa552374926b3f4"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.3.3"
+        },
+        "gremlinpython": {
+            "hashes": [
+                "sha256:0eaa0a3f39d18b65329f93ad1561ea4db7e9f75084d7d66565b8398db5cf568c",
+                "sha256:2473a5f3fe12059e3ec6b1ce8fab12b7a884446a804e21962884c39463e0821c"
+            ],
+            "version": "==3.6.2"
+        },
+        "idna": {
+            "hashes": [
+                "sha256:814f528e8dead7d329833b91c5faa87d60bf71824cd12a7530b5526063d02cb4",
+                "sha256:90b77e79eaa3eba6de819a0c442c0b4ceefc341a7a2ab77d7562bf49f425c5c2"
+            ],
+            "markers": "python_version >= '3.5'",
+            "version": "==3.4"
+        },
+        "iniconfig": {
+            "hashes": [
+                "sha256:2d91e135bf72d31a410b17c16da610a82cb55f6b0477d1a902134b24a455b8b3",
+                "sha256:b6a85871a79d2e3b22d2d1b94ac2824226a63c6b741c88f7ae975f18b6778374"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==2.0.0"
+        },
+        "isodate": {
+            "hashes": [
+                "sha256:0751eece944162659049d35f4f549ed815792b38793f07cf73381c1c87cbed96",
+                "sha256:48c5881de7e8b0a0d648cb024c8062dc84e7b840ed81e864c7614fd3c127bde9"
+            ],
+            "version": "==0.6.1"
+        },
+        "jinja2": {
+            "hashes": [
+                "sha256:31351a702a408a9e7595a8fc6150fc3f43bb6bf7e319770cbc0db9df9437e852",
+                "sha256:6088930bfe239f0e6710546ab9c19c9ef35e29792895fed6e6e31a023a182a61"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==3.1.2"
+        },
+        "jmespath": {
+            "hashes": [
+                "sha256:02e2e4cc71b5bcab88332eebf907519190dd9e6e82107fa7f83b1003a6252980",
+                "sha256:90261b206d6defd58fdd5e85f478bf633a2901798906be2ad389150c5c60edbe"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.0.1"
+        },
+        "jsonpath-ng": {
+            "hashes": [
+                "sha256:292a93569d74029ba75ac2dc3d3630fc0e17b2df26119a165fa1d498ca47bf65",
+                "sha256:a273b182a82c1256daab86a313b937059261b5c5f8c4fa3fc38b882b344dd567",
+                "sha256:f75b95dbecb8a0f3b86fd2ead21c2b022c3f5770957492b9b6196ecccfeb10aa"
+            ],
+            "version": "==1.5.3"
+        },
+        "lxml": {
+            "hashes": [
+                "sha256:01d36c05f4afb8f7c20fd9ed5badca32a2029b93b1750f571ccc0b142531caf7",
+                "sha256:04876580c050a8c5341d706dd464ff04fd597095cc8c023252566a8826505726",
+                "sha256:05ca3f6abf5cf78fe053da9b1166e062ade3fa5d4f92b4ed688127ea7d7b1d03",
+                "sha256:090c6543d3696cbe15b4ac6e175e576bcc3f1ccfbba970061b7300b0c15a2140",
+                "sha256:0dc313ef231edf866912e9d8f5a042ddab56c752619e92dfd3a2c277e6a7299a",
+                "sha256:0f2b1e0d79180f344ff9f321327b005ca043a50ece8713de61d1cb383fb8ac05",
+                "sha256:13598ecfbd2e86ea7ae45ec28a2a54fb87ee9b9fdb0f6d343297d8e548392c03",
+                "sha256:16efd54337136e8cd72fb9485c368d91d77a47ee2d42b057564aae201257d419",
+                "sha256:1ab8f1f932e8f82355e75dda5413a57612c6ea448069d4fb2e217e9a4bed13d4",
+                "sha256:223f4232855ade399bd409331e6ca70fb5578efef22cf4069a6090acc0f53c0e",
+                "sha256:2455cfaeb7ac70338b3257f41e21f0724f4b5b0c0e7702da67ee6c3640835b67",
+                "sha256:2899456259589aa38bfb018c364d6ae7b53c5c22d8e27d0ec7609c2a1ff78b50",
+                "sha256:2a29ba94d065945944016b6b74e538bdb1751a1db6ffb80c9d3c2e40d6fa9894",
+                "sha256:2a87fa548561d2f4643c99cd13131acb607ddabb70682dcf1dff5f71f781a4bf",
+                "sha256:2e430cd2824f05f2d4f687701144556646bae8f249fd60aa1e4c768ba7018947",
+                "sha256:36c3c175d34652a35475a73762b545f4527aec044910a651d2bf50de9c3352b1",
+                "sha256:3818b8e2c4b5148567e1b09ce739006acfaa44ce3156f8cbbc11062994b8e8dd",
+                "sha256:3ab9fa9d6dc2a7f29d7affdf3edebf6ece6fb28a6d80b14c3b2fb9d39b9322c3",
+                "sha256:3efea981d956a6f7173b4659849f55081867cf897e719f57383698af6f618a92",
+                "sha256:4c8f293f14abc8fd3e8e01c5bd86e6ed0b6ef71936ded5bf10fe7a5efefbaca3",
+                "sha256:5344a43228767f53a9df6e5b253f8cdca7dfc7b7aeae52551958192f56d98457",
+                "sha256:58bfa3aa19ca4c0f28c5dde0ff56c520fbac6f0daf4fac66ed4c8d2fb7f22e74",
+                "sha256:5b4545b8a40478183ac06c073e81a5ce4cf01bf1734962577cf2bb569a5b3bbf",
+                "sha256:5f50a1c177e2fa3ee0667a5ab79fdc6b23086bc8b589d90b93b4bd17eb0e64d1",
+                "sha256:63da2ccc0857c311d764e7d3d90f429c252e83b52d1f8f1d1fe55be26827d1f4",
+                "sha256:6749649eecd6a9871cae297bffa4ee76f90b4504a2a2ab528d9ebe912b101975",
+                "sha256:6804daeb7ef69e7b36f76caddb85cccd63d0c56dedb47555d2fc969e2af6a1a5",
+                "sha256:689bb688a1db722485e4610a503e3e9210dcc20c520b45ac8f7533c837be76fe",
+                "sha256:699a9af7dffaf67deeae27b2112aa06b41c370d5e7633e0ee0aea2e0b6c211f7",
+                "sha256:6b418afe5df18233fc6b6093deb82a32895b6bb0b1155c2cdb05203f583053f1",
+                "sha256:76cf573e5a365e790396a5cc2b909812633409306c6531a6877c59061e42c4f2",
+                "sha256:7b515674acfdcadb0eb5d00d8a709868173acece5cb0be3dd165950cbfdf5409",
+                "sha256:7b770ed79542ed52c519119473898198761d78beb24b107acf3ad65deae61f1f",
+                "sha256:7d2278d59425777cfcb19735018d897ca8303abe67cc735f9f97177ceff8027f",
+                "sha256:7e91ee82f4199af8c43d8158024cbdff3d931df350252288f0d4ce656df7f3b5",
+                "sha256:821b7f59b99551c69c85a6039c65b75f5683bdc63270fec660f75da67469ca24",
+                "sha256:822068f85e12a6e292803e112ab876bc03ed1f03dddb80154c395f891ca6b31e",
+                "sha256:8340225bd5e7a701c0fa98284c849c9b9fc9238abf53a0ebd90900f25d39a4e4",
+                "sha256:85cabf64adec449132e55616e7ca3e1000ab449d1d0f9d7f83146ed5bdcb6d8a",
+                "sha256:880bbbcbe2fca64e2f4d8e04db47bcdf504936fa2b33933efd945e1b429bea8c",
+                "sha256:8d0b4612b66ff5d62d03bcaa043bb018f74dfea51184e53f067e6fdcba4bd8de",
+                "sha256:8e20cb5a47247e383cf4ff523205060991021233ebd6f924bca927fcf25cf86f",
+                "sha256:925073b2fe14ab9b87e73f9a5fde6ce6392da430f3004d8b72cc86f746f5163b",
+                "sha256:998c7c41910666d2976928c38ea96a70d1aa43be6fe502f21a651e17483a43c5",
+                "sha256:9b22c5c66f67ae00c0199f6055705bc3eb3fcb08d03d2ec4059a2b1b25ed48d7",
+                "sha256:9f102706d0ca011de571de32c3247c6476b55bb6bc65a20f682f000b07a4852a",
+                "sha256:a08cff61517ee26cb56f1e949cca38caabe9ea9fbb4b1e10a805dc39844b7d5c",
+                "sha256:a0a336d6d3e8b234a3aae3c674873d8f0e720b76bc1d9416866c41cd9500ffb9",
+                "sha256:a35f8b7fa99f90dd2f5dc5a9fa12332642f087a7641289ca6c40d6e1a2637d8e",
+                "sha256:a38486985ca49cfa574a507e7a2215c0c780fd1778bb6290c21193b7211702ab",
+                "sha256:a5da296eb617d18e497bcf0a5c528f5d3b18dadb3619fbdadf4ed2356ef8d941",
+                "sha256:a6e441a86553c310258aca15d1c05903aaf4965b23f3bc2d55f200804e005ee5",
+                "sha256:a82d05da00a58b8e4c0008edbc8a4b6ec5a4bc1e2ee0fb6ed157cf634ed7fa45",
+                "sha256:ab323679b8b3030000f2be63e22cdeea5b47ee0abd2d6a1dc0c8103ddaa56cd7",
+                "sha256:b1f42b6921d0e81b1bcb5e395bc091a70f41c4d4e55ba99c6da2b31626c44892",
+                "sha256:b23e19989c355ca854276178a0463951a653309fb8e57ce674497f2d9f208746",
+                "sha256:b264171e3143d842ded311b7dccd46ff9ef34247129ff5bf5066123c55c2431c",
+                "sha256:b26a29f0b7fc6f0897f043ca366142d2b609dc60756ee6e4e90b5f762c6adc53",
+                "sha256:b64d891da92e232c36976c80ed7ebb383e3f148489796d8d31a5b6a677825efe",
+                "sha256:b9cc34af337a97d470040f99ba4282f6e6bac88407d021688a5d585e44a23184",
+                "sha256:bc718cd47b765e790eecb74d044cc8d37d58562f6c314ee9484df26276d36a38",
+                "sha256:be7292c55101e22f2a3d4d8913944cbea71eea90792bf914add27454a13905df",
+                "sha256:c83203addf554215463b59f6399835201999b5e48019dc17f182ed5ad87205c9",
+                "sha256:c9ec3eaf616d67db0764b3bb983962b4f385a1f08304fd30c7283954e6a7869b",
+                "sha256:ca34efc80a29351897e18888c71c6aca4a359247c87e0b1c7ada14f0ab0c0fb2",
+                "sha256:ca989b91cf3a3ba28930a9fc1e9aeafc2a395448641df1f387a2d394638943b0",
+                "sha256:d02a5399126a53492415d4906ab0ad0375a5456cc05c3fc0fc4ca11771745cda",
+                "sha256:d17bc7c2ccf49c478c5bdd447594e82692c74222698cfc9b5daae7ae7e90743b",
+                "sha256:d5bf6545cd27aaa8a13033ce56354ed9e25ab0e4ac3b5392b763d8d04b08e0c5",
+                "sha256:d6b430a9938a5a5d85fc107d852262ddcd48602c120e3dbb02137c83d212b380",
+                "sha256:da248f93f0418a9e9d94b0080d7ebc407a9a5e6d0b57bb30db9b5cc28de1ad33",
+                "sha256:da4dd7c9c50c059aba52b3524f84d7de956f7fef88f0bafcf4ad7dde94a064e8",
+                "sha256:df0623dcf9668ad0445e0558a21211d4e9a149ea8f5666917c8eeec515f0a6d1",
+                "sha256:e5168986b90a8d1f2f9dc1b841467c74221bd752537b99761a93d2d981e04889",
+                "sha256:efa29c2fe6b4fdd32e8ef81c1528506895eca86e1d8c4657fda04c9b3786ddf9",
+                "sha256:f1496ea22ca2c830cbcbd473de8f114a320da308438ae65abad6bab7867fe38f",
+                "sha256:f49e52d174375a7def9915c9f06ec4e569d235ad428f70751765f48d5926678c"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'",
+            "version": "==4.9.2"
+        },
+        "markupsafe": {
+            "hashes": [
+                "sha256:0576fe974b40a400449768941d5d0858cc624e3249dfd1e0c33674e5c7ca7aed",
+                "sha256:085fd3201e7b12809f9e6e9bc1e5c96a368c8523fad5afb02afe3c051ae4afcc",
+                "sha256:090376d812fb6ac5f171e5938e82e7f2d7adc2b629101cec0db8b267815c85e2",
+                "sha256:0b462104ba25f1ac006fdab8b6a01ebbfbce9ed37fd37fd4acd70c67c973e460",
+                "sha256:137678c63c977754abe9086a3ec011e8fd985ab90631145dfb9294ad09c102a7",
+                "sha256:1bea30e9bf331f3fef67e0a3877b2288593c98a21ccb2cf29b74c581a4eb3af0",
+                "sha256:22152d00bf4a9c7c83960521fc558f55a1adbc0631fbb00a9471e097b19d72e1",
+                "sha256:22731d79ed2eb25059ae3df1dfc9cb1546691cc41f4e3130fe6bfbc3ecbbecfa",
+                "sha256:2298c859cfc5463f1b64bd55cb3e602528db6fa0f3cfd568d3605c50678f8f03",
+                "sha256:28057e985dace2f478e042eaa15606c7efccb700797660629da387eb289b9323",
+                "sha256:2e7821bffe00aa6bd07a23913b7f4e01328c3d5cc0b40b36c0bd81d362faeb65",
+                "sha256:2ec4f2d48ae59bbb9d1f9d7efb9236ab81429a764dedca114f5fdabbc3788013",
+                "sha256:340bea174e9761308703ae988e982005aedf427de816d1afe98147668cc03036",
+                "sha256:40627dcf047dadb22cd25ea7ecfe9cbf3bbbad0482ee5920b582f3809c97654f",
+                "sha256:40dfd3fefbef579ee058f139733ac336312663c6706d1163b82b3003fb1925c4",
+                "sha256:4cf06cdc1dda95223e9d2d3c58d3b178aa5dacb35ee7e3bbac10e4e1faacb419",
+                "sha256:50c42830a633fa0cf9e7d27664637532791bfc31c731a87b202d2d8ac40c3ea2",
+                "sha256:55f44b440d491028addb3b88f72207d71eeebfb7b5dbf0643f7c023ae1fba619",
+                "sha256:608e7073dfa9e38a85d38474c082d4281f4ce276ac0010224eaba11e929dd53a",
+                "sha256:63ba06c9941e46fa389d389644e2d8225e0e3e5ebcc4ff1ea8506dce646f8c8a",
+                "sha256:65608c35bfb8a76763f37036547f7adfd09270fbdbf96608be2bead319728fcd",
+                "sha256:665a36ae6f8f20a4676b53224e33d456a6f5a72657d9c83c2aa00765072f31f7",
+                "sha256:6d6607f98fcf17e534162f0709aaad3ab7a96032723d8ac8750ffe17ae5a0666",
+                "sha256:7313ce6a199651c4ed9d7e4cfb4aa56fe923b1adf9af3b420ee14e6d9a73df65",
+                "sha256:7668b52e102d0ed87cb082380a7e2e1e78737ddecdde129acadb0eccc5423859",
+                "sha256:7df70907e00c970c60b9ef2938d894a9381f38e6b9db73c5be35e59d92e06625",
+                "sha256:7e007132af78ea9df29495dbf7b5824cb71648d7133cf7848a2a5dd00d36f9ff",
+                "sha256:835fb5e38fd89328e9c81067fd642b3593c33e1e17e2fdbf77f5676abb14a156",
+                "sha256:8bca7e26c1dd751236cfb0c6c72d4ad61d986e9a41bbf76cb445f69488b2a2bd",
+                "sha256:8db032bf0ce9022a8e41a22598eefc802314e81b879ae093f36ce9ddf39ab1ba",
+                "sha256:99625a92da8229df6d44335e6fcc558a5037dd0a760e11d84be2260e6f37002f",
+                "sha256:9cad97ab29dfc3f0249b483412c85c8ef4766d96cdf9dcf5a1e3caa3f3661cf1",
+                "sha256:a4abaec6ca3ad8660690236d11bfe28dfd707778e2442b45addd2f086d6ef094",
+                "sha256:a6e40afa7f45939ca356f348c8e23048e02cb109ced1eb8420961b2f40fb373a",
+                "sha256:a6f2fcca746e8d5910e18782f976489939d54a91f9411c32051b4aab2bd7c513",
+                "sha256:a806db027852538d2ad7555b203300173dd1b77ba116de92da9afbc3a3be3eed",
+                "sha256:abcabc8c2b26036d62d4c746381a6f7cf60aafcc653198ad678306986b09450d",
+                "sha256:b8526c6d437855442cdd3d87eede9c425c4445ea011ca38d937db299382e6fa3",
+                "sha256:bb06feb762bade6bf3c8b844462274db0c76acc95c52abe8dbed28ae3d44a147",
+                "sha256:c0a33bc9f02c2b17c3ea382f91b4db0e6cde90b63b296422a939886a7a80de1c",
+                "sha256:c4a549890a45f57f1ebf99c067a4ad0cb423a05544accaf2b065246827ed9603",
+                "sha256:ca244fa73f50a800cf8c3ebf7fd93149ec37f5cb9596aa8873ae2c1d23498601",
+                "sha256:cf877ab4ed6e302ec1d04952ca358b381a882fbd9d1b07cccbfd61783561f98a",
+                "sha256:d9d971ec1e79906046aa3ca266de79eac42f1dbf3612a05dc9368125952bd1a1",
+                "sha256:da25303d91526aac3672ee6d49a2f3db2d9502a4a60b55519feb1a4c7714e07d",
+                "sha256:e55e40ff0cc8cc5c07996915ad367fa47da6b3fc091fdadca7f5403239c5fec3",
+                "sha256:f03a532d7dee1bed20bc4884194a16160a2de9ffc6354b3878ec9682bb623c54",
+                "sha256:f1cd098434e83e656abf198f103a8207a8187c0fc110306691a2e94a78d0abb2",
+                "sha256:f2bfb563d0211ce16b63c7cb9395d2c682a23187f54c3d79bfec33e6705473c6",
+                "sha256:f8ffb705ffcf5ddd0e80b65ddf7bed7ee4f5a441ea7d3419e861a12eaf41af58"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==2.1.2"
+        },
+        "mccabe": {
+            "hashes": [
+                "sha256:348e0240c33b60bbdf4e523192ef919f28cb2c3d7d5c7794f74009290f236325",
+                "sha256:6c2d30ab6be0e4a46919781807b4f0d834ebdd6c6e3dca0bda5a15f863427b6e"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==0.7.0"
+        },
+        "moto": {
+            "hashes": [
+                "sha256:baf7d6969cf837990c730e6e648315bebc2e1c0038d9d8fc4f59d03561484469",
+                "sha256:e73400c6d3fe06028aa7f07bb6f276f14260d289b70f38928a98e3d3d968352d"
+            ],
+            "index": "pypi",
+            "version": "==4.0.13"
+        },
+        "multidict": {
+            "hashes": [
+                "sha256:01a3a55bd90018c9c080fbb0b9f4891db37d148a0a18722b42f94694f8b6d4c9",
+                "sha256:0b1a97283e0c85772d613878028fec909f003993e1007eafa715b24b377cb9b8",
+                "sha256:0dfad7a5a1e39c53ed00d2dd0c2e36aed4650936dc18fd9a1826a5ae1cad6f03",
+                "sha256:11bdf3f5e1518b24530b8241529d2050014c884cf18b6fc69c0c2b30ca248710",
+                "sha256:1502e24330eb681bdaa3eb70d6358e818e8e8f908a22a1851dfd4e15bc2f8161",
+                "sha256:16ab77bbeb596e14212e7bab8429f24c1579234a3a462105cda4a66904998664",
+                "sha256:16d232d4e5396c2efbbf4f6d4df89bfa905eb0d4dc5b3549d872ab898451f569",
+                "sha256:21a12c4eb6ddc9952c415f24eef97e3e55ba3af61f67c7bc388dcdec1404a067",
+                "sha256:27c523fbfbdfd19c6867af7346332b62b586eed663887392cff78d614f9ec313",
+                "sha256:281af09f488903fde97923c7744bb001a9b23b039a909460d0f14edc7bf59706",
+                "sha256:33029f5734336aa0d4c0384525da0387ef89148dc7191aae00ca5fb23d7aafc2",
+                "sha256:3601a3cece3819534b11d4efc1eb76047488fddd0c85a3948099d5da4d504636",
+                "sha256:3666906492efb76453c0e7b97f2cf459b0682e7402c0489a95484965dbc1da49",
+                "sha256:36c63aaa167f6c6b04ef2c85704e93af16c11d20de1d133e39de6a0e84582a93",
+                "sha256:39ff62e7d0f26c248b15e364517a72932a611a9b75f35b45be078d81bdb86603",
+                "sha256:43644e38f42e3af682690876cff722d301ac585c5b9e1eacc013b7a3f7b696a0",
+                "sha256:4372381634485bec7e46718edc71528024fcdc6f835baefe517b34a33c731d60",
+                "sha256:458f37be2d9e4c95e2d8866a851663cbc76e865b78395090786f6cd9b3bbf4f4",
+                "sha256:45e1ecb0379bfaab5eef059f50115b54571acfbe422a14f668fc8c27ba410e7e",
+                "sha256:4b9d9e4e2b37daddb5c23ea33a3417901fa7c7b3dee2d855f63ee67a0b21e5b1",
+                "sha256:4ceef517eca3e03c1cceb22030a3e39cb399ac86bff4e426d4fc6ae49052cc60",
+                "sha256:4d1a3d7ef5e96b1c9e92f973e43aa5e5b96c659c9bc3124acbbd81b0b9c8a951",
+                "sha256:4dcbb0906e38440fa3e325df2359ac6cb043df8e58c965bb45f4e406ecb162cc",
+                "sha256:509eac6cf09c794aa27bcacfd4d62c885cce62bef7b2c3e8b2e49d365b5003fe",
+                "sha256:52509b5be062d9eafc8170e53026fbc54cf3b32759a23d07fd935fb04fc22d95",
+                "sha256:52f2dffc8acaba9a2f27174c41c9e57f60b907bb9f096b36b1a1f3be71c6284d",
+                "sha256:574b7eae1ab267e5f8285f0fe881f17efe4b98c39a40858247720935b893bba8",
+                "sha256:5979b5632c3e3534e42ca6ff856bb24b2e3071b37861c2c727ce220d80eee9ed",
+                "sha256:59d43b61c59d82f2effb39a93c48b845efe23a3852d201ed2d24ba830d0b4cf2",
+                "sha256:5a4dcf02b908c3b8b17a45fb0f15b695bf117a67b76b7ad18b73cf8e92608775",
+                "sha256:5cad9430ab3e2e4fa4a2ef4450f548768400a2ac635841bc2a56a2052cdbeb87",
+                "sha256:5fc1b16f586f049820c5c5b17bb4ee7583092fa0d1c4e28b5239181ff9532e0c",
+                "sha256:62501642008a8b9871ddfccbf83e4222cf8ac0d5aeedf73da36153ef2ec222d2",
+                "sha256:64bdf1086b6043bf519869678f5f2757f473dee970d7abf6da91ec00acb9cb98",
+                "sha256:64da238a09d6039e3bd39bb3aee9c21a5e34f28bfa5aa22518581f910ff94af3",
+                "sha256:666daae833559deb2d609afa4490b85830ab0dfca811a98b70a205621a6109fe",
+                "sha256:67040058f37a2a51ed8ea8f6b0e6ee5bd78ca67f169ce6122f3e2ec80dfe9b78",
+                "sha256:6748717bb10339c4760c1e63da040f5f29f5ed6e59d76daee30305894069a660",
+                "sha256:6b181d8c23da913d4ff585afd1155a0e1194c0b50c54fcfe286f70cdaf2b7176",
+                "sha256:6ed5f161328b7df384d71b07317f4d8656434e34591f20552c7bcef27b0ab88e",
+                "sha256:7582a1d1030e15422262de9f58711774e02fa80df0d1578995c76214f6954988",
+                "sha256:7d18748f2d30f94f498e852c67d61261c643b349b9d2a581131725595c45ec6c",
+                "sha256:7d6ae9d593ef8641544d6263c7fa6408cc90370c8cb2bbb65f8d43e5b0351d9c",
+                "sha256:81a4f0b34bd92df3da93315c6a59034df95866014ac08535fc819f043bfd51f0",
+                "sha256:8316a77808c501004802f9beebde51c9f857054a0c871bd6da8280e718444449",
+                "sha256:853888594621e6604c978ce2a0444a1e6e70c8d253ab65ba11657659dcc9100f",
+                "sha256:99b76c052e9f1bc0721f7541e5e8c05db3941eb9ebe7b8553c625ef88d6eefde",
+                "sha256:a2e4369eb3d47d2034032a26c7a80fcb21a2cb22e1173d761a162f11e562caa5",
+                "sha256:ab55edc2e84460694295f401215f4a58597f8f7c9466faec545093045476327d",
+                "sha256:af048912e045a2dc732847d33821a9d84ba553f5c5f028adbd364dd4765092ac",
+                "sha256:b1a2eeedcead3a41694130495593a559a668f382eee0727352b9a41e1c45759a",
+                "sha256:b1e8b901e607795ec06c9e42530788c45ac21ef3aaa11dbd0c69de543bfb79a9",
+                "sha256:b41156839806aecb3641f3208c0dafd3ac7775b9c4c422d82ee2a45c34ba81ca",
+                "sha256:b692f419760c0e65d060959df05f2a531945af31fda0c8a3b3195d4efd06de11",
+                "sha256:bc779e9e6f7fda81b3f9aa58e3a6091d49ad528b11ed19f6621408806204ad35",
+                "sha256:bf6774e60d67a9efe02b3616fee22441d86fab4c6d335f9d2051d19d90a40063",
+                "sha256:c048099e4c9e9d615545e2001d3d8a4380bd403e1a0578734e0d31703d1b0c0b",
+                "sha256:c5cb09abb18c1ea940fb99360ea0396f34d46566f157122c92dfa069d3e0e982",
+                "sha256:cc8e1d0c705233c5dd0c5e6460fbad7827d5d36f310a0fadfd45cc3029762258",
+                "sha256:d5e3fc56f88cc98ef8139255cf8cd63eb2c586531e43310ff859d6bb3a6b51f1",
+                "sha256:d6aa0418fcc838522256761b3415822626f866758ee0bc6632c9486b179d0b52",
+                "sha256:d6c254ba6e45d8e72739281ebc46ea5eb5f101234f3ce171f0e9f5cc86991480",
+                "sha256:d6d635d5209b82a3492508cf5b365f3446afb65ae7ebd755e70e18f287b0adf7",
+                "sha256:dcfe792765fab89c365123c81046ad4103fcabbc4f56d1c1997e6715e8015461",
+                "sha256:ddd3915998d93fbcd2566ddf9cf62cdb35c9e093075f862935573d265cf8f65d",
+                "sha256:ddff9c4e225a63a5afab9dd15590432c22e8057e1a9a13d28ed128ecf047bbdc",
+                "sha256:e41b7e2b59679edfa309e8db64fdf22399eec4b0b24694e1b2104fb789207779",
+                "sha256:e69924bfcdda39b722ef4d9aa762b2dd38e4632b3641b1d9a57ca9cd18f2f83a",
+                "sha256:ea20853c6dbbb53ed34cb4d080382169b6f4554d394015f1bef35e881bf83547",
+                "sha256:ee2a1ece51b9b9e7752e742cfb661d2a29e7bcdba2d27e66e28a99f1890e4fa0",
+                "sha256:eeb6dcc05e911516ae3d1f207d4b0520d07f54484c49dfc294d6e7d63b734171",
+                "sha256:f70b98cd94886b49d91170ef23ec5c0e8ebb6f242d734ed7ed677b24d50c82cf",
+                "sha256:fc35cb4676846ef752816d5be2193a1e8367b4c1397b74a565a9d0389c433a1d",
+                "sha256:ff959bee35038c4624250473988b24f846cbeb2c6639de3602c073f10410ceba"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==6.0.4"
+        },
+        "mypy-boto3-accessanalyzer": {
+            "hashes": [
+                "sha256:37710ba9bb281b1bf2aa4a5ca7fa47c141aab57146f1e975ba57e83f7c3eeb47",
+                "sha256:e11ba8e6e1906e5b5c553ede2a542c9d0d509fd1e3b077934e5c0dfb0ba4016b"
+            ],
+            "version": "==1.24.85"
+        },
+        "mypy-boto3-account": {
+            "hashes": [
+                "sha256:dad01e1b07fc304fc68d4109527888ba2c591780a3cd59348f4f72713398f53c",
+                "sha256:f4a0e19714dbaa1760e4b29f00571ba37ac87f65c00d39d53cdec667004ecf4a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-acm": {
+            "hashes": [
+                "sha256:c00a6e8d6c0fdaafd98f93faf7c6ebccd6cf349f0882dcd3e1b08ffecb76b2e0",
+                "sha256:d19d2b71911b37d5cadde3cb88e8fea0eedb4bdd4dfbb096f29bbe35c685e4a8"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-acm-pca": {
+            "hashes": [
+                "sha256:946572d08ded1abf162f5a6cab02dd5610fe3ca478bbc9cae15679c831d4258d",
+                "sha256:a0a5ee73b86db1182406f773e2dd8e25ae31e3a47cb9e22626bc36705665ef0d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-alexaforbusiness": {
+            "hashes": [
+                "sha256:45afa685d4028693d6e94a12e28a8ea9b56c9cadaccf46e8e3e4282792779547",
+                "sha256:9b2692e4568a8c8f4f9c74f2f6c38c36dc0cc9424d04f1320d584b4fdc8ddbfe"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-amp": {
+            "hashes": [
+                "sha256:3454d36243525b53c8a69aa72667923f170ae2e0c2abed41b088b79260fe6a91",
+                "sha256:8dcd81956b84e1631d4c0187265c0a66a25edcc26402eba4aefab9608baae38b"
+            ],
+            "version": "==1.24.51"
+        },
+        "mypy-boto3-amplify": {
+            "hashes": [
+                "sha256:55632ff9a590be364f24f00f40cccddeb5a26ab3b7613161fa1454a89cc8c387",
+                "sha256:bd72322c45c9c9edcbebf87b5145c0167983e7cc07a181bfafa4685a6f44bd8c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-amplifybackend": {
+            "hashes": [
+                "sha256:7c7b4b0148aa23e768e834a1d0f12298f9e84414bea6821c9a84dffe3e7d468f",
+                "sha256:8c3bc947355d7455f1d31decbb109e29bef22692453ecd9e854d33049c91d3a6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-amplifyuibuilder": {
+            "hashes": [
+                "sha256:3c809d01d854cc408aa9d2cf74fe39bc1c219807311a9b987bee3803aed10067",
+                "sha256:fb381f23f8d03351b95efcbaa8cad18803a7e60b29508e28f2ae49f442917442"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-apigateway": {
+            "hashes": [
+                "sha256:596d2a63c8cdcfa17dcc3a87d8cf8d57992980d5f839ebf29d8ce36b2e8013e0",
+                "sha256:6e49e7ee37b1cc415a84ae549228a809b7b20e95689f36154443b4dcf345bd0f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-apigatewaymanagementapi": {
+            "hashes": [
+                "sha256:3b36911327a20381bbc2db7fb8acac4856d402e51853dd3f123e073b3acdb30b",
+                "sha256:c2c5abd4c84eaf39fee0f0ea178f839b2ae0b76c54684847cc761c7be3971ef6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-apigatewayv2": {
+            "hashes": [
+                "sha256:2c047ae5356b803052ded8aa9b8b167c8b3e1c27b7eed986d48284c32f68d309",
+                "sha256:5ed73ec991edb3a03f01e7a1f9b3ad7eeca9ab436e4cf1fc6344504297440fff"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-appconfig": {
+            "hashes": [
+                "sha256:a5dbe549dbebf4bc7a6cfcbfa9dff89ceb4983c042b785763ee656504bdb49f6",
+                "sha256:e1916b3754915cb411ef977083500e1f30f81f7b3aea6ff5eed1cec91944dea6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-appconfigdata": {
+            "hashes": [
+                "sha256:2bc495e6b6bd358d78d30f84b750d17ac326b2b4356a7786d0d1334812416edd",
+                "sha256:48c0b29a99f5e5a54a4585a4b3661bc00c7db40e481c5d014a4bfd86d1ae645e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-appflow": {
+            "hashes": [
+                "sha256:7113567004917dcb6bf7f1b3f323697212390283ae94c144163684c51bb55f03",
+                "sha256:95ec19609966dc13bea14b1a437be0f5a400cc3e4eecfa99f5ed0c1da59cbff2"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-appintegrations": {
+            "hashes": [
+                "sha256:cd2fed480bd4f287ca2f3c037f338b424faf507014d64b730115a3b0ae6c6e01",
+                "sha256:ed89a24246d2995f2bb10cab7e864e933f635dbfe55e34e41e03314056abfde6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-application-autoscaling": {
+            "hashes": [
+                "sha256:34562e1c9d3af06330bfdf3e1ae05450ccae9de2653c75186603454cbccc8dff",
+                "sha256:5313c153795c0042435d1facd1d9e059f82d32fb65f6858c893d3b6709efb8d7"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-application-insights": {
+            "hashes": [
+                "sha256:008983434621bb82f3ceda9c0bdfcaad5198da6e7809eca6b0fa20d5325dde8b",
+                "sha256:6a9c50142b6bc47fde1c041739fd6c995523a36131bdbde9714372060625eece"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-applicationcostprofiler": {
+            "hashes": [
+                "sha256:768bc0fa42a6c32701bf844fcd36098eb67ca7132e3c9a2a1b4804418912fa62",
+                "sha256:a02834736e72e0958cdda541b5ab2ac8fe1d3ae213ffe41b36ec2bfe06d5b6aa"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-appmesh": {
+            "hashes": [
+                "sha256:9acf074bff1f99083656bf33732a50f661c63f780bc97586390bdf0b755f1a85",
+                "sha256:b24cf20dea8c51358a999bf6bc563b044950d76b8f857ffac4a432cabf89df91"
+            ],
+            "version": "==1.24.54"
+        },
+        "mypy-boto3-apprunner": {
+            "hashes": [
+                "sha256:86da7fa634a457339039686bf83fd2168604880f33a9d10148f3f6ac20e4ba64",
+                "sha256:d0b7606093779ff016a6f7ba958ac50b4b670b47f3d335ac5cc6880bb3f9fb18"
+            ],
+            "version": "==1.24.80"
+        },
+        "mypy-boto3-appstream": {
+            "hashes": [
+                "sha256:140655ab73616933a5bf74ec944401836f73b03b3c34a8661f33de0e85729c21",
+                "sha256:2ac50dbc507e8bebd8a510358a801cd73a05f1cc2383cbbc70b8b7e1f96547a1"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-appsync": {
+            "hashes": [
+                "sha256:222d8c7d4f6f445cdaa5aa147a9a1c91045a2910cc89569735c3078355c2c826",
+                "sha256:a130b5b730f61c0ae1ef8cc9d3730bd7b4d99193fe26a43ae0000ce5304aaac7"
+            ],
+            "version": "==1.24.38"
+        },
+        "mypy-boto3-athena": {
+            "hashes": [
+                "sha256:1c7bb126f9c38a716a377ac1954332bc820809ade627f767a9eda61c59a87bb1",
+                "sha256:df40ec27f96ab45ebb98cc30e6417467fb6188216b3aed257a71b30277ed3a1e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-auditmanager": {
+            "hashes": [
+                "sha256:072f3542de2e645c35dab6b9343d63a335cd7ac7460439dba95eabd84f77f469",
+                "sha256:fc891e26910a2989c542488fcf74e48b8dc59306bad447e3fcdc29d6e2f17485"
+            ],
+            "version": "==1.24.39.post6"
+        },
+        "mypy-boto3-autoscaling": {
+            "hashes": [
+                "sha256:326d1f62c50dfa804925911edd93c2153b9238172c777d30d0c1fea95696ceb3",
+                "sha256:877659ba450caf4e0851bf82b8d0181447a9319775d620fc232a4545ec662cd5"
+            ],
+            "version": "==1.24.37"
+        },
+        "mypy-boto3-autoscaling-plans": {
+            "hashes": [
+                "sha256:6403217da152d2e11a0fa473f8a028e29b39a01b0a6beff4eb365d8ae6c71c01",
+                "sha256:eb1f7cc41d9ff08b3d4e7b91b07f78ec2b70e0254b35a7fb0a4f6dbbc636e22c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-backup": {
+            "hashes": [
+                "sha256:bc3e1e3c1fe41734c288b15e038b1053a9d47c063a0d4c81d2fe60a8858c15a2",
+                "sha256:f648481abf1273b7126fca93c1dd48ae7e07a9768282bb79e42a7b7315acf711"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-backup-gateway": {
+            "hashes": [
+                "sha256:082624ae4ed5b2aa0a4f9fba2cfecb1b2708b12e18f5dd09a9de5bb163f75dba",
+                "sha256:eef06652346eb656943a8c4b350c77cd2a7bf0b4905b0c28b3a9f5035645eed6"
+            ],
+            "version": "==1.24.79"
+        },
+        "mypy-boto3-backupstorage": {
+            "hashes": [
+                "sha256:d040ea8f86c987ce7875e11992f75a143e46e24eedde7fddc2054f9948ba4ed4",
+                "sha256:e9fe24551ba4475f7abdb2f1be15a045bddd684753cf9f3b1fae49ca90c238f5"
+            ],
+            "version": "==1.24.50"
+        },
+        "mypy-boto3-batch": {
+            "hashes": [
+                "sha256:6a94ffa7420d8f33fb7c10394f36e3508fc6f60670234f129020f6b09bbc2bb4",
+                "sha256:b215f5e5bc3e15059c025c5dfc10ac3c0be4e7d289126d351cbe2fc5a04665fd"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-billingconductor": {
+            "hashes": [
+                "sha256:48c7620ab8cfb900cbb3d290f417f4df35b62868499aa7a0e2fb29a68443e01a",
+                "sha256:e0dcb6e3e97b74b8a845435391ed1d07f02a879b89ec404ebb3db33c6d0347a6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-braket": {
+            "hashes": [
+                "sha256:249cbafa8b4ed34c40c915fada9a170d945e845bf993b3f99bf00e8184552a35",
+                "sha256:5eef69783e82a4a637346f6b880cb8d0b6321e8dfecf3504f13c7d1dab68bc75"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-budgets": {
+            "hashes": [
+                "sha256:7dd62fd8817514648df5e41e2dd765d72a3873c4355654a1afab25595a27d18d",
+                "sha256:dc2cde8fd77827b6dbb8728a55f28a857b8fa16367de63b34e1a9dbe85859e3c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ce": {
+            "hashes": [
+                "sha256:1168b5945b5c03933e2ba9027ffa4c77215bfd98071343b9785bdc4630fc7aa0",
+                "sha256:27499a4118e88ef9687721f8942ab3b66598ddccb75816970e86487e93386d0e"
+            ],
+            "version": "==1.24.82"
+        },
+        "mypy-boto3-chime": {
+            "hashes": [
+                "sha256:0ca0ef3bc9ab12e3343bad920ff4e2bfa7da6759140f8f9a7bae117047f01686",
+                "sha256:458cdfc4c0cb173fc6cb85f7ac12b635dd1990b2cede2a8046e752ee526fd660"
+            ],
+            "version": "==1.24.39.post5"
+        },
+        "mypy-boto3-chime-sdk-identity": {
+            "hashes": [
+                "sha256:ac30f49dbd75f18cf505568aa218dae12450806160907fffa599de8eeb9a66ca",
+                "sha256:fe3435ee7f3136008d5e387f0cbc5c56bbc82a6a6acde8cf2bf754c94867f307"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-chime-sdk-media-pipelines": {
+            "hashes": [
+                "sha256:6f6e2710fac51785c207a83836d6f873d32d910c3408847bdeed987fcee28828",
+                "sha256:cad53fd0ffff2bca7ea33a52b71da72b63d3a82175bb7f44e5afd7f758e0b0d7"
+            ],
+            "version": "==1.24.55"
+        },
+        "mypy-boto3-chime-sdk-meetings": {
+            "hashes": [
+                "sha256:3c8fc0afea6a304b46d0f289e46e30427c2b75a6e0dd9d7519c6a340428c9ad3",
+                "sha256:5fa5d9750c0a0b438193328b42291e5ab54027e494cb54d7315affab993c60d7"
+            ],
+            "version": "==1.24.46"
+        },
+        "mypy-boto3-chime-sdk-messaging": {
+            "hashes": [
+                "sha256:0e908139dc6b528c92ef2226fa44a2e8bd311539a8d84ffa0d18dd5557e19de2",
+                "sha256:32c567098d6c79752816b41d9a559de7998906f91ddbd7d23942c3f6e9391e75"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-cloud9": {
+            "hashes": [
+                "sha256:6beecee2788096df628e5b6c381c4393e24e522ebe0c27c4bde77ab9cd3de6e7",
+                "sha256:e994af659f1ff5fcff79083cc17ae31c3660b25643c6a0f25f8542b254df70ea"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudcontrol": {
+            "hashes": [
+                "sha256:8055f2d68a99ec9e56fce54ba33ce6e095785eb28a58e6c41e397a18f863b602",
+                "sha256:b85fbc77c899f0aa087f72f5b880089fa90fc1a135ca90c0bbed21a580bf2f82"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-clouddirectory": {
+            "hashes": [
+                "sha256:75bbecaaba347531afc84a744f5305134847d8d4fe2131a6e8555e58feabe532",
+                "sha256:85c70bde50ddb056bbe95afe64596b0e604e588836da705c4894d64a0904aa3f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudformation": {
+            "hashes": [
+                "sha256:b39020c13a876bb18908aad22326478d0ac3faec0bdac0d2c11dc318c9dcf149",
+                "sha256:ed7df9ae3a8390a145229122a1489d0a58bbf9986cb54f0d7a65ed54f12c8e63"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudfront": {
+            "hashes": [
+                "sha256:648e038905c2b7b26a352546221938b62418848738485aadf026f39eb39481c2",
+                "sha256:7e5593c058c487b8a42a35f48b5da71391b35a3a939687f372427ba28bd61da4"
+            ],
+            "version": "==1.24.64"
+        },
+        "mypy-boto3-cloudhsm": {
+            "hashes": [
+                "sha256:0d1df21857d8258e86e8c9798f82ec2b0bd09e6eacd73ea87d86542ee79bab78",
+                "sha256:856d0ef69a6ebfe7a648343d33db767e062a07a44e2173b74674a2958b048839"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudhsmv2": {
+            "hashes": [
+                "sha256:720728c71001337b0ff09b29a927decda9028215192467174bf8a868855e103a",
+                "sha256:e4dfd834f3a66cc013eb62bd7d46e688140c26f60b3b72bc1367607e7a2f0a11"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudsearch": {
+            "hashes": [
+                "sha256:5a3aa22eabb7fe467eca1dc6b86c279ea826f01667396c2da22e79cd8365149f",
+                "sha256:7fe685ee9f4f47ed0ee28e8ba83afa9f649e09d8eb9b356b1b8f56ac37b8688a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudsearchdomain": {
+            "hashes": [
+                "sha256:1fb0ba6576e2ea2f4eb2e911be1df9db86716a55be2c40f19c77b063f4060ea7",
+                "sha256:a2e2c92e9c939b4022a32e46a0d398d6166421f8193bd2b992c6bcd6f0b9ecdc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cloudtrail": {
+            "hashes": [
+                "sha256:fbe5c5d12697381b73f701deac06c8addb0fa85be934fbcb2e792ffd0bf8c9b1",
+                "sha256:fc7d4bcd5f6379e07290acf037ba1d53cb5c118d10392b0e3ab1b0066401b2d8"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-cloudwatch": {
+            "hashes": [
+                "sha256:23faf8fdfe928f9dcce453a60b03bda69177554eb88c2d7e5240ff91b5b14388",
+                "sha256:f8950de7a93b3db890cd8524514a2245d9b5fd83ce2dd60a37047a2cd42d5dd6"
+            ],
+            "version": "==1.24.55"
+        },
+        "mypy-boto3-codeartifact": {
+            "hashes": [
+                "sha256:595cf737a20ac26eef97dc1999f2b691679761cd35b4660a769a42b5801b6397",
+                "sha256:9b1cfcbb716acbacddd7d65decf55da78dcd1da3befd4431dbe104b1dead2893"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codebuild": {
+            "hashes": [
+                "sha256:ba11566e3fbf7a7e562aa8affc9af691d14d171cd16aa824475e7b64475c9a93",
+                "sha256:e8095b2a07c8287487bb6eb4fd64d21365102dcb825e63dd110a3639055bc443"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codecommit": {
+            "hashes": [
+                "sha256:07dfc2a7da3d3b95ae898eeefacc825a279eb9e78c0e5f1398afe92c11a9b827",
+                "sha256:398bd0e36871798ef4f1acc7116a2066438b9c5831cb500a03fb1a954dbf05ae"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codedeploy": {
+            "hashes": [
+                "sha256:0f3a581485ffeae43398c922f37f193674013451c93c02e7d4a93313811139c2",
+                "sha256:2fc04826fe118803de4e2356263c9ea5499eb51c704d92de46bc854f15ed7280"
+            ],
+            "version": "==1.24.84"
+        },
+        "mypy-boto3-codeguru-reviewer": {
+            "hashes": [
+                "sha256:6540d8c5127b1412480edd85ae134478583b95552a6db3e73146d2a2169bd4cf",
+                "sha256:acb1993ebc6811c68b9d3dcab0b38d2197e7991a41e563b6a09a05edcb031a76"
+            ],
+            "version": "==1.24.89"
+        },
+        "mypy-boto3-codeguruprofiler": {
+            "hashes": [
+                "sha256:26b8c2d710884b494b88f8543de5b5c7839ec0dd694c5101d279ab7bfd23dbbd",
+                "sha256:d1670430642bea41d483e7fad60a1d27f277a7b9c4255421aa48322bbdcf311d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codepipeline": {
+            "hashes": [
+                "sha256:a27ec674962f42da6d2a233eef52bd4252b5e3a83e7667e97198977f90bddb75",
+                "sha256:ab4915793a3abbd0bb5a46bf5b957df2fe59d814de8c947f86332140ff780d62"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codestar": {
+            "hashes": [
+                "sha256:a6584066b62b1b6ad066e53b6977df23d4bfe11b77ba4a766fa1fe9127529859",
+                "sha256:b171d09663f535db8392a033424a469c6c932192ac695abc97f9fa35af7f4509"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codestar-connections": {
+            "hashes": [
+                "sha256:49ec9a59c43ee9656d3b202a4a6871188279391eb062b11682407c6f72441c6f",
+                "sha256:6b2e6842b47a438549e8d457c63d76e964d6f9b7a1e187192d59078295768609"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-codestar-notifications": {
+            "hashes": [
+                "sha256:c68054492f72383fa21c8fa4177e9fab2eb5bc6f965c278700dbf9a31ea2c39a",
+                "sha256:ca9e602d270cc0dfec6f7be65954c39cc545b9021f40ae75e0095cad48be61e2"
+            ],
+            "version": "==1.24.75"
+        },
+        "mypy-boto3-cognito-identity": {
+            "hashes": [
+                "sha256:e145842d007e0c9c9ce55a515ae10361f2f1c942c3385596e542cd823bf4a847",
+                "sha256:f267fc201479016d1b4da710eb69e1f9d23df48444ebd8f022b2c37f9f5004a2"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-cognito-idp": {
+            "hashes": [
+                "sha256:13b587a0534d51c7327a64b01922d7af4b0f64265415b94c7e45a9d70f47b7e1",
+                "sha256:84390bf5e3653dbf5f05fc447c23e84fc3351d4e12e6b3c5d4227dbb519f572b"
+            ],
+            "version": "==1.24.96"
+        },
+        "mypy-boto3-cognito-sync": {
+            "hashes": [
+                "sha256:2d7f0045eb8f9a6066202808b05b3dc261d0b51c36effe731dfbc82447b36c26",
+                "sha256:995fcb5716877174f97d6db56b9d1ef3c06310d57cf5eb54473e1064b0eb41a3"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-comprehend": {
+            "hashes": [
+                "sha256:260ea983cfefa3a5fe8ba470591bd6b37cde5c18e87eb4b01a38d77727cde937",
+                "sha256:3356ca5d1c6ba60a87642a0f9be73aca16694fee11bb1b84c1f640e24eb5977b"
+            ],
+            "version": "==1.24.78"
+        },
+        "mypy-boto3-comprehendmedical": {
+            "hashes": [
+                "sha256:72c958799f4e70d6c35c665806d9a3f92fe6a2d6e97887b7b014bba9bb49203a",
+                "sha256:80e5fad489ba117490f63b51aa6486891695e1db5e11abb710c427a1a2e55885"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-compute-optimizer": {
+            "hashes": [
+                "sha256:008c3e64a71fb45d88722cd649056d3bfe274761503dcb123cedab4c81970fe5",
+                "sha256:ca8876155ab989db56c942e1b5131afe80372039480eafb04e6e06d0a0b60fa4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-config": {
+            "hashes": [
+                "sha256:c4fd305d45cc8be6a017b9161d6c5d2aa9debb3f85f075300a55a45285634f6b",
+                "sha256:df5e28af935329b656948908c4f32f44f5a63c65adc91d92fe0fdfba9402b6d9"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-connect": {
+            "hashes": [
+                "sha256:7b229bcc6835db34d066d7aa29276ab4548fc7b539179122cec9475f38473658",
+                "sha256:9adaa6315f527638bd6432efeb514ed30be6d2d81a5f1126899c87243049adf4"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-connect-contact-lens": {
+            "hashes": [
+                "sha256:af27ccf75d1132bff90e66912bd921505ca8a5b117b31f9048f93c98131712a4",
+                "sha256:da5cdfa05417a551e32565fdcbce3c7e90b3109da6961a6364bdba220d27c8fc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-connectcampaigns": {
+            "hashes": [
+                "sha256:bfb6ed1b90d7deed38afd7392a02e7a35dcf9464bbcc70d08121d31fb5410b51",
+                "sha256:f9d8d2707de935f4ffd54b126727d34f3488b60a1aba16561e3a542345ef9823"
+            ],
+            "version": "==1.24.54"
+        },
+        "mypy-boto3-connectcases": {
+            "hashes": [
+                "sha256:1c81365356a2e307f49cd8aa54931416b121dc8f1f6a8b8f969d98ce5367c5ee",
+                "sha256:d59195e9a1292892e644fae92402625af705eeddb21d3953bc96484f2d45e08f"
+            ],
+            "version": "==1.24.86"
+        },
+        "mypy-boto3-connectparticipant": {
+            "hashes": [
+                "sha256:5ac60f5a31301e62ffd4b350e26e6fb8e220a7590e2fc71eb0043a8a41616ee7",
+                "sha256:90ca2f07512ce1139102c579f3716052ce8939809da5bd955b0f9f61338ef351"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-controltower": {
+            "hashes": [
+                "sha256:d66b567b09c79016b8cae236a36a89d8bf1461230ca10542efe78b12d8d03ada",
+                "sha256:ed079edcb1043d2c3a7d305b2f151a017db1612d78c0c6fd24f0188881f3b8f4"
+            ],
+            "version": "==1.24.65"
+        },
+        "mypy-boto3-cur": {
+            "hashes": [
+                "sha256:b1ebcb0c8a2d08760f97a2c80d17640a73d078722b50d6899e6a36bf2b1605c5",
+                "sha256:cd0a469667df12d64261cd670707b0295fcee4d1475b17ffaf68b74ee38133fb"
+            ],
+            "version": "==1.24.81"
+        },
+        "mypy-boto3-customer-profiles": {
+            "hashes": [
+                "sha256:5862d6c9de29007d05b3467872fc2279d2ab0cb06215559bf0d2797bc36a0fc4",
+                "sha256:9d49d269721b6a387da26a7e7a6fecc25a08fb8158bc4c94fa2585d5a165f24f"
+            ],
+            "version": "==1.24.72"
+        },
+        "mypy-boto3-databrew": {
+            "hashes": [
+                "sha256:5bd59836b5c543e4697049ea4c06ed148b46ff19f0fff630dfc195f694be8314",
+                "sha256:df47d14e992b9f3516bdc0e302168af3f2096400cfb253c9e41b978dbc2cde1a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-dataexchange": {
+            "hashes": [
+                "sha256:bfe94afc07770175797256c967d1c5a1405d943ca1e24b7ad7ae90b713b1a2ed",
+                "sha256:cac2a821e66465afd6b0f0cf6531dc7f4419da1134951690e9d109a8aacd2af3"
+            ],
+            "version": "==1.24.68"
+        },
+        "mypy-boto3-datapipeline": {
+            "hashes": [
+                "sha256:176d7eaf0db82074adbbebf8c72a51ea4865261dc002188877d73addf4f43343",
+                "sha256:c88ee7d283889a76cdf6ff00a9259a02e68fe99a6344f33e33c7807663720624"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-datasync": {
+            "hashes": [
+                "sha256:5b2684d3d6ebe06d45b642fe6774fc83b904717f535f7593a4083e53fbbef649",
+                "sha256:e7d9e1726e42248088a19bdf2dfb3579c69aea91f2ae4e2f73297a543c78be2f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-dax": {
+            "hashes": [
+                "sha256:8d55eb0d11a07dd9a36355eb23107b24aa95a6a39b0a119db9544106e7dea9fb",
+                "sha256:98d448f0816b271f6804de8110b23ffc827da86348fdb3909526702719db0e28"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-detective": {
+            "hashes": [
+                "sha256:59e5ffbeb435545d006f5c49541441d8a1f0ee29064253cf178472284b38df1e",
+                "sha256:ee95b5aebee72ec12fdffcde11d44afe1a3c2d54d0c4f9d9b24f83a76906d1e3"
+            ],
+            "version": "==1.24.38"
+        },
+        "mypy-boto3-devicefarm": {
+            "hashes": [
+                "sha256:86068eb29fc44124a629071967f94c6fa5f46531be3721dd5a524372f7baca59",
+                "sha256:e8d06f7ee3206643bf7dea2d9e33b1eb58a1325fa0d5b59678418b92e0d2761a"
+            ],
+            "version": "==1.24.79"
+        },
+        "mypy-boto3-devops-guru": {
+            "hashes": [
+                "sha256:0abbb6b3b2eb5466c90754d2b0a5f77c0739ae1a6faeb1846fb5ebb161cd40ce",
+                "sha256:89418bf156afdc7c84c04b4035dfa790160c9f9a92265ffe4c71947fadb75443"
+            ],
+            "version": "==1.24.95"
+        },
+        "mypy-boto3-directconnect": {
+            "hashes": [
+                "sha256:92941b6468b795b0f903363ced9e76e03bacb29a9b5fca4d50b4e5faefc7d2c7",
+                "sha256:c607863d7376d6cc7c6ff3995df40a0edff8bc6fd96b4e169317aaffb3458ca6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-discovery": {
+            "hashes": [
+                "sha256:4fbe7e3e3fe94ef97fe9e8b8409fc76f6b1506114382ee8ec4f277213fdac55d",
+                "sha256:d8631453e430eb92f4e74915c5fead993f34fa9394a77c7090a2e37164414003"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-dlm": {
+            "hashes": [
+                "sha256:a86cf9321f8b25179876eb5c616388fe2ce7db9833648aab1d60644c72d5fac9",
+                "sha256:dba5dffae08e5cba0f21420868e755e206e0cc630480bb4b7d5d35dc322d4f14"
+            ],
+            "version": "==1.24.84"
+        },
+        "mypy-boto3-dms": {
+            "hashes": [
+                "sha256:8746f648d122f22aee1e7d33a31057eeda0efc6141c161bf0b66c28e75828470",
+                "sha256:ef625fdd6c59dcd55f43f02c60ec188ae3bc4db128ef1a1ae14bdf69b4597a20"
+            ],
+            "version": "==1.24.46"
+        },
+        "mypy-boto3-docdb": {
+            "hashes": [
+                "sha256:78629e663dd1f760680d231ffbd28c1adf4727cd20b0c9f4502b8cc5e5df94c6",
+                "sha256:81290f835b25444972bcdf9faa0f2caa49721c1cfdddc6843614b208a9d097bf"
+            ],
+            "version": "==1.24.57"
+        },
+        "mypy-boto3-drs": {
+            "hashes": [
+                "sha256:9749fef5afab63c7a95a0e5d23535f249c2e79f4062e460462ade3cdc3d13b4b",
+                "sha256:cc7bd64d66e6475f891d7fbdf1dd275317e46841c9637fbd53a1c4fe1366048d"
+            ],
+            "version": "==1.24.72"
+        },
+        "mypy-boto3-ds": {
+            "hashes": [
+                "sha256:5368bac9cf74576162c9578cfdd5b6dcca0ac738030303b1a354b9a65042b91d",
+                "sha256:c923737bec7f39f7a2d6648da5123349fb24df43e5e388aae298033b8f395276"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-dynamodb": {
+            "hashes": [
+                "sha256:1111c2eb8129bf8c09b5423d95ad483943f5fc08d745801c356f6a1b22b04b37",
+                "sha256:7c5b4dc26e05375d3a2cadc28b253a38060c27aa4d6a9394b3d5deea45171f91"
+            ],
+            "version": "==1.24.74"
+        },
+        "mypy-boto3-dynamodbstreams": {
+            "hashes": [
+                "sha256:9b2b544f509036a715e665c59fd054f62ddeed720212509821c18e46858c0716",
+                "sha256:b15ab40d7eb55f2b90dd0d056d622fa2509904d0032edce86335f02a930fbba6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ebs": {
+            "hashes": [
+                "sha256:0479991e3d3f32ad2040d66b7736c50a624f7d8c4162fd851dcc9989d04f727c",
+                "sha256:e23c37976bca283d8fb9bc6077c3d1e40157053f145eabad9cc5e80aa6222eb0"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ec2": {
+            "hashes": [
+                "sha256:61885f6ccb401facdcac14ef330578f228aaba4e420a42b1a8c48ad59e3cd5bf",
+                "sha256:ecd4e9a81cc3bc4e257524721c805bcb455fed61e34a208c3f12446169fca70f"
+            ],
+            "version": "==1.24.86"
+        },
+        "mypy-boto3-ec2-instance-connect": {
+            "hashes": [
+                "sha256:383845cb917d6060cfb705d4559a89a8a52aa402a1fd8dc6e6716f9d1076547a",
+                "sha256:53291a294aa0abbad17f88a5ac837f7aac78219108025da7a6527af02815eee9"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ecr": {
+            "hashes": [
+                "sha256:570e4320834ab4dfdf072b1847958b60405ad567865f3ec934d0f9c99f3597ff",
+                "sha256:dfb666c4e8c8ac3af77cdbecce2309e093b326608b77fcbe2b7439edb05e9343"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ecr-public": {
+            "hashes": [
+                "sha256:72f4f26d85678498c5d0d08040ccbc2f9433ed55fe279e2a742ee87f14d48362",
+                "sha256:a1ec5602d28951171f1a92020e4690bf88c57af5de80070e891145b58835399b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ecs": {
+            "hashes": [
+                "sha256:b982976eb232871d27dba7fc8a5d0ef3b181cd33908c0a2a083fe01e7c3e10d7",
+                "sha256:d09574febe2f0087dc4523fe7cad645189d6ee26f8f6a81c4014ff43f385ae5d"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-efs": {
+            "hashes": [
+                "sha256:a23fbcd04d6b21d715f1c8867701978d9f542e749f1896a4be0b3bf080115e48",
+                "sha256:d33df74bd1f83f9c91a566fda96a01a9383a2a80d0e0a1048946d37691d3ed4b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-eks": {
+            "hashes": [
+                "sha256:4c6f38cb04abf11b349d2218fd29b2508334850755b25c4da43622be0f6f3c7c",
+                "sha256:c63b241ec4979bbd44e352285b97b05ce5180729c2a2ba80a886bcfd493cc71d"
+            ],
+            "version": "==1.24.71"
+        },
+        "mypy-boto3-elastic-inference": {
+            "hashes": [
+                "sha256:9de80bbdda1ea112fef406be946f3480638e841cad9451803f3dd6246a7f3d14",
+                "sha256:dd9dd3c21117fdca3b924dc5762315c4b4a2ba099240ea48546c841aa2aec23d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-elasticache": {
+            "hashes": [
+                "sha256:180469910c1fecc576f712b85cc8858724475dd279b97fa1f2068de1384450ac",
+                "sha256:3f9b2f49394bdace6e4d366652f269a405ee3503ff54ec880f8451b960575b99"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-elasticbeanstalk": {
+            "hashes": [
+                "sha256:a6d57995ce81a43515502fd588b3ef5db950516a21ffec0248392953db00761a",
+                "sha256:b39d705bf8797341c6082925218c158ffb97cec1a8af699af9e6a0c8601a1fec"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-elastictranscoder": {
+            "hashes": [
+                "sha256:b26364169b05a2c4f96ec76dac6e24c3999ac27f1b345636599755046365dbff",
+                "sha256:e3c46e0df5f79fd8af8af9b8bff1eafa220087e8c580116163c5c32f4baf2272"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-elb": {
+            "hashes": [
+                "sha256:a8cb4cdac34440063fe57abdc7cf431203ee1aeeb8ba805937b279a45d9b1fe6",
+                "sha256:cfe29cc326b4aeb387696d83a9fcd1901fb1a14420d122d4750287a569b11a4c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-elbv2": {
+            "hashes": [
+                "sha256:0a3c6144f1a3c01e36cdb77e1c0c1cb8118299760ed8184434a865743ae25ea1",
+                "sha256:8d22383a9728de8cec6f1b67f30cd0ad978ba8851233d28aff5e80cb0f80e333"
+            ],
+            "version": "==1.24.89"
+        },
+        "mypy-boto3-emr": {
+            "hashes": [
+                "sha256:52a66b51f6ee04b452b848b809910d4382c83a1045aac87ef3a20ea74112941a",
+                "sha256:cdb62ab8e1997dac931a0319dd647525f34794f9061bd40e4d28a33022be5010"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-emr-containers": {
+            "hashes": [
+                "sha256:30480a8a79f25f2205585148da64e9f0f98cbeb5d008d36cb02137843660c3af",
+                "sha256:3bf48f19e04c45649806a2112816b66c71c462f63d222ca775199b911323f88f"
+            ],
+            "version": "==1.24.69"
+        },
+        "mypy-boto3-emr-serverless": {
+            "hashes": [
+                "sha256:185f9fa3670f7d17930f8a6ccfe505559f25a51768b0d0c0a7706a9e63c80af7",
+                "sha256:e1fc1b8d8c333c4240d61a6cf5e8a473be79d369b4673c092191d731570d8d86"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-es": {
+            "hashes": [
+                "sha256:6e199a025d56e6c5ac9292efc5d915810bbc24135a9595b395177892cd62b935",
+                "sha256:9293798428faf31d03d620fb2230bc6914dfe9dd06ad93d2d0c216596bd4dbc2"
+            ],
+            "version": "==1.24.40"
+        },
+        "mypy-boto3-events": {
+            "hashes": [
+                "sha256:c663930ad7b05e90e30b2e0447e55bed092ab3eaf0cbfa202769bc8597f9857e",
+                "sha256:ea7bcc3e1e71572f5038d7641805518195bf00e149f68fee559346a441623fcc"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-evidently": {
+            "hashes": [
+                "sha256:1f521e9bc207f472e6ae7a3ec804819da03701a0a6dc6a583ddbb1f9d3b600bc",
+                "sha256:f7816e96f7ce98025ddb4c0235c44d88bfc62b42852532991ed32c0c5ffdb248"
+            ],
+            "version": "==1.24.72"
+        },
+        "mypy-boto3-finspace": {
+            "hashes": [
+                "sha256:4cca2528d817cece1d35ed378190a0f108eed535f290e3aa78ba1dc82a90d8c7",
+                "sha256:8b0c6896c3d15bf20f5b53fe546dc1675b968f8e235b26d23f32de0f17faa71d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-finspace-data": {
+            "hashes": [
+                "sha256:179597d8585d4b3f06ad033ce0460f70dfc30c88018043ad60c5ebb09892c09a",
+                "sha256:7ea18b0120a31df8daea3e87d5e2f6a1e2f19343abad3ec30d36f7cf9b090505"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-firehose": {
+            "hashes": [
+                "sha256:1bd55bbeadcae837a75009e0d5a6d0a2e84e755d182cd1e4d2400d1ccd24303f",
+                "sha256:40b94f0f0bf3238967cba81f4bccaa9ea9a72fd85700be651583491c58aa16c6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-fis": {
+            "hashes": [
+                "sha256:c727643b94f84e2fa5870b4547da1f39869ebac70dd798833853be8dfa5914aa",
+                "sha256:ec110b07ecc549154421be3f5e7edc9a87ee3cd141ff86d0c74f7dcb3b1cc0f4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-fms": {
+            "hashes": [
+                "sha256:73ca753ca1712c93d492d5406482bfc71da4b113af3061fab118e732c4b39300",
+                "sha256:996f968f1d1987d9762b21b43c7f5a770391c3955574c11e17b1a1dedfa02496"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-forecast": {
+            "hashes": [
+                "sha256:6af4bb047955a3e54d009f0c9f27b22cb87ef509cf82e1661b0e1abd6df3f85e",
+                "sha256:9ee5134bef1032705b7ea122c918750b6900404292f380cb8f38a91cdfa68b4c"
+            ],
+            "version": "==1.24.57"
+        },
+        "mypy-boto3-forecastquery": {
+            "hashes": [
+                "sha256:701f2c40d58bae2fd42f206e49d7de1b1edbaccdd8c0b9ac917fd1317571d1b8",
+                "sha256:83234ed27663d500797c329b9659067f6c28357c2771cd5028a28f6c82880c41"
+            ],
+            "version": "==1.24.57"
+        },
+        "mypy-boto3-frauddetector": {
+            "hashes": [
+                "sha256:278773a4ddc5baca7a8ba193d94b5398f1c292ac5b5f0df6ae300d33d21bc4b4",
+                "sha256:9dfca68e0e0dbe7c5b3f45ce8a891def74e8659eb30b2e1a1a77f73eb27bc7b5"
+            ],
+            "version": "==1.24.93"
+        },
+        "mypy-boto3-fsx": {
+            "hashes": [
+                "sha256:25577cf1de6c372cd377576ecef22a07592c3b572561eee3d4c9475f6779aaaf",
+                "sha256:b136f61f6115c24d87c0ccedae30676da1a159681112b5276361cf3621983fda"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-gamelift": {
+            "hashes": [
+                "sha256:dfb0b5f9f77e2fc1c5acdc8a9617816b0b8aecc80a7f9f3635ba3ca24c3cf5c8",
+                "sha256:fd8e6988de918fed55843fcfd002e97f7de0e0b696c78d6d4a2522a80d2d7f69"
+            ],
+            "version": "==1.24.60"
+        },
+        "mypy-boto3-gamesparks": {
+            "hashes": [
+                "sha256:7f43ca29a345ae1976328870022e18f88aea9bb926323f904474a202b4a0a3e7",
+                "sha256:834ee87c07f3dc8b8e3262a9cba495af12c34fe15d38d7912517b67874ca114c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-glacier": {
+            "hashes": [
+                "sha256:eead7617221eddbf1ee5f47040737e62a252163474af57fe115bd4d60d5be010",
+                "sha256:f7e98fd4cf640756d2c49fd7fb912e53ea17fc8ac99683dbd324940505e449bb"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-globalaccelerator": {
+            "hashes": [
+                "sha256:9d7b0071e542bc4183475ca48b6878cca36abfdc1f8a5ef02910a1adc96c2be1",
+                "sha256:d8b81bc9b209dc08b6b1517cd371497d9fac376944411b10a530e0eeb4b8de0e"
+            ],
+            "version": "==1.24.95"
+        },
+        "mypy-boto3-glue": {
+            "hashes": [
+                "sha256:26b95808453a693da82a28f3520d85cc383277c5e87468ff74708445d3be9dae",
+                "sha256:6226e0b826f5598fc91c0da4279fd9b63d025bc51bd9b336e3240d8ab56d6071"
+            ],
+            "version": "==1.24.87"
+        },
+        "mypy-boto3-grafana": {
+            "hashes": [
+                "sha256:793e1da912d197d2d570c98a853cb40253b0c0751810d19025b437ad71cfc4e7",
+                "sha256:d557a2470d3a297c02562d5f96c64bb727e9a380100ff1778f81d696cefa8f64"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-greengrass": {
+            "hashes": [
+                "sha256:68997bb089b749abf1e3b1452d76a8b155ae2ba9cf085700e6350caca325c513",
+                "sha256:e9ed779579f44a94ac09bf76923f95efb9247be21ab485dd9af80bf6f35901d0"
+            ],
+            "version": "==1.24.92"
+        },
+        "mypy-boto3-greengrassv2": {
+            "hashes": [
+                "sha256:9a36354ac461813aa3dd12bead2a28790961f2d4677dc10cec081883f989849d",
+                "sha256:baf994652489a05f1ffe8e9e046e8945d69bed6241879831db343e6dd80ce593"
+            ],
+            "version": "==1.24.89"
+        },
+        "mypy-boto3-groundstation": {
+            "hashes": [
+                "sha256:45d01e60628cb87b7cf280f54749f95f297654ee22ce3a332baf2f8e3a08af4b",
+                "sha256:67528ee31afe277dd17fc6e939bea5815fc314345041ffb871987c45dc42db71"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-guardduty": {
+            "hashes": [
+                "sha256:72af179350a28e25c1ba37e1276e091d905e29e6537fcaa8964629944334e17d",
+                "sha256:aa4dc9a30a8cbf0ed32857399a02d36d867e7ca5f2b84178a556c0d6d8608de7"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-health": {
+            "hashes": [
+                "sha256:72d836b50ef5a3520ca140ef2dbac3feaa3bd8238a659cf2fa5307147b19c9a5",
+                "sha256:b66c065b84838c219177d598d3f6a9aa4b835e8244ec99ed5315580d1ca25b23"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-healthlake": {
+            "hashes": [
+                "sha256:8b97fa2ae9a8f26b6ccd512920ed3e0965bbf5b897423b0427417df7ec987944",
+                "sha256:8eb48021283243282cba5c3e0603214ede89ad8361688e1e366af1dbaedc5012"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-honeycode": {
+            "hashes": [
+                "sha256:5fe4630838658d55b0add909099073ae71c9d01c8e45c7ef9282510dd4b9d19f",
+                "sha256:add76cf8c6e1d0475198cb5b76878f7ba4f9a850bddb8885144da1bf1d9f259d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iam": {
+            "hashes": [
+                "sha256:d4f9a53a75385412e0b488fb104eb01eec0c0d103f7eb8f1e3f26b61790c6187",
+                "sha256:fb7fd7c76bbe9ee09e00bf748936829d376a6ba72f04efbe06b42a2877b1898e"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-identitystore": {
+            "hashes": [
+                "sha256:42e78ba0c5a87687c8023bea20d4430007230ffd3d42fb71c610cd63944b2631",
+                "sha256:72f33fd68b837c3e23a0d6338827030d41c8e6a5c3dd808c4dde8dd7927dc63b"
+            ],
+            "version": "==1.24.79"
+        },
+        "mypy-boto3-imagebuilder": {
+            "hashes": [
+                "sha256:7658e7e1243726b46774e2b18ae8ebb8b6c8fe055bfe101041a1d51d60fdf8ff",
+                "sha256:a44c4181f57d0ca32a9f0df575740145c3f4d188baa02ee380567db2190d751e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-importexport": {
+            "hashes": [
+                "sha256:88170eb75029b71be2351ace6c78bc0f81d89a946e1160125e7675ae81492fdb",
+                "sha256:c697461dfd36266261d3a1695564c21cfe839cfb35900810d6be6e5c3377860d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-inspector": {
+            "hashes": [
+                "sha256:97eef7b494638aaa4d5fa5cdc10f35f1ad5c043e717df6c6103f9fca09fcff7f",
+                "sha256:b6a46eaabfb49a78fc081780f5f2e66ffe877296d3ecc8822b347c5c02046c4e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-inspector2": {
+            "hashes": [
+                "sha256:085b34b18bd5b295c8fd86ddc4e91a4c7bf328e851907e6ab8fcbcfb47d0bcfe",
+                "sha256:e081ad1ecfe4ab167dc88bdf1b653464f05971de8170541a58f6f8eab3e1d050"
+            ],
+            "version": "==1.24.68"
+        },
+        "mypy-boto3-iot": {
+            "hashes": [
+                "sha256:e846232dbace45acf5123432d7ac45a4ff6384e662423ab350263cef3b7ba7a2",
+                "sha256:e8b6f44e611bab5225ba936ba28d4a093073f1c8f188312f7111d3c9a8511239"
+            ],
+            "version": "==1.24.46"
+        },
+        "mypy-boto3-iot-data": {
+            "hashes": [
+                "sha256:988abde4047f7bf3cc089cdaac226e6e29379d3dfce95606ed388876a77e50bd",
+                "sha256:af20347b15f6d29ee70971c94e6374f65ede3b233f51ce1be4d9f8907ddb373b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iot-jobs-data": {
+            "hashes": [
+                "sha256:832802ae6931d510f833eb959ac03e9e42bb273ef22aa2d922f8beacab5e5560",
+                "sha256:e2423143137c9c2307696b0d2c2793b81f8fc561bb45198af80849523f8c4349"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iot1click-devices": {
+            "hashes": [
+                "sha256:686157fb0cc5eed7aa41ce6269287ad4d21cf13d2ba78d94b4f107784f94a124",
+                "sha256:89b26d0cc6f12ea7d1b7e7d9b49ad99c285c389717fa1624edcb5a559511c495"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iot1click-projects": {
+            "hashes": [
+                "sha256:4912bd390fa2925ee37a43f0f7a106d493bcc9a63eaae131733b6ca344621927",
+                "sha256:dcb3693cc73c14007fc435fcfbe06e3761714bb376a4d60dd34f86386b19a03b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotanalytics": {
+            "hashes": [
+                "sha256:c08589b567aef9b22050363794933c218f74dfb6185c25393db0e437732208be",
+                "sha256:ec19f30415ac3302e115d871ff64906af66384afdbe8ac31ae7c24267ca314bc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotdeviceadvisor": {
+            "hashes": [
+                "sha256:205930cd69981322b8b5f97e8718f02cd74030fdbecd840859ae9deba5674d96",
+                "sha256:31953a2ad79ecbb101b8cec4a7e1e714432a974deb5cf8393c49389c01623140"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotevents": {
+            "hashes": [
+                "sha256:7a82b0a4eec2a9c48c0b254e11f26a9698862c14c0f7c71d499b34c79e3e887d",
+                "sha256:b3df30808ee68b103e27526a5ac7b71d33e69713387deb3bbbd15f5a1d495ef2"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotevents-data": {
+            "hashes": [
+                "sha256:20591ff94e26da2725bcb40ad3143311517da8a21571f2420164bb74254910ee",
+                "sha256:55a16e800389d285753edf17acc02c6d2f8130bae72a40023f8916d1ff38fc39"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotfleethub": {
+            "hashes": [
+                "sha256:0046ca8675ca6789fb5987dbf5db9270d312adb5f736d6fe0d585a49789d381a",
+                "sha256:5b761c8cf7daf2f5170134efcfa1e5d16624b3b654cff6de4441dc03e747c56f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotfleetwise": {
+            "hashes": [
+                "sha256:30c49804975a5500d8ac164b46eaa45e360160d82d61ad4f5f8da0db10de7df1",
+                "sha256:9a1c6230dd4515e91eccc295364e79aa1a9dd9b9a41e53b4029c6dc66f790589"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-iotsecuretunneling": {
+            "hashes": [
+                "sha256:f4a96a2aae9025e83d1cc13fa0373a62a45bbfad860137a7f05bb820aa9fcfa0",
+                "sha256:f60804f4490d63e353522b5dfb0653d59e5e614681297c75762b0acbd0873dd9"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotsitewise": {
+            "hashes": [
+                "sha256:2f77f08fbfcf411739de49d399951967fe0859e474a06a2b401b44eda4a2c90f",
+                "sha256:bc5fcf029268696bfd7f5d9561e69171b7b54716f7e02f2a631cf43dead5478a"
+            ],
+            "version": "==1.24.68"
+        },
+        "mypy-boto3-iotthingsgraph": {
+            "hashes": [
+                "sha256:0df446c55320361f38bd4eebfb7d278d78a4b8a1aa73c43e6f7985887f7545bc",
+                "sha256:8ba5ffffeecc9959b356d502f8ce28f242cb30c32889d9c47d38e94db50cdf8a"
+            ],
+            "version": "==1.24.64"
+        },
+        "mypy-boto3-iottwinmaker": {
+            "hashes": [
+                "sha256:59f167e5a1f514a84e32e200b35468e2d42fcec0d29ab12fae4a759b893b11c5",
+                "sha256:7566476595cf742ed89e029fb0223e9b5b674e4b7046e8d4ccfcadcaff8ec2f1"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-iotwireless": {
+            "hashes": [
+                "sha256:16cfb844b9ad918e3cbc0b5aa23590fe426df2a43fb13c54a90f5a25ecf75beb",
+                "sha256:acda1b0cf087989def98a677932e001be3e49f9cc90b3348862272c4d0c6b35d"
+            ],
+            "version": "==1.24.60"
+        },
+        "mypy-boto3-ivs": {
+            "hashes": [
+                "sha256:39cfdde851debf218dc7a917853b75e1704eeea979eafa2f6ae445e731b07d39",
+                "sha256:e941cee6353f365200d709687fd7b041684d4709e0b72889778986d3010a6db7"
+            ],
+            "version": "==1.24.64"
+        },
+        "mypy-boto3-ivschat": {
+            "hashes": [
+                "sha256:e0d070e4b21cf3fa002dd0738e832134ebbadbe7f4645a7ae31c99259211c700",
+                "sha256:e3b91cbf8a4665d34a71c57de607460c864447a2d92b43121ca842187aee068f"
+            ],
+            "version": "==1.24.60"
+        },
+        "mypy-boto3-kafka": {
+            "hashes": [
+                "sha256:3fb7bcd09d0c674b6d2f13c5b2f7b590acbe40f2b4b6f14736bceb309c54e690",
+                "sha256:4a8bbe19b445b9b03935ffe0ea20cd0a140af02413d63eee410d32ceeaeeeef4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kafkaconnect": {
+            "hashes": [
+                "sha256:c6d9a2b22e071c640f350479c67517708339d9a67bc236fec256e2138e10ac4f",
+                "sha256:c79a90cd061b679ca7dedc399e4d860ad7536ee3f6c9b8c2d6ea6b0dc8246c49"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kendra": {
+            "hashes": [
+                "sha256:503a6f23eb2dc052352f353f2462fde3e91e173631818ec7c13e42a17f5e7c1c",
+                "sha256:fdc3e6bcc321a3be48d988d4739a0c3d84a9618a9380b79248681b74c6531a06"
+            ],
+            "version": "==1.24.82"
+        },
+        "mypy-boto3-keyspaces": {
+            "hashes": [
+                "sha256:711732cc5557b9c1a42c6c5e343f08a8a860508cf1140f0634a81df783351fd4",
+                "sha256:f4b193f8223a6d1765d3db5858273f013af5d470947971f4829d5af04aff6b40"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesis": {
+            "hashes": [
+                "sha256:5518db30bf0726d8468c9a72bd389bb25400caf613f137a6c0220bc2eb4a3df1",
+                "sha256:f91357991eaf094277338cbb266e1b7607a46db16ac04d4b2cb1e4960e7ab30b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesis-video-archived-media": {
+            "hashes": [
+                "sha256:3f2989822851cb61e9451b4f508b8e74199b790d3f3243fd4e997f39575d8310",
+                "sha256:c2bdad1cfef4d7e2bc4337a55c0fc522963378039bdb4a893a2772dd1fdc5d75"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesis-video-media": {
+            "hashes": [
+                "sha256:05c05b91aef944bb11a332b1f7d8082cd7d2f75d1ae601d19aa22bd45c0e736e",
+                "sha256:e0ea6b5da5e537a84dbdf914cf097837c25a0acf4d2a8f6e63aa218a26d35ec7"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesis-video-signaling": {
+            "hashes": [
+                "sha256:2dfab1df36abc8da9fae0cdc0fdf0f234dea7279d001f9abff731ac588b5b476",
+                "sha256:92986bdc0f8615a5f1a8a4b48a407566670e9fbcbeda1177eb9978b7b2552866"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesisanalytics": {
+            "hashes": [
+                "sha256:a9a5248557da449616dc04c3dc082c208fa76906745aa254fefacd6b5ae06d98",
+                "sha256:ec186ba264e8a2970e6d5339fce6ff381236b0c2ab5827dda0949ba558e14d7c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesisanalyticsv2": {
+            "hashes": [
+                "sha256:377e938014f46be3a81a25fdaf524b8246d2f65701baa6dc7363c54b497e1078",
+                "sha256:3caf23d3508b7dc2075b7a4ed284d2f91dbec969958db597305ffc61ffb10ea5"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kinesisvideo": {
+            "hashes": [
+                "sha256:53a0f63d5a46872b894294cfc7a63aae7c9edf54c4321f49851a14dd9a128f9a",
+                "sha256:fc9746de72a8e6eb791f09c05f7fafb013da104db3c72a937a368925f0b49723"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-kms": {
+            "hashes": [
+                "sha256:2ed78ed8e15262fa181d680fef2a0d6d7cc144499316419645176877784170f5",
+                "sha256:4f2638acf85aa26f618696680387635b378ad3c646746215cf6057a586d9c0b7"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-lakeformation": {
+            "hashes": [
+                "sha256:0b10f7e1d4b4440dcc4c28610a8ba51aa30d623835aea8ed97e2e41066c3295b",
+                "sha256:bbbc995d1e926e841a04fb5cfe4b98047a0c1531e1137d8a663a9bc42a2461f8"
+            ],
+            "version": "==1.24.54"
+        },
+        "mypy-boto3-lambda": {
+            "hashes": [
+                "sha256:231b6aac22b107ebb7afa2ec6dc1311b769dbdd5bfae957cf60db3e8bc3133d7",
+                "sha256:c76d28d84bdf94c8980acd85bc07f2747559ca11a990fd6785c9c2389e13aff1"
+            ],
+            "version": "==1.24.54"
+        },
+        "mypy-boto3-lex-models": {
+            "hashes": [
+                "sha256:d2fbbfa1fd321bf0bd910552559d400953c20ad0b3ca94e6431147df6808237c",
+                "sha256:f14a9d922c1c469d12d11e35c840f2ad7e7c6f31526376760d2093f8732f7368"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-lex-runtime": {
+            "hashes": [
+                "sha256:45484df61cb2a4928113b1ff67a808e07bb6f0a5bdc0fff8a73754db6af10e7b",
+                "sha256:c8c00d2338a33bfee8cbccb8923a0f638cd0a7bfa2b6e48902739b58dc921707"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-lexv2-models": {
+            "hashes": [
+                "sha256:c69752368a4ec1e43ada2702fafb733f0fba86e49b559f8c54b3f3e312a5ade8",
+                "sha256:dffe9beb80f3105ffcd5c8f2800a2c89b9f54cddc9bb4a1cb44be3bc483a112b"
+            ],
+            "version": "==1.24.80"
+        },
+        "mypy-boto3-lexv2-runtime": {
+            "hashes": [
+                "sha256:94c4fffcb5f0b483333b5203b0d3480cfe87d7ff711d16e2a0f9c0cfc434365b",
+                "sha256:a44f42b12edc8d18cc3bd644eb3754d019d08df1d3a5bbdc91f0db2bba19bf65"
+            ],
+            "version": "==1.24.70"
+        },
+        "mypy-boto3-license-manager": {
+            "hashes": [
+                "sha256:1cf7421cc9e88a5ba5785bfccfc87ff70e8129490b02b02f36479c3b893e3b64",
+                "sha256:fe1aa9329bc313a6b3c0cae5d58799bdee14d08e4b631d73216d9bfe05075c3e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-license-manager-user-subscriptions": {
+            "hashes": [
+                "sha256:6d2d35ce561bfc31cda8b0da5a5f708ecf9a8df99d4ca9599c27f804ec5abe78",
+                "sha256:a2f707c195ce6fb944837c7fb9ceadfb4628d69e17f8659a380bacea34fd7bfb"
+            ],
+            "version": "==1.24.44"
+        },
+        "mypy-boto3-lightsail": {
+            "hashes": [
+                "sha256:206aa2eee99465e2df18e50d973984276f01756ec3fbc9907677b529ffe4a37a",
+                "sha256:9b82f52884cee6348c3d0e508c24debd7ddb74db95d1bef78aacdfb327b5a638"
+            ],
+            "version": "==1.24.80"
+        },
+        "mypy-boto3-location": {
+            "hashes": [
+                "sha256:20141ff1dd331fd34f69ebf31d67b6a6afd268ce3a824eabc15fa8d8c2ded133",
+                "sha256:fb37e1a78aa716c47066f65abb5da72f9ce8beb634b2a5126d54a7017d3947ab"
+            ],
+            "version": "==1.24.82"
+        },
+        "mypy-boto3-logs": {
+            "hashes": [
+                "sha256:8b00c2d5328e72023b1d1acd65e7cea7854f07827d23ce21c78391ca74271290",
+                "sha256:f96257ec06099bfda1ce5f35b410e7fb93fb601bc312e8d7a09b13adaefd23f0"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-lookoutequipment": {
+            "hashes": [
+                "sha256:c0bfc17f34509b5d69a1ff2ca0b67ba1e3f2e488c43c6ca4618039a94617b649",
+                "sha256:cb5fad373fe3478cf8f201b95adb9f6c94810a359251b94ccddafd8e713f5f75"
+            ],
+            "version": "==1.24.63"
+        },
+        "mypy-boto3-lookoutmetrics": {
+            "hashes": [
+                "sha256:67f5f4e7b950ea62bdc2388315154fa98e7900ebd2b950ff5f95f838a7c4cec9",
+                "sha256:a4bd5eb6b0b6bdcc077716421103ef188d5c5ecd0dc4dc590019716c58e84f64"
+            ],
+            "version": "==1.24.69"
+        },
+        "mypy-boto3-lookoutvision": {
+            "hashes": [
+                "sha256:7129fc104640dba3f3a446276d39182767a668cda1363833f160a3bafaae1224",
+                "sha256:99cc873f6ddfb8b01d5d9a6919eb70d358e1e7e6f2b0c18fd2559a31a54bdc65"
+            ],
+            "version": "==1.24.40"
+        },
+        "mypy-boto3-m2": {
+            "hashes": [
+                "sha256:0a6eb0b521c1a0b508387c22015ccf03178dcd9397ea16b4860e3e2ed5e31a9c",
+                "sha256:37638fcf8342ac4b087be2f7ce0c9d95a1a47ff0495b3c4650968f277f80265c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-machinelearning": {
+            "hashes": [
+                "sha256:282f3d509c8b2dcff0f8f86804f66e4be0425789329b06d0f7e5003be3c957ea",
+                "sha256:81a276c1b28090c925b157dee20c7368179e6632a5310fc07d6ff116f64f9f84"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-macie": {
+            "hashes": [
+                "sha256:056b8777ca3b20c274b9d89917bf3bc5eed9d9f8f9fb8ccf16ff6eea3f3e0ec8",
+                "sha256:6a4377315eaa18e4f821e10bd30277e47387651c02e6de0f3e607eccce6842ab"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-macie2": {
+            "hashes": [
+                "sha256:dc425b6eb1529a7d32d86d8df3fe1db1deb5cadc4cadf551f0e158ba4f3bda8b",
+                "sha256:e31070825c23bb19c9f09a5800fa5a8dce8f77fabfe6be1830ae3716c3e7a824"
+            ],
+            "version": "==1.24.63"
+        },
+        "mypy-boto3-managedblockchain": {
+            "hashes": [
+                "sha256:6dbd23ecaea64f5fd559141ef13e88b4bee3b273de5685d2046d1eb050210ed3",
+                "sha256:f358f0b2b45dcb14369e9296b5bd0786539f1d37da293225dba17f92337d9b83"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-marketplace-catalog": {
+            "hashes": [
+                "sha256:0e7468d5ef19a6470f5dd78e302af352913a636be45d35bd1d33cde43f43fefe",
+                "sha256:b8cb5d3ab82dd7e4650b4f3898bc44a19516a8b2486a639eef2f1bdf22763628"
+            ],
+            "version": "==1.24.39.post9"
+        },
+        "mypy-boto3-marketplace-entitlement": {
+            "hashes": [
+                "sha256:738922a3f168b730ff663125ed6b1ad57ba1ca6aa3b3d1d941aa27bf2ffa067f",
+                "sha256:937344755035cf2d0b2de605cc671cd6f164eddff79f7b8076d1b78e099d1210"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-marketplacecommerceanalytics": {
+            "hashes": [
+                "sha256:510f63f9e1ef65d98d52aef752f76b57a1d0c9e1c1792f4108827539c9ad1140",
+                "sha256:ac2f6746e3b4b8e7a3c9bebf7e0b5d99aa3c24149660bec64bdd2ec2f1a21574"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mediaconnect": {
+            "hashes": [
+                "sha256:a6e272f475716b10ee8871fcd448f02a26816fa91bc6f5c10b1019765bc657bf",
+                "sha256:bbed6588550d2eb81d968821938f846455fe47ac115d684330c6a451ea28224e"
+            ],
+            "version": "==1.24.76"
+        },
+        "mypy-boto3-mediaconvert": {
+            "hashes": [
+                "sha256:3a50276b131b1be99d9a454d3a8de64e6cf6ae0207101448c0bb0daf0f6af035",
+                "sha256:b64e68dea1eff64681d02f0610f2dfd9156ac96f17801b72fe4d7dda4dd32aff"
+            ],
+            "version": "==1.24.91"
+        },
+        "mypy-boto3-medialive": {
+            "hashes": [
+                "sha256:1679a62a3c6e27ce8d158ec1030363ba99bb3252d79c0ea359dad1720b669b53",
+                "sha256:4a2c6fffb1eb4083a6ecd4c9b85d7b7830681cddfea57d2e86a9ea0bc154eafd"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-mediapackage": {
+            "hashes": [
+                "sha256:07390c3515f0d2add67189a8d78a4394d1520607dc2c6da10bafcee590a9c43d",
+                "sha256:d92b0adfa0a590d6cb8baa5d30cf214b9be693f70779ca1e07cb0388d180193e"
+            ],
+            "version": "==1.24.66"
+        },
+        "mypy-boto3-mediapackage-vod": {
+            "hashes": [
+                "sha256:22ef1436e887c861ec741900479d712ce4ddd673cc4f3dd8c6e9181ac4545d2c",
+                "sha256:3bca7b95ce56d5e3e73d9840efc7ac5244b19668e0c9dfc06d567f68368250c7"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-mediastore": {
+            "hashes": [
+                "sha256:a58540f6d39eb036f1f4d47009540b3c7d6e822fba0c7d5796f4ced0c39658b9",
+                "sha256:c088af31024d8c7d0caec46d2731499ec3e8af28e53713e96fa253ce0e2e27fa"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mediastore-data": {
+            "hashes": [
+                "sha256:8d8fb2c2a5cd7ca9e61a0e1f8b8a808c2142878c7a402360c8b71c3812589735",
+                "sha256:cafcce5fe72a58d6f6d2607e48f4a153a631dcacffb1c5721be872cad056f95b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mediatailor": {
+            "hashes": [
+                "sha256:488940bfa1ccb0ad3243691d77ee238c4e5335dfcf50174beb371d3e7e3193ef",
+                "sha256:4c5dbd58bc98501868de17320b515a55fccb5e31bda4e03394c8087c2ac52a11"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-memorydb": {
+            "hashes": [
+                "sha256:8fd4abed4c9a5469c236a3068f9e4a6d8ae24ff66de71c27fb2f226005bf2d49",
+                "sha256:e228501af5738c3f5cedf7f5f3cf2e21bb77608aab0c44efbf34517a678cfd24"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-meteringmarketplace": {
+            "hashes": [
+                "sha256:5a12ec8a418fc28403bc8bbb2b439f4aa7a9b3336a87c2b3cac5c5f8ff4dbba4",
+                "sha256:c887100e22ba373c4d36a1881ad475ec1470fe9730bba4e782ad060f62206ed5"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mgh": {
+            "hashes": [
+                "sha256:42b12b746033e1095759d6d8d5681435659538a0a67b45d0191cf7af67979927",
+                "sha256:498843bbfdb3cadeef09fab106b09bbc41759eda19448cb78f5a8607709ca06f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mgn": {
+            "hashes": [
+                "sha256:00f74ffaf51ad652940d737026ff00106fe27cf11d89485a26ed0e731e10118f",
+                "sha256:9e39216734fc612ed4652e705bd8b098d3d16a89f46b846ae9f6cf549246d6bc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-migration-hub-refactor-spaces": {
+            "hashes": [
+                "sha256:aff81c3f990aac738fba03716c2300fe1b6b25f4c135d64c34cb503f1478f776",
+                "sha256:b485edb22ea91d2ae8d27e944774e07dbc78bf450f10a4010103cc818acdb18c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-migrationhub-config": {
+            "hashes": [
+                "sha256:3a31cfac132b7ac0cf413af9350e9c0abb16acdb3e1892503bfc63950ccf7e82",
+                "sha256:7b29884a73e27534cf206ac75cd9aab43156c868c45c8303af88acd4be067fc2"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-migrationhuborchestrator": {
+            "hashes": [
+                "sha256:698d2289fd4b72dba675d0bed7de0bf9de32e0ec73d71e7f5b945eabd79fd5a3",
+                "sha256:d5fc642b42b951174cc68142acf7cb362f38034b96637571c7766bf640d06211"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-migrationhubstrategy": {
+            "hashes": [
+                "sha256:2640d2ffbc9a4d03f041075adf308f20d65bfdee7d2b4315584a36433b89a5e6",
+                "sha256:8ab544ce5725b1c91fbba11fcb99e0aabe26cc78705589a60ab7f8efc0b39252"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mobile": {
+            "hashes": [
+                "sha256:44a96baa3638416651e328bbab8488056f5a854166f73af0b7818ebf04f64447",
+                "sha256:a5740d1b9f9468a7f5cd0319444520432aa09a9cdbd9308a7ad362bb0d0268f0"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mq": {
+            "hashes": [
+                "sha256:9a43e09ba593fa8e2a845d1c76fe7d84ac721e157287c64f5764b31e8b57864d",
+                "sha256:edf0b1c5a7a689c895381b6d8796e575552dfee2a00a0b24ed4012f3553af8cc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mturk": {
+            "hashes": [
+                "sha256:47ed93f159172ce1d9c95006e4fbf2fdd9ad09859793e28d8b345afb93b90d88",
+                "sha256:64400de51c64bffbbe41272eea921345cebf7248cd9045d98fae52938827d72a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-mwaa": {
+            "hashes": [
+                "sha256:13d6b8893bb2764532959f676d073e18d725cdbd9de70db6c34e63aa9e5e8fb6",
+                "sha256:50c5c376028ba11b3360d0e3c34c8f3a97e19a00bef67b495590d5ec680459db"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-neptune": {
+            "hashes": [
+                "sha256:69315c51b777539eed811d97482eb0be2368c0e23de56201e350acfe11d34948",
+                "sha256:e59140462b68f2be5dc1f19be4cae781d9d3d56375d5e7d64005b1dd12f3d986"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-network-firewall": {
+            "hashes": [
+                "sha256:953b802b4cd90ea26e8acd632b97488fb8767169896350aee174fc736e534df6",
+                "sha256:ee95ed0cf62d8c1708cd6aabfbfc27d602f3f19454abcbe4f9e830c40cc85bef"
+            ],
+            "version": "==1.24.87"
+        },
+        "mypy-boto3-networkmanager": {
+            "hashes": [
+                "sha256:39389440a48b3de37284160c75d2aac65bf8bf71dfcd69bb888a2a6a9c9de216",
+                "sha256:43d928f32fc54f3ad7070adaf99062a27392c5fd84d2f90d00acae99106dad3b"
+            ],
+            "version": "==1.24.55"
+        },
+        "mypy-boto3-nimble": {
+            "hashes": [
+                "sha256:284c1e513355e88fb6ab8c09a14356d97bfdf3951ddae8acb2646ba1e8d6f3d8",
+                "sha256:841a2e12551ab19749c9425e6dc5584bd770e93d9226bc72876488f88f0df018"
+            ],
+            "version": "==1.24.80"
+        },
+        "mypy-boto3-opensearch": {
+            "hashes": [
+                "sha256:0163126440faee8fbdebe9ac692d01bf66a0f4a2bd3212a017ea75022b8453e4",
+                "sha256:fde5a3c9b625b37cc950d5c4021438b9feb0d1e8712c9c05ad4d037f8136a499"
+            ],
+            "version": "==1.24.40"
+        },
+        "mypy-boto3-opsworks": {
+            "hashes": [
+                "sha256:61a10be4a51842523caa9e44f264f79667aace9a86571e50430272667e5ffafd",
+                "sha256:b5d9941db2272e5cc0d75dcaba7727507ec584a5c1fd2c05d8003276b8398e74"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-opsworkscm": {
+            "hashes": [
+                "sha256:30acaa18ff14bf31bab59ad393c22a1b14238bfb51912f54a59efd715e6f2b66",
+                "sha256:65785a20af341118b031e02d988abd5a7e50d9129796421fe920020c09723e85"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-organizations": {
+            "hashes": [
+                "sha256:c39491974f6bc4cd71844f0d176bb0ce34c137d26a0b7a5797739885fa9af5ab",
+                "sha256:f34d7936974b8b6fb52b1fea404947761b7586d2a4abf2ed4c5fd30fe5141c1f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-outposts": {
+            "hashes": [
+                "sha256:547d00274ed64bebf450efdd2c72e7f56d67d2c2200f600a65c78275f7933073",
+                "sha256:606d29d4760c8c2cc537ff4f10a803098741ec1edde959cc1d5f1926e7aec311"
+            ],
+            "version": "==1.24.87"
+        },
+        "mypy-boto3-panorama": {
+            "hashes": [
+                "sha256:6c799b5c0a028df7a37f51faa2a50aaff2656997f46d638bc7b9120b6cfd6c68",
+                "sha256:a1eb970777c1e9ef003dbdd55f7d90ff984e9d72106d44be9dc56dd413cf047f"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-personalize": {
+            "hashes": [
+                "sha256:5938ffc278799733ec3d42ff2ef86c60b548c27c061edf9148ef92cd3ecd689c",
+                "sha256:71c0d0f5b45cbc9573308d5ab9682c2a23ca3d086d738c4097955d9e36ad18ed"
+            ],
+            "version": "==1.24.44"
+        },
+        "mypy-boto3-personalize-events": {
+            "hashes": [
+                "sha256:1d9446c8df40b29152555e7c3d2095fd1aacf4eb519077e1121576cc989141a5",
+                "sha256:285432972c009099c6f0e1a781d4da103a80ff0a553cfd1b675e6ef46b7480c8"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-personalize-runtime": {
+            "hashes": [
+                "sha256:433536c1700ec402694962fe26f7a07c1d6b1ba585c106273087943728b1a5c6",
+                "sha256:ff47107ec5e7427098c9f438baf10a82e699b036a00bd9329fe750750ac2a1ac"
+            ],
+            "version": "==1.24.51"
+        },
+        "mypy-boto3-pi": {
+            "hashes": [
+                "sha256:40118bc54b0801a12f7d12962592fbef93a0c5883cf85fddedde7c1dffe9acd0",
+                "sha256:d25c0bf26c58a0f18269b1682e3ed7940084d9d9c4af186f8aa23bfaeb83b298"
+            ],
+            "version": "==1.24.70"
+        },
+        "mypy-boto3-pinpoint": {
+            "hashes": [
+                "sha256:332ca61294dc6bd09be332c6cc4576b2f84791407acaef50addc4e547d60c6e2",
+                "sha256:ffb42e63fd8c20afdf592b4fbeabbab3003c65e095913b531b73f22a645f0a01"
+            ],
+            "version": "==1.24.47"
+        },
+        "mypy-boto3-pinpoint-email": {
+            "hashes": [
+                "sha256:24a647499df4c1d59058f6eeac630c01d8417cbfc137f3de4ce6087e90f5ad30",
+                "sha256:e36accee9d69046a88867a7139eb9551c62a0f6d4525d80773010d4bf5c1b80f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-pinpoint-sms-voice": {
+            "hashes": [
+                "sha256:924312bb988a092569a5609e388768427e3432cb7c5e99948a546f3b56c4e5ce",
+                "sha256:c18b643bdfb7c871d46f5e944946f0afa6ca4774ec2a5169efd2ac0a94d65c54"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-pinpoint-sms-voice-v2": {
+            "hashes": [
+                "sha256:4c5e7f1320f119f0478d3c52e2eac7084df5693f516d44b2ae5e34243b39ead4",
+                "sha256:62769c68663cef95e40fe167b4633ab4cd97c4e231f039c27ff129d82691176d"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-polly": {
+            "hashes": [
+                "sha256:22771b23588a98aa9f18d0e9360ea665f011789eba906dae3f8491917e2de154",
+                "sha256:b97b9adab6a288d63b74f69180892e44ea0cf079c5033bdee72358cfcc6399e1"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-pricing": {
+            "hashes": [
+                "sha256:63b263456f0fce98761bd63f26fffdb4b24b402a715124e2aeb0a33fcbb7180c",
+                "sha256:f1ccfc92b9155fe749fa658875b7808b0c6680d674f0166a8ea963293efeccc1"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-privatenetworks": {
+            "hashes": [
+                "sha256:59ba65c20a7106876743f198a26f46776a9d286a8f34f67584bca43172b18779",
+                "sha256:ef67af63b85634725862fdb11cfc647957280be8294bff30a02f1fa1821a64b7"
+            ],
+            "version": "==1.24.50"
+        },
+        "mypy-boto3-proton": {
+            "hashes": [
+                "sha256:34ce1c55265e8f2ab654047ca806c5ee236b236796f1dbcbbe4d6a3c3b56d910",
+                "sha256:c6b9f5551944884a7dd1b55f87145f7a6ec7504669af79c811e6f97aa26796e7"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-qldb": {
+            "hashes": [
+                "sha256:889ef99b7c284cbe2c9ae421b97d3ff51f0aac66c40dff94b37946d7725cb74f",
+                "sha256:d3d37584f5357279239b8adf496cc9ff985060f7604069f059f4f42200f86aec"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-qldb-session": {
+            "hashes": [
+                "sha256:056f2c08057b95f38ea074fb30a63155c41cf56171d574ae8b75bf329a491138",
+                "sha256:90d2b63927c7b27c38193df5f5557601e66a56d062f6561355ba271ca75c4416"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-quicksight": {
+            "hashes": [
+                "sha256:19f76c1166cb5fac38829aa0fc2bf50a72c39afb89412cbbe5b19ab5c7f293a0",
+                "sha256:9ff3e874277901537fc3b008fef3635fb9e90433e045f7b90d3d930cb69594e1"
+            ],
+            "version": "==1.24.89"
+        },
+        "mypy-boto3-ram": {
+            "hashes": [
+                "sha256:9c84b14132515e57049f95355c9c2572004877fae29f1671b6d7905ce7b835b8",
+                "sha256:c590661016684109c8837968b09dfffd25747f9fd69a713d97ea869b69a072ad"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-rbin": {
+            "hashes": [
+                "sha256:1284405e68bd7f026bae5224da7547ccf1a89d94c1f04b7d7e36b4b3259a80e0",
+                "sha256:cbbe768ce158dce25883acf4931a6e222f07d3944975212435f9a822938cc746"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-rds": {
+            "hashes": [
+                "sha256:d88bd90965f64e3344d1faf16273da6fb62f00bb539fb9ba5273feb750bb1f04",
+                "sha256:d9521465d2ec919894a6f03ef956d556d5205fc83af308308600894076a63adc"
+            ],
+            "version": "==1.24.76"
+        },
+        "mypy-boto3-rds-data": {
+            "hashes": [
+                "sha256:1f4d0bfdbd17f28b6cbe827a416b4cd2089f720e903a7b169d1244a6d2efc2a6",
+                "sha256:e62ce269985ce5281f71d0000acfca05459c6aa35124ce419aaf25c29a08c2ca"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-redshift": {
+            "hashes": [
+                "sha256:5d1540ba0c8dc02930ecdcb69f375bea777a6ee7334aac9b5fd0b8f9437f9949",
+                "sha256:821e141588cb5166784f6ab08485ff1109d701b374ff5f5185b502fa309a307d"
+            ],
+            "version": "==1.24.70"
+        },
+        "mypy-boto3-redshift-data": {
+            "hashes": [
+                "sha256:9fca2b55d28a65144f85cef357fef77a7376e1bf1b4cdde5a0ac5049cdc378b1",
+                "sha256:c03e966bf39bff6fdd21b8c16c7b2ecd12a4349342fcd725922c5e211cc20ae4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-redshift-serverless": {
+            "hashes": [
+                "sha256:4d4f22a2b21f03d606f1d7065fd3a17497bea438c2863790c098e400d5016291",
+                "sha256:5037b3d34674ec67b83a8538c2b9ab90eac2b134420d613fa0910c4788929927"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-rekognition": {
+            "hashes": [
+                "sha256:3e3a76753b63831632511a924008ce7d6aed97aa3f773993e63cbff387145752",
+                "sha256:9b52ebcf8647aeaa7dfe7f832b30ad25a28455f32221911079689977552a40e4"
+            ],
+            "version": "==1.24.53"
+        },
+        "mypy-boto3-resiliencehub": {
+            "hashes": [
+                "sha256:3df94077664a4366dba6bae14d89d98e8fe28eeddbabe7f24600240e2225af0c",
+                "sha256:7e5669c45008f65a6f8faf1943557e4fe557b1ef8717f8aa9aadfd472e863387"
+            ],
+            "version": "==1.24.95"
+        },
+        "mypy-boto3-resource-groups": {
+            "hashes": [
+                "sha256:89cb861d187ba2a7329aaf1fbafe5201fdca698066fe7a883415aa2a8423afe3",
+                "sha256:ff85f1e9cfe5484286159216f96ceb931b50eda2276e4c60de3a7f0bfa35e3a4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-resourcegroupstaggingapi": {
+            "hashes": [
+                "sha256:a2949b2cf916581de5da9c9280c457846e44b4a71a1ca88821bb990b92723a75",
+                "sha256:d6c0bd3fb1293137222af718ef6f04a307f8f83decc1e5f7c627dc3dd3927907"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-robomaker": {
+            "hashes": [
+                "sha256:4d8ac6dc617034b592a8b16766b7adf4c6b9c95d0b6b802a1ff108fd261a1628",
+                "sha256:941acdc0d7badf6020652c185b0a0e9217774bf83b02282e49910f6490eb24c2"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-rolesanywhere": {
+            "hashes": [
+                "sha256:080efed520a58a82187528e372621ed93e03ea7358014725d3005bc49f6d1bdc",
+                "sha256:841a18948a6f03f354f0c5385f822bed26538b43b86e7a89ed909e9b68bfe029"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-route53": {
+            "hashes": [
+                "sha256:252ac6fdb0e7e61c21b933a21c0b954ec0f60ef23002bfde088471eec778fd7a",
+                "sha256:354fd68bced268f5ee83a2be735a964ec05f3a35df7ffabede681f0fed17ba98"
+            ],
+            "version": "==1.24.69"
+        },
+        "mypy-boto3-route53-recovery-cluster": {
+            "hashes": [
+                "sha256:289cec242cd0b2f0dab97280272c25b5ccd8de41c986b26a38ddb5db83d4752d",
+                "sha256:4aa79960afe1c707b464f0fe992cb097c51f3b668b86567da192df813324a813"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-route53-recovery-control-config": {
+            "hashes": [
+                "sha256:bd2b35eb1a831ada913bc06efd0d3bce24e61c3080ee209d7ac7d78c2aa0a3fb",
+                "sha256:c6c71cba83d477f7d6785330736804f624ff05b4dbab3172374d92538ef5eb51"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-route53-recovery-readiness": {
+            "hashes": [
+                "sha256:40b03b15035c1fc4aff78449edf784993309731d145d93a6bb254b8b2404f174",
+                "sha256:e82d8a6218aaae05d718c0af6b394143b1009718b1f9c75a4aecafaa2454dd93"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-route53domains": {
+            "hashes": [
+                "sha256:1b834599bc2e376cca6136d207809b0b6e89d6d55c3c78cda0bb9b1392fa4963",
+                "sha256:e1d3ffd6fba8a8b61caa7e59c01c357732512ed49a78a11133c3ce65b65a0f1a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-route53resolver": {
+            "hashes": [
+                "sha256:1a805ceebab24a1eb68797c8664efb67e7cc650edf3467ba0d17648ed3031b17",
+                "sha256:af9643ba4531947a8fb26fc4fe3b9e082c9a171ddd1c184528322cb70443b3a4"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-rum": {
+            "hashes": [
+                "sha256:3332cd21435d19b336dca0ace06d94541cb39f7cb163af8bcb3e5fc85c037208",
+                "sha256:f5e0bf13e234d1cebf994f097edf96f154c43d5318859f745755d95a62c87213"
+            ],
+            "version": "==1.24.95"
+        },
+        "mypy-boto3-s3": {
+            "hashes": [
+                "sha256:0907df7b0c03a8c158d7d08fcb3c255505efca88347224425a8fc687e4596fa1",
+                "sha256:58f1861c9dd9037301e0ccacebe8936bf61aba5a6a43223f74bf169c3df504d2"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-s3control": {
+            "hashes": [
+                "sha256:bc6b887681d8cc011ac8a8919bff1ec0984e7774045839793902559996b30720",
+                "sha256:db5f1d6c76471eb8ca7bfb95197a32165b31655b91669e5994921a261ab90057"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-s3outposts": {
+            "hashes": [
+                "sha256:2b0568633aa4645d595efe68aa3950a27045cc6b5dd8425e10166007e165d8c4",
+                "sha256:ec3f82d4fd287212f974ec5b786910a510e4d5578c13f4f58c227a8221a13c4e"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sagemaker": {
+            "hashes": [
+                "sha256:f3b1e8c34f549c69a7f350473aff826fc78005f75b3ee20d5264021894c5d33d",
+                "sha256:fc194e8baad4a05acd4bc7f89bd1cb5624cdda5310aee95281af30faf453ece4"
+            ],
+            "version": "==1.24.96"
+        },
+        "mypy-boto3-sagemaker-a2i-runtime": {
+            "hashes": [
+                "sha256:cae2604be57b1c3e0463bfd0c968674eb4b3847f159c0fbff41edc4fe861456d",
+                "sha256:ed4f29c14e1f4e3745d5d3fba1236838874e1811f6ffb991b461e773d5bfa80b"
+            ],
+            "version": "==1.24.48"
+        },
+        "mypy-boto3-sagemaker-edge": {
+            "hashes": [
+                "sha256:20542fc7df0960ef589b24776387c3e6f3363294b5d6e99c708d4f0212ee97b6",
+                "sha256:83291e6f9831479259c09e2d4db5b9673693552f2bc4af1d4427405b7a629b1a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sagemaker-featurestore-runtime": {
+            "hashes": [
+                "sha256:587e3db8047f3f64bde55c28251ef58b82f507fd4b663f5f8cdede293424d3b6",
+                "sha256:a61add2dd549a020d626a627aba9718ccde6902765a1284b203b964b634a3b90"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sagemaker-runtime": {
+            "hashes": [
+                "sha256:3db8bcf248c6239df0fffc746f661130d40c56f6f033f16ea6ab013fefc71d82",
+                "sha256:9cf82885fbb25dc0ecc5e24b1c553c1d3e6545e3652d7f77366165164716feef"
+            ],
+            "version": "==1.24.84"
+        },
+        "mypy-boto3-savingsplans": {
+            "hashes": [
+                "sha256:7080b31ceda29f948a925fbe7280dcdd72e25125be3162e78d62fbf52e54186f",
+                "sha256:734c67f5873be309c4111bb0bb99ec2ffce80bf67ed0401f285ee1bb68eaaff6"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-schemas": {
+            "hashes": [
+                "sha256:72e0d981b56c9420fc510d75523005c12fd323a8642b335e70255dddfcd65d0b",
+                "sha256:d5902a16ca84e38bf1d938e95ebf16246a5344f60adf2bad24b11d24da2144fe"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sdb": {
+            "hashes": [
+                "sha256:07a72073074baf559efbd0f9e0ec82da71111d16e7dd46f9c5977feeca96d5aa",
+                "sha256:1b34f7f8849f11216d6c4214a193818bb6db845e19786a5840e6f38586a76fa5"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-secretsmanager": {
+            "hashes": [
+                "sha256:9ed3ec38a6c05961cb39a2d9fb891441d4cf22c63e34a6998fbd3d28ba290d9a",
+                "sha256:e39b55ffa05310832544bc4212c5b6fad4f97bf9f60f05827385d266f481a7ff"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-securityhub": {
+            "hashes": [
+                "sha256:21ba52857f15e8a4629305d24e42872c2282e454a9030c42ca6432cb5d30956b",
+                "sha256:aaae60962c73ba38636dc58e49c7c50937c1b84e5b62b7098ae241385dba99e2"
+            ],
+            "version": "==1.24.57"
+        },
+        "mypy-boto3-serverlessrepo": {
+            "hashes": [
+                "sha256:2b6ef06b3b122f104c027c84d93c9b29c187a1e4b6adc61776b022df7a4cc48b",
+                "sha256:76af8a406df5320e42e009ad0e4044580664b784e0f0089f24f66ddd13894b7f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-service-quotas": {
+            "hashes": [
+                "sha256:1c7b697156fa8f7e70a4db1b2576714aed96e6c37931c5eef956da19e3dc46b3",
+                "sha256:93b18c7fbaf5d2d63dc39d954c62b6a0dd91ae08aa41e832f36057d5b709b40b"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-servicecatalog": {
+            "hashes": [
+                "sha256:14cc58f0f99e514c77df809bc0e85cd8467ba5d60672f7e51985dada97cd0a73",
+                "sha256:298d614b4247023be6f7357f28eeaa73537de9cdbc5a995f7b4b5d5efe1df661"
+            ],
+            "version": "==1.24.53"
+        },
+        "mypy-boto3-servicecatalog-appregistry": {
+            "hashes": [
+                "sha256:5f010529e027792e84f9e945f86b802b6c3473b7eadbf39c36c66081be3fb5db",
+                "sha256:fc3c7eac38dea600d3fac4d5c9e8697697128993e3c567c20a289148a8893657"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-servicediscovery": {
+            "hashes": [
+                "sha256:d996bbd0d66f95535d2f05c10f7ed925d66a6df64cb5fc8ebfa3680bf38150d3",
+                "sha256:e0e32f4765eca1b035a3063c9fcbb6fea882cec0975542798a1337c6998b72c8"
+            ],
+            "version": "==1.24.93"
+        },
+        "mypy-boto3-ses": {
+            "hashes": [
+                "sha256:24d53dc4ab2a1d184d8c7257bb60a2ae090e9fa9f4cbab247d84958393e40430",
+                "sha256:987956304cc406b718b2b75cce5be34c0777f61d5c3379b8aeb686d62a8ff41f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sesv2": {
+            "hashes": [
+                "sha256:09fa8d483f92273ffc0a61561fe82d799fcb98ee351859c2b66ad22555eb50fe",
+                "sha256:6a668535248e87e47d4dda6ad8f2941a8af586451926c274436b1b94c31b24af"
+            ],
+            "version": "==1.24.93"
+        },
+        "mypy-boto3-shield": {
+            "hashes": [
+                "sha256:55dc3d62a575482c9b470a7c9919229241af3f142c649cda79d42ca521352a58",
+                "sha256:84fb619fb78af876788d9fd209484b786801dcd5dd8d8d4103ed372515f79ef1"
+            ],
+            "version": "==1.24.41"
+        },
+        "mypy-boto3-signer": {
+            "hashes": [
+                "sha256:5ec975826fb0031a096fe21d3e01648bd49f7697a3faa29a7e1f1908bd12d487",
+                "sha256:b4c20eda501485bad90464db6eaec4227aa8766ccb582aba494a053a5bca091c"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sms": {
+            "hashes": [
+                "sha256:bec8a09868251d3426113dc18351de23d41cb66b08180b28e86420688ff4d0af",
+                "sha256:d00ce6fbc728fe4a3c38cf0fd4c365bf22fc123169209161cf3564571a389e91"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sms-voice": {
+            "hashes": [
+                "sha256:10b5c620031dc6ee9e63a3a36b269219e44f107ae860ac96c0969e6a9d22c2c1",
+                "sha256:cb8e4b5abf662d02ed78573f53a29243d0e6eaeb7bc56abb84efe4bea0099502"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-snow-device-management": {
+            "hashes": [
+                "sha256:94e9694db9d705d6bacdfd2acb2660385612ca2991f8c3c0349904095609e29f",
+                "sha256:bfc828ad80e6cfe822eaa5f61a2e7f9bc60c60d9b5ae4dd408d2eeb47af7060a"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-snowball": {
+            "hashes": [
+                "sha256:5f3120a931b957634dffa71e0f6da0071d4ba5ce9f467746b7d23c523981bc60",
+                "sha256:8aa8bac11ad8df27187f3a6d31f7ab28e8e9ca0278e34cbcb56f880daedb1faa"
+            ],
+            "version": "==1.24.85"
+        },
+        "mypy-boto3-sns": {
+            "hashes": [
+                "sha256:b6339681e11c1741aab9b2f184f56f0e288edcc8746fcb5275a737e421193bf4",
+                "sha256:d58aa1b3d25b8500fda38e75a261f55fe34d0186025cb7259bc93fffb39e44e9"
+            ],
+            "version": "==1.24.68"
+        },
+        "mypy-boto3-sqs": {
+            "hashes": [
+                "sha256:700979c027a698facd7091f6c34dba6cf8ebb6bfbbccfa35d8666becbd4c28da",
+                "sha256:d6875f6478d873628786649bc0728e1793c7a59facd6c922184b30a25a46bc53"
+            ],
+            "version": "==1.24.60"
+        },
+        "mypy-boto3-ssm": {
+            "hashes": [
+                "sha256:6fc26896e1fb4f84f5bbc04f79ba698e4dd296586ca462c517bc64e78d326fb5",
+                "sha256:8fdc65a34958ae89d4ae8ea7748caec46226216b35d75adf87e8ed40a798bf95"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-ssm-contacts": {
+            "hashes": [
+                "sha256:26e4e1eec4f140f98578e18d090cffabdf25a06d3fdc88cb822147040131935f",
+                "sha256:808e390178d462d8083852d167a5de3fba2429d0a092518d0fea95c7df1273f1"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-ssm-incidents": {
+            "hashes": [
+                "sha256:4ec152ed7f5bcc1a0a985425b2c1fcd7daf394d6c3652fc4ca1033e8041be55c",
+                "sha256:5d1728ca567b29a9aadf655076c320142a76ebbdb74d18dbfe23edf24510e882"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-sso": {
+            "hashes": [
+                "sha256:a8fe3c96da30b0ae68f1831754a51437c6a46f5e0a360bf6788aa9a814731673",
+                "sha256:ecbcbc4f9de115f538631d43b3875e2efe1ab2ce646da22fab7212f5f097ed65"
+            ],
+            "version": "==1.24.63"
+        },
+        "mypy-boto3-sso-admin": {
+            "hashes": [
+                "sha256:3c92333b07622600e509eea25da0f4f4727685cbb2614f4a463d8b1d849d2157",
+                "sha256:d51c22f2e1c71c54e3b7c0a631d90ec1b337feadbc297b4d08d514e4da8666e3"
+            ],
+            "version": "==1.24.63"
+        },
+        "mypy-boto3-sso-oidc": {
+            "hashes": [
+                "sha256:36e2c49dd4f689c04d3f1889429e2529daca558464135015665324d05a910bf8",
+                "sha256:f90e550b03e3e22980ac749695dc443b4485fa1a89cf1881983a09a022585711"
+            ],
+            "version": "==1.24.84"
+        },
+        "mypy-boto3-stepfunctions": {
+            "hashes": [
+                "sha256:7baf9b20fdbd797cd2bc09b56b61777cf0eb139b51d2fea938d238d806c85b69",
+                "sha256:d4c695af613585b5d58492e8b1eced3bc505fa011c542fd6c9d273554d2105d5"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-storagegateway": {
+            "hashes": [
+                "sha256:8397655a2a0e48d74672592507258ae622e1831a9179595cd9bacf2bc9c28468",
+                "sha256:a49829e5220c86a289b70f239a0971104fe87ed60c558cedf1c77fd9daf50ec8"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-sts": {
+            "hashes": [
+                "sha256:cd47af04b29f9e9d4e400ab66e1723e72b3d4054d006772906dfc07b3c89280e",
+                "sha256:e551d4974a4419449264ed03a0c547f37d049d5ed9547f4239326cdea09b271f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-support": {
+            "hashes": [
+                "sha256:794321753994a9b4728c0cf0c09e4b47fa056263097b92f55d18311735a7bc0e",
+                "sha256:7e06f453833fa6a63c0e87cd3946fb80589aac71138bd1d40c78c6c95c086963"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-support-app": {
+            "hashes": [
+                "sha256:5b4d43373dda422b1013dbdd770d7897c5e46a5a1ad09e315513ff085bd7b23c",
+                "sha256:86cc5d5de09c8217b21e48ef5c316ba8f550f9e24df75bdcf3d555b1a8fe3a76"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-swf": {
+            "hashes": [
+                "sha256:2117dba9eb304326afaadc2c18db49b03db1e16c90ed97c8c98b4cc9f52260ab",
+                "sha256:4ee9c7a5d6ac920b453cbd9fced2061bbdfabccfa0d5f2dc544e7f0b5ca95135"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-synthetics": {
+            "hashes": [
+                "sha256:309dd515f950e02e7747a96f15fa21cb7d793a53439298e2125017e240faa4c4",
+                "sha256:4ef0de2182e254a1d8f272df6c5737b336f58ec1e4830a43c03b09e2bcc42d51"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-textract": {
+            "hashes": [
+                "sha256:6776f940a96d3191a73204a9518276c853d5c450c4879335fe0daa5a85176ab8",
+                "sha256:bba5928b5538ce6663aa607bd46a855a78ad58737f7f13e41b1ea550bb092d31"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-timestream-query": {
+            "hashes": [
+                "sha256:58c716c08de1fcdc29757b742ef957bd634cd80a5b6b5becf2787caf757dfdd6",
+                "sha256:7f4a1704e2f05427274eb786a50bafaba2786f6655b36cd07ec0538ed3068d94"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-timestream-write": {
+            "hashes": [
+                "sha256:4f05e792ff36cad7c9f92ad911592879c3258e209fa9f5c616ba8d94ba4b4973",
+                "sha256:7feb9410080a3dac89c5e4a1a2125141e3410374fd9e3832840926d6d2a7cb0f"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-transcribe": {
+            "hashes": [
+                "sha256:2948eb76b82301bc485c3087a0a9ad2ce2edff871909a8aaa4285da5a2e6a850",
+                "sha256:cdb5f0611ef80dcaeda5d9ae3f70c95ef3b14e916c11e20acac32bfeda5c71b2"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-transfer": {
+            "hashes": [
+                "sha256:8c6d89c459e042a98373a5696bdc3e5a3bf8a84f0a53207c2c358aeaaf64446e",
+                "sha256:ee765b48cdfdca7a716446b89cd444e7139132a0e176ba9974f74f460814cc3e"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-translate": {
+            "hashes": [
+                "sha256:72c8380134fa6c0966d165f661058767135ba9d7789300ac73fed29d638e640e",
+                "sha256:ff7b6074b6eb6650512da8359bd2b7d011f57b7f0b8baeb5355847289555793d"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-voice-id": {
+            "hashes": [
+                "sha256:234f93bc3daba0c43746b7f2e95a72a355f008a3ce4ab51338a96537298dce98",
+                "sha256:bca13efc02ff5bd2144eb3bd4c4437019693f6933f6dd5bfa61c9e8253d66adc"
+            ],
+            "version": "==1.24.62"
+        },
+        "mypy-boto3-waf": {
+            "hashes": [
+                "sha256:685b431145b062df46f959619dc4894a4df7f7057886c2cdbdb441aade474714",
+                "sha256:f0870e7fee17e1e7a4a4fb6bc8987b985f71e9e317570216fd10cbcc137a63af"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-waf-regional": {
+            "hashes": [
+                "sha256:236a9705af56b598b9862023a508adf5e4f83cb625b463e5cfb0c6f97e7fd507",
+                "sha256:64b188ecfe3f6e5992b9b2bb6f0ec8d6aa86516c3a3fbb1bf660bedddf630635"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-wafv2": {
+            "hashes": [
+                "sha256:5469e8750089c689ddbf1c04a7b70ef07557a49f8725abf06ebe6b94994c9fe3",
+                "sha256:a4451e4fdac6c19079f1db0d56cde464f40cbf5739c4aec4e693a58ebd60d1c5"
+            ],
+            "version": "==1.24.80"
+        },
+        "mypy-boto3-wellarchitected": {
+            "hashes": [
+                "sha256:41792f90efe5517e0e0a30f33f9c3637eafd00cb6efcaf0ca856b190e0858d63",
+                "sha256:4970511e72ba6c09f316b182b02a8ebea6a2fc3a119c7de2f3c771111ec7c206"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-wisdom": {
+            "hashes": [
+                "sha256:4ae8b9ded13cd33376bb9ab8729cb6951f688ba40fa4ef84916c64e5bff2df46",
+                "sha256:67ae16dae4b9847657fa3b51e75d5c4171efd9be1c43d58889f7b327b40c53a3"
+            ],
+            "version": "==1.24.90"
+        },
+        "mypy-boto3-workdocs": {
+            "hashes": [
+                "sha256:3758a1641ebce9edf0875cb208941bb28e27b0381b24139ab388ff5bb385497a",
+                "sha256:a7d8b644c57cf1cc3ee68bd9f0dbbec555018d6afa14b22c8e9a0ef0391e76bc"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-worklink": {
+            "hashes": [
+                "sha256:9c48133d86c7d9592c9f637faa0a60e5407c38c3d4a3d3185eac3d5ab0a926dd",
+                "sha256:a4f5a0a81cf04526a5203691906893c1b125dfe8224d50a5e91b63bb56222a59"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-workmail": {
+            "hashes": [
+                "sha256:911db2db574e30a9eceeb657722bedc700554599dfea6c2ac94414622fe6955f",
+                "sha256:a5bc262641cf36a1b1db2a54d4a68a3faf7d3579d0631a69d23152f08f9dae8f"
+            ],
+            "version": "==1.24.86"
+        },
+        "mypy-boto3-workmailmessageflow": {
+            "hashes": [
+                "sha256:6ab86aeeb9a083eb60e2f429643df0dd534e690512f41352a01191c2bc80a835",
+                "sha256:e547e3d876b07dc48ef0616a2334ad54c6cdc51ac87d7d6a1f2db9cbafae5514"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "mypy-boto3-workspaces": {
+            "hashes": [
+                "sha256:0fcc79d5e1de12af835c89569409e6d63191fca6e0f598694536a3502ae68535",
+                "sha256:448e358cdb799b7b164d843fc5453e80fbaf7cafafa335b3781ebd79ae62d3de"
+            ],
+            "version": "==1.24.83"
+        },
+        "mypy-boto3-workspaces-web": {
+            "hashes": [
+                "sha256:a19f1cd30db8834b15701ea88cd17343cbc24bc2da8479e7418da51770b73bd1",
+                "sha256:cdcfde4b9571a0aab8cdf301ba5de7a1ddf945c75662793dcd504a16de3a37b3"
+            ],
+            "version": "==1.24.94"
+        },
+        "mypy-boto3-xray": {
+            "hashes": [
+                "sha256:104f1ecf7f1f6278c582201e71a7ab64843d3a3fdc8f23295cf68788cc77e9bb",
+                "sha256:97b9f0686c717c8be99ac06cb52febaf71712b4e4cd0b61ed2eb5ed012a9b5fd"
+            ],
+            "version": "==1.24.36.post1"
+        },
+        "nest-asyncio": {
+            "hashes": [
+                "sha256:b9a953fb40dceaa587d109609098db21900182b16440652454a146cffb06e8b8",
+                "sha256:d267cc1ff794403f7df692964d1d2a3fa9418ffea2a3f6859a439ff482fef290"
+            ],
+            "markers": "python_version >= '3.5'",
+            "version": "==1.5.6"
+        },
+        "numpy": {
+            "hashes": [
+                "sha256:003a9f530e880cb2cd177cba1af7220b9aa42def9c4afc2a2fc3ee6be7eb2b22",
+                "sha256:150947adbdfeceec4e5926d956a06865c1c690f2fd902efede4ca6fe2e657c3f",
+                "sha256:2620e8592136e073bd12ee4536149380695fbe9ebeae845b81237f986479ffc9",
+                "sha256:2eabd64ddb96a1239791da78fa5f4e1693ae2dadc82a76bc76a14cbb2b966e96",
+                "sha256:4173bde9fa2a005c2c6e2ea8ac1618e2ed2c1c6ec8a7657237854d42094123a0",
+                "sha256:4199e7cfc307a778f72d293372736223e39ec9ac096ff0a2e64853b866a8e18a",
+                "sha256:4cecaed30dc14123020f77b03601559fff3e6cd0c048f8b5289f4eeabb0eb281",
+                "sha256:557d42778a6869c2162deb40ad82612645e21d79e11c1dc62c6e82a2220ffb04",
+                "sha256:63e45511ee4d9d976637d11e6c9864eae50e12dc9598f531c035265991910468",
+                "sha256:6524630f71631be2dabe0c541e7675db82651eb998496bbe16bc4f77f0772253",
+                "sha256:76807b4063f0002c8532cfeac47a3068a69561e9c8715efdad3c642eb27c0756",
+                "sha256:7de8fdde0003f4294655aa5d5f0a89c26b9f22c0a58790c38fae1ed392d44a5a",
+                "sha256:889b2cc88b837d86eda1b17008ebeb679d82875022200c6e8e4ce6cf549b7acb",
+                "sha256:92011118955724465fb6853def593cf397b4a1367495e0b59a7e69d40c4eb71d",
+                "sha256:97cf27e51fa078078c649a51d7ade3c92d9e709ba2bfb97493007103c741f1d0",
+                "sha256:9a23f8440561a633204a67fb44617ce2a299beecf3295f0d13c495518908e910",
+                "sha256:a51725a815a6188c662fb66fb32077709a9ca38053f0274640293a14fdd22978",
+                "sha256:a77d3e1163a7770164404607b7ba3967fb49b24782a6ef85d9b5f54126cc39e5",
+                "sha256:adbdce121896fd3a17a77ab0b0b5eedf05a9834a18699db6829a64e1dfccca7f",
+                "sha256:c29e6bd0ec49a44d7690ecb623a8eac5ab8a923bce0bea6293953992edf3a76a",
+                "sha256:c72a6b2f4af1adfe193f7beb91ddf708ff867a3f977ef2ec53c0ffb8283ab9f5",
+                "sha256:d0a2db9d20117bf523dde15858398e7c0858aadca7c0f088ac0d6edd360e9ad2",
+                "sha256:e3ab5d32784e843fc0dd3ab6dcafc67ef806e6b6828dc6af2f689be0eb4d781d",
+                "sha256:e428c4fbfa085f947b536706a2fc349245d7baa8334f0c5723c56a10595f9b95",
+                "sha256:e8d2859428712785e8a8b7d2b3ef0a1d1565892367b32f915c4a4df44d0e64f5",
+                "sha256:eef70b4fc1e872ebddc38cddacc87c19a3709c0e3e5d20bf3954c147b1dd941d",
+                "sha256:f64bb98ac59b3ea3bf74b02f13836eb2e24e48e0ab0145bbda646295769bd780",
+                "sha256:f9006288bcf4895917d02583cf3411f98631275bc67cce355a7f39f8c14338fa"
+            ],
+            "markers": "python_version >= '3.8'",
+            "version": "==1.24.2"
+        },
+        "openpyxl": {
+            "hashes": [
+                "sha256:0ab6d25d01799f97a9464630abacbb34aafecdcaa0ef3cba6d6b3499867d0355",
+                "sha256:e47805627aebcf860edb4edf7987b1309c1b3632f3750538ed962bbcc3bd7449"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==3.0.10"
+        },
+        "opensearch-py": {
+            "hashes": [
+                "sha256:109fe8d2e1e8f419a22358eb901025f51e6ad2f50014c8962e23796b2a23cb67",
+                "sha256:595dcebe42e21cdf945add0b5dbaecccace1a8a5ba65d60314813767b564263c"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3' and python_version < '4'",
+            "version": "==2.2.0"
+        },
+        "packaging": {
+            "hashes": [
+                "sha256:714ac14496c3e68c99c29b00845f7a2b85f3bb6f1078fd9f72fd20f0570002b2",
+                "sha256:b6ad297f8907de0fa2fe1ccbd26fdaf387f5f47c7275fedf8cce89f99446cf97"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==23.0"
+        },
+        "pandas": {
+            "hashes": [
+                "sha256:14e45300521902689a81f3f41386dc86f19b8ba8dd5ac5a3c7010ef8d2932813",
+                "sha256:26d9c71772c7afb9d5046e6e9cf42d83dd147b5cf5bcb9d97252077118543792",
+                "sha256:3749077d86e3a2f0ed51367f30bf5b82e131cc0f14260c4d3e499186fccc4406",
+                "sha256:41179ce559943d83a9b4bbacb736b04c928b095b5f25dd2b7389eda08f46f373",
+                "sha256:478ff646ca42b20376e4ed3fa2e8d7341e8a63105586efe54fa2508ee087f328",
+                "sha256:50869a35cbb0f2e0cd5ec04b191e7b12ed688874bd05dd777c19b28cbea90996",
+                "sha256:565fa34a5434d38e9d250af3c12ff931abaf88050551d9fbcdfafca50d62babf",
+                "sha256:5f2b952406a1588ad4cad5b3f55f520e82e902388a6d5a4a91baa8d38d23c7f6",
+                "sha256:5fbcb19d6fceb9e946b3e23258757c7b225ba450990d9ed63ccceeb8cae609f7",
+                "sha256:6973549c01ca91ec96199e940495219c887ea815b2083722821f1d7abfa2b4dc",
+                "sha256:74a3fd7e5a7ec052f183273dc7b0acd3a863edf7520f5d3a1765c04ffdb3b0b1",
+                "sha256:7a0a56cef15fd1586726dace5616db75ebcfec9179a3a55e78f72c5639fa2a23",
+                "sha256:7cec0bee9f294e5de5bbfc14d0573f65526071029d036b753ee6507d2a21480a",
+                "sha256:87bd9c03da1ac870a6d2c8902a0e1fd4267ca00f13bc494c9e5a9020920e1d51",
+                "sha256:972d8a45395f2a2d26733eb8d0f629b2f90bebe8e8eddbb8829b180c09639572",
+                "sha256:9842b6f4b8479e41968eced654487258ed81df7d1c9b7b870ceea24ed9459b31",
+                "sha256:9f69c4029613de47816b1bb30ff5ac778686688751a5e9c99ad8c7031f6508e5",
+                "sha256:a50d9a4336a9621cab7b8eb3fb11adb82de58f9b91d84c2cd526576b881a0c5a",
+                "sha256:bc4c368f42b551bf72fac35c5128963a171b40dce866fb066540eeaf46faa003",
+                "sha256:c39a8da13cede5adcd3be1182883aea1c925476f4e84b2807a46e2775306305d",
+                "sha256:c3ac844a0fe00bfaeb2c9b51ab1424e5c8744f89860b138434a363b1f620f354",
+                "sha256:c4c00e0b0597c8e4f59e8d461f797e5d70b4d025880516a8261b2817c47759ee",
+                "sha256:c74a62747864ed568f5a82a49a23a8d7fe171d0c69038b38cedf0976831296fa",
+                "sha256:dd05f7783b3274aa206a1af06f0ceed3f9b412cf665b7247eacd83be41cf7bf0",
+                "sha256:dfd681c5dc216037e0b0a2c821f5ed99ba9f03ebcf119c7dac0e9a7b960b9ec9",
+                "sha256:e474390e60ed609cec869b0da796ad94f420bb057d86784191eefc62b65819ae",
+                "sha256:f76d097d12c82a535fda9dfe5e8dd4127952b45fea9b0276cb30cca5ea313fbc"
+            ],
+            "markers": "python_version >= '3.8'",
+            "version": "==1.5.3"
+        },
+        "pg8000": {
+            "hashes": [
+                "sha256:3264e481857752023eb968016d1b55cceedc0261133cf7a37c87623e465b0146",
+                "sha256:76d2aa1757a30bc71e0307dae18c374e336a69123e6b046e206a96611fa2a330"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.29.4"
+        },
+        "pluggy": {
+            "hashes": [
+                "sha256:4224373bacce55f955a878bf9cfa763c1e360858e330072059e10bad68531159",
+                "sha256:74134bbf457f031a36d68416e1509f34bd5ccc019f0bcc952c7b909d06b37bd3"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==1.0.0"
+        },
+        "ply": {
+            "hashes": [
+                "sha256:00c7c1aaa88358b9c765b6d3000c6eec0ba42abca5351b095321aef446081da3",
+                "sha256:096f9b8350b65ebd2fd1346b12452efe5b9607f7482813ffca50c22722a807ce"
+            ],
+            "version": "==3.11"
+        },
+        "progressbar2": {
+            "hashes": [
+                "sha256:1393922fcb64598944ad457569fbeb4b3ac189ef50b5adb9cef3284e87e394ce",
+                "sha256:1a8e201211f99a85df55f720b3b6da7fb5c8cdef56792c4547205be2de5ea606"
+            ],
+            "markers": "python_full_version >= '3.7.0'",
+            "version": "==4.2.0"
+        },
+        "pyarrow": {
+            "hashes": [
+                "sha256:03a10daad957970e914920b793f6a49416699e791f4c827927fd4e4d892a5d16",
+                "sha256:15511ce2f50343f3fd5e9f7c30e4d004da9134e9597e93e9c96c3985928cbe82",
+                "sha256:1dd482ccb07c96188947ad94d7536ab696afde23ad172df8e18944ec79f55055",
+                "sha256:25a5f7c7f36df520b0b7363ba9f51c3070799d4b05d587c60c0adaba57763479",
+                "sha256:3bd201af6e01f475f02be88cf1f6ee9856ab98c11d8bbb6f58347c58cd07be00",
+                "sha256:3fee786259d986f8c046100ced54d63b0c8c9f7cdb7d1bbe07dc69e0f928141c",
+                "sha256:42b7982301a9ccd06e1dd4fabd2e8e5df74b93ce4c6b87b81eb9e2d86dc79871",
+                "sha256:4a18a211ed888f1ac0b0ebcb99e2d9a3e913a481120ee9b1fe33d3fedb945d4e",
+                "sha256:51e58778fcb8829fca37fbfaea7f208d5ce7ea89ea133dd13d8ce745278ee6f0",
+                "sha256:541e7845ce5f27a861eb5b88ee165d931943347eec17b9ff1e308663531c9647",
+                "sha256:65c7f4cc2be195e3db09296d31a654bb6d8786deebcab00f0e2455fd109d7456",
+                "sha256:69b043a3fce064ebd9fbae6abc30e885680296e5bd5e6f7353e6a87966cf2ad7",
+                "sha256:6ea2c54e6b5ecd64e8299d2abb40770fe83a718f5ddc3825ddd5cd28e352cce1",
+                "sha256:78a6ac39cd793582998dac88ab5c1c1dd1e6503df6672f064f33a21937ec1d8d",
+                "sha256:81b87b782a1366279411f7b235deab07c8c016e13f9af9f7c7b0ee564fedcc8f",
+                "sha256:8392b9a1e837230090fe916415ed4c3433b2ddb1a798e3f6438303c70fbabcfc",
+                "sha256:863be6bad6c53797129610930794a3e797cb7d41c0a30e6794a2ac0e42ce41b8",
+                "sha256:8cd86e04a899bef43e25184f4b934584861d787cf7519851a8c031803d45c6d8",
+                "sha256:95c7822eb37663e073da9892f3499fe28e84f3464711a3e555e0c5463fd53a19",
+                "sha256:98c13b2e28a91b0fbf24b483df54a8d7814c074c2623ecef40dce1fa52f6539b",
+                "sha256:ba2b7aa7efb59156b87987a06f5241932914e4d5bbb74a465306b00a6c808849",
+                "sha256:c9c97c8e288847e091dfbcdf8ce51160e638346f51919a9e74fe038b2e8aee62",
+                "sha256:cb06cacc19f3b426681f2f6803cc06ff481e7fe5b3a533b406bc5b2138843d4f",
+                "sha256:ce64bc1da3109ef5ab9e4c60316945a7239c798098a631358e9ab39f6e5529e9",
+                "sha256:d5ef4372559b191cafe7db8932801eee252bfc35e983304e7d60b6954576a071",
+                "sha256:d6f1e1040413651819074ef5b500835c6c42e6c446532a1ddef8bc5054e8dba5",
+                "sha256:deb400df8f19a90b662babceb6dd12daddda6bb357c216e558b207c0770c7654",
+                "sha256:ea132067ec712d1b1116a841db1c95861508862b21eddbcafefbce8e4b96b867",
+                "sha256:ece333706a94c1221ced8b299042f85fd88b5db802d71be70024433ddf3aecab",
+                "sha256:edad25522ad509e534400d6ab98cf1872d30c31bc5e947712bfd57def7af15bb"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==8.0.0"
+        },
+        "pycodestyle": {
+            "hashes": [
+                "sha256:2c9607871d58c76354b697b42f5d57e1ada7d261c261efac224b664affdc5785",
+                "sha256:d1735fc58b418fd7c5f658d28d943854f8a849b01a5d0a1e6f3f3fdd0166804b"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==2.9.1"
+        },
+        "pycparser": {
+            "hashes": [
+                "sha256:8ee45429555515e1f6b185e78100aea234072576aa43ab53aefcae078162fca9",
+                "sha256:e644fdec12f7872f86c58ff790da456218b10f863970249516d60a5eaca77206"
+            ],
+            "version": "==2.21"
+        },
+        "pyflakes": {
+            "hashes": [
+                "sha256:4579f67d887f804e67edb544428f264b7b24f435b263c4614f384135cea553d2",
+                "sha256:491feb020dca48ccc562a8c0cbe8df07ee13078df59813b83959cbdada312ea3"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==2.5.0"
+        },
+        "pymysql": {
+            "hashes": [
+                "sha256:41fc3a0c5013d5f039639442321185532e3e2c8924687abe6537de157d403641",
+                "sha256:816927a350f38d56072aeca5dfb10221fe1dc653745853d30a216637f5d7ad36"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==1.0.2"
+        },
+        "pyparsing": {
+            "hashes": [
+                "sha256:2b020ecf7d21b687f219b71ecad3631f644a47f01403fa1d1036b0c6416d70fb",
+                "sha256:5026bae9a10eeaefb61dab2f09052b9f4307d44aee4eda64b309723d8d206bbc"
+            ],
+            "index": "pypi",
+            "version": "==3.0.9"
+        },
+        "pytest": {
+            "hashes": [
+                "sha256:130328f552dcfac0b1cec75c12e3f005619dc5f874f0a06e8ff7263f0ee6225e",
+                "sha256:c99ab0c73aceb050f68929bc93af19ab6db0558791c6a0715723abe9d0ade9d4"
+            ],
+            "index": "pypi",
+            "version": "==7.2.2"
+        },
+        "python-dateutil": {
+            "hashes": [
+                "sha256:0123cacc1627ae19ddf3c27a5de5bd67ee4586fbdd6440d9748f8abb483d3e86",
+                "sha256:961d03dc3453ebbc59dbdea9e4e11c5651520a876d0f4db161e8674aae935da9"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3'",
+            "version": "==2.8.2"
+        },
+        "python-utils": {
+            "hashes": [
+                "sha256:68198854fc276bc4b2403b261703c218e01ef564dcb072a7096ed9ea7aa5130c",
+                "sha256:8bfefc3430f1c48408fa0e5958eee51d39840a5a987c2181a579e99ab6fe5ca6"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==3.5.2"
+        },
+        "pytz": {
+            "hashes": [
+                "sha256:01a0681c4b9684a28304615eba55d1ab31ae00bf68ec157ec3708a8182dbbcd0",
+                "sha256:78f4f37d8198e0627c5f1143240bb0206b8691d8d7ac6d78fee88b78733f8c4a"
+            ],
+            "version": "==2022.7.1"
+        },
+        "pyyaml": {
+            "hashes": [
+                "sha256:01b45c0191e6d66c470b6cf1b9531a771a83c1c4208272ead47a3ae4f2f603bf",
+                "sha256:0283c35a6a9fbf047493e3a0ce8d79ef5030852c51e9d911a27badfde0605293",
+                "sha256:055d937d65826939cb044fc8c9b08889e8c743fdc6a32b33e2390f66013e449b",
+                "sha256:07751360502caac1c067a8132d150cf3d61339af5691fe9e87803040dbc5db57",
+                "sha256:0b4624f379dab24d3725ffde76559cff63d9ec94e1736b556dacdfebe5ab6d4b",
+                "sha256:0ce82d761c532fe4ec3f87fc45688bdd3a4c1dc5e0b4a19814b9009a29baefd4",
+                "sha256:1e4747bc279b4f613a09eb64bba2ba602d8a6664c6ce6396a4d0cd413a50ce07",
+                "sha256:213c60cd50106436cc818accf5baa1aba61c0189ff610f64f4a3e8c6726218ba",
+                "sha256:231710d57adfd809ef5d34183b8ed1eeae3f76459c18fb4a0b373ad56bedcdd9",
+                "sha256:277a0ef2981ca40581a47093e9e2d13b3f1fbbeffae064c1d21bfceba2030287",
+                "sha256:2cd5df3de48857ed0544b34e2d40e9fac445930039f3cfe4bcc592a1f836d513",
+                "sha256:40527857252b61eacd1d9af500c3337ba8deb8fc298940291486c465c8b46ec0",
+                "sha256:432557aa2c09802be39460360ddffd48156e30721f5e8d917f01d31694216782",
+                "sha256:473f9edb243cb1935ab5a084eb238d842fb8f404ed2193a915d1784b5a6b5fc0",
+                "sha256:48c346915c114f5fdb3ead70312bd042a953a8ce5c7106d5bfb1a5254e47da92",
+                "sha256:50602afada6d6cbfad699b0c7bb50d5ccffa7e46a3d738092afddc1f9758427f",
+                "sha256:68fb519c14306fec9720a2a5b45bc9f0c8d1b9c72adf45c37baedfcd949c35a2",
+                "sha256:77f396e6ef4c73fdc33a9157446466f1cff553d979bd00ecb64385760c6babdc",
+                "sha256:81957921f441d50af23654aa6c5e5eaf9b06aba7f0a19c18a538dc7ef291c5a1",
+                "sha256:819b3830a1543db06c4d4b865e70ded25be52a2e0631ccd2f6a47a2822f2fd7c",
+                "sha256:897b80890765f037df3403d22bab41627ca8811ae55e9a722fd0392850ec4d86",
+                "sha256:98c4d36e99714e55cfbaaee6dd5badbc9a1ec339ebfc3b1f52e293aee6bb71a4",
+                "sha256:9df7ed3b3d2e0ecfe09e14741b857df43adb5a3ddadc919a2d94fbdf78fea53c",
+                "sha256:9fa600030013c4de8165339db93d182b9431076eb98eb40ee068700c9c813e34",
+                "sha256:a80a78046a72361de73f8f395f1f1e49f956c6be882eed58505a15f3e430962b",
+                "sha256:afa17f5bc4d1b10afd4466fd3a44dc0e245382deca5b3c353d8b757f9e3ecb8d",
+                "sha256:b3d267842bf12586ba6c734f89d1f5b871df0273157918b0ccefa29deb05c21c",
+                "sha256:b5b9eccad747aabaaffbc6064800670f0c297e52c12754eb1d976c57e4f74dcb",
+                "sha256:bfaef573a63ba8923503d27530362590ff4f576c626d86a9fed95822a8255fd7",
+                "sha256:c5687b8d43cf58545ade1fe3e055f70eac7a5a1a0bf42824308d868289a95737",
+                "sha256:cba8c411ef271aa037d7357a2bc8f9ee8b58b9965831d9e51baf703280dc73d3",
+                "sha256:d15a181d1ecd0d4270dc32edb46f7cb7733c7c508857278d3d378d14d606db2d",
+                "sha256:d4b0ba9512519522b118090257be113b9468d804b19d63c71dbcf4a48fa32358",
+                "sha256:d4db7c7aef085872ef65a8fd7d6d09a14ae91f691dec3e87ee5ee0539d516f53",
+                "sha256:d4eccecf9adf6fbcc6861a38015c2a64f38b9d94838ac1810a9023a0609e1b78",
+                "sha256:d67d839ede4ed1b28a4e8909735fc992a923cdb84e618544973d7dfc71540803",
+                "sha256:daf496c58a8c52083df09b80c860005194014c3698698d1a57cbcfa182142a3a",
+                "sha256:dbad0e9d368bb989f4515da330b88a057617d16b6a8245084f1b05400f24609f",
+                "sha256:e61ceaab6f49fb8bdfaa0f92c4b57bcfbea54c09277b1b4f7ac376bfb7a7c174",
+                "sha256:f84fbc98b019fef2ee9a1cb3ce93e3187a6df0b2538a651bfb890254ba9f90b5"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==6.0"
+        },
+        "redshift-connector": {
+            "hashes": [
+                "sha256:8f5ca07f2bec4a97e7a601ac7f0de9b47495298973c8e4d7f219f995b5682e23"
+            ],
+            "markers": "python_version >= '3.6'",
+            "version": "==2.0.910"
+        },
+        "requests": {
+            "hashes": [
+                "sha256:64299f4909223da747622c030b781c0d7811e359c37124b4bd368fb8c6518baa",
+                "sha256:98b1b2782e3c6c4904938b84c0eb932721069dfdb9134313beff7c83c2df24bf"
+            ],
+            "markers": "python_version >= '3.7' and python_version < '4'",
+            "version": "==2.28.2"
+        },
+        "requests-aws4auth": {
+            "hashes": [
+                "sha256:14518a2388f3fdaab10c64b23e0836046f47bfbc0b39b153d60b092cb47698b6",
+                "sha256:66bb1d346d8b5fc8fb08a0eb29640e961756dec80732748813525bfe90912610"
+            ],
+            "markers": "python_version >= '3.3'",
+            "version": "==1.2.2"
+        },
+        "responses": {
+            "hashes": [
+                "sha256:8a3a5915713483bf353b6f4079ba8b2a29029d1d1090a503c70b0dc5d9d0c7bd",
+                "sha256:c4d9aa9fc888188f0c673eff79a8dadbe2e75b7fe879dc80a221a06e0a68138f"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==0.23.1"
+        },
+        "s3transfer": {
+            "hashes": [
+                "sha256:06176b74f3a15f61f1b4f25a1fc29a4429040b7647133a463da8fa5bd28d5ecd",
+                "sha256:2ed07d3866f523cc561bf4a00fc5535827981b117dd7876f036b0c1aca42c947"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==0.6.0"
+        },
+        "scramp": {
+            "hashes": [
+                "sha256:b142312df7c2977241d951318b7ee923d6b7a4f75ba0f05b621ece1ed616faa3",
+                "sha256:b7022a140040f33cf863ab2657917ed05287a807b917950489b89b9f685d59bc"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.4.4"
+        },
+        "setuptools": {
+            "hashes": [
+                "sha256:16ccf598aab3b506593c17378473978908a2734d7336755a8769b480906bec1c",
+                "sha256:b440ee5f7e607bb8c9de15259dba2583dd41a38879a7abc1d43a71c59524da48"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==67.2.0"
+        },
+        "six": {
+            "hashes": [
+                "sha256:1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926",
+                "sha256:8abb2f1d86890a2dfb989f9a77cfcfd3e47c2a354b01111771326f8aa26e0254"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3'",
+            "version": "==1.16.0"
+        },
+        "soupsieve": {
+            "hashes": [
+                "sha256:49e5368c2cda80ee7e84da9dbe3e110b70a4575f196efb74e51b94549d921955",
+                "sha256:e28dba9ca6c7c00173e34e4ba57448f0688bb681b7c5e8bf4971daafc093d69a"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==2.4"
+        },
+        "toml": {
+            "hashes": [
+                "sha256:806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b",
+                "sha256:b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f"
+            ],
+            "markers": "python_version >= '2.6' and python_version not in '3.0, 3.1, 3.2, 3.3'",
+            "version": "==0.10.2"
+        },
+        "tomli": {
+            "hashes": [
+                "sha256:939de3e7a6161af0c887ef91b7d41a53e7c5a1ca976325f429cb46ea9bc30ecc",
+                "sha256:de526c12914f0c550d15924c62d72abc48d6fe7364aa87328337a31007fe8a4f"
+            ],
+            "markers": "python_version < '3.11'",
+            "version": "==2.0.1"
+        },
+        "types-awscrt": {
+            "hashes": [
+                "sha256:5c3eb0c18955436eb872b55295c5fce4f80bcd9b7db9e4218ffdff98f920994f",
+                "sha256:8f3ef1d6d31e0695824910b9c8eba9e2ead8a5cf8e07d0df378d6fa36c78a9c4"
+            ],
+            "markers": "python_version >= '3.7' and python_version < '4.0'",
+            "version": "==0.16.11"
+        },
+        "types-pyyaml": {
+            "hashes": [
+                "sha256:19304869a89d49af00be681e7b267414df213f4eb89634c4495fa62e8f942b9f",
+                "sha256:5314a4b2580999b2ea06b2e5f9a7763d860d6e09cdf21c0e9561daa9cbd60178"
+            ],
+            "version": "==6.0.12.8"
+        },
+        "types-s3transfer": {
+            "hashes": [
+                "sha256:2cf1e07cf4d1a5a2a68d89c654f45d9c3b678d39f7fe03a6f36903b6dbd3bcbc",
+                "sha256:cfcbee11c16d60af3feb3dbffea3a85b32129235b562912dece310a45ae83a2c"
+            ],
+            "markers": "python_version >= '3.7' and python_version < '4.0'",
+            "version": "==0.6.0.post5"
+        },
+        "types-toml": {
+            "hashes": [
+                "sha256:a2286a053aea6ab6ff814659272b1d4a05d86a1dd52b807a87b23511993b46c5",
+                "sha256:f37244eff4cd7eace9cb70d0bac54d3eba77973aa4ef26c271ac3d1c6503a48e"
+            ],
+            "version": "==0.10.8.3"
+        },
+        "typing-extensions": {
+            "hashes": [
+                "sha256:5cb5f4a79139d699607b3ef622a1dedafa84e115ab0024e0d9c044a9479ca7cb",
+                "sha256:fb33085c39dd998ac16d1431ebc293a8b3eedd00fd4a32de0ff79002c19511b4"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==4.5.0"
+        },
+        "urllib3": {
+            "hashes": [
+                "sha256:8a388717b9476f934a21484e8c8e61875ab60644d29b9b39e11e4b9dc1c6b305",
+                "sha256:aa751d169e23c7479ce47a0cb0da579e3ede798f994f5816a74e4f4500dcea42"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4, 3.5'",
+            "version": "==1.26.15"
+        },
+        "werkzeug": {
+            "hashes": [
+                "sha256:2e1ccc9417d4da358b9de6f174e3ac094391ea1d4fbef2d667865d819dfd0afe",
+                "sha256:56433961bc1f12533306c624f3be5e744389ac61d722175d543e1751285da612"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==2.2.3"
+        },
+        "wrapt": {
+            "hashes": [
+                "sha256:02fce1852f755f44f95af51f69d22e45080102e9d00258053b79367d07af39c0",
+                "sha256:077ff0d1f9d9e4ce6476c1a924a3332452c1406e59d90a2cf24aeb29eeac9420",
+                "sha256:078e2a1a86544e644a68422f881c48b84fef6d18f8c7a957ffd3f2e0a74a0d4a",
+                "sha256:0970ddb69bba00670e58955f8019bec4a42d1785db3faa043c33d81de2bf843c",
+                "sha256:1286eb30261894e4c70d124d44b7fd07825340869945c79d05bda53a40caa079",
+                "sha256:21f6d9a0d5b3a207cdf7acf8e58d7d13d463e639f0c7e01d82cdb671e6cb7923",
+                "sha256:230ae493696a371f1dbffaad3dafbb742a4d27a0afd2b1aecebe52b740167e7f",
+                "sha256:26458da5653aa5b3d8dc8b24192f574a58984c749401f98fff994d41d3f08da1",
+                "sha256:2cf56d0e237280baed46f0b5316661da892565ff58309d4d2ed7dba763d984b8",
+                "sha256:2e51de54d4fb8fb50d6ee8327f9828306a959ae394d3e01a1ba8b2f937747d86",
+                "sha256:2fbfbca668dd15b744418265a9607baa970c347eefd0db6a518aaf0cfbd153c0",
+                "sha256:38adf7198f8f154502883242f9fe7333ab05a5b02de7d83aa2d88ea621f13364",
+                "sha256:3a8564f283394634a7a7054b7983e47dbf39c07712d7b177b37e03f2467a024e",
+                "sha256:3abbe948c3cbde2689370a262a8d04e32ec2dd4f27103669a45c6929bcdbfe7c",
+                "sha256:3bbe623731d03b186b3d6b0d6f51865bf598587c38d6f7b0be2e27414f7f214e",
+                "sha256:40737a081d7497efea35ab9304b829b857f21558acfc7b3272f908d33b0d9d4c",
+                "sha256:41d07d029dd4157ae27beab04d22b8e261eddfc6ecd64ff7000b10dc8b3a5727",
+                "sha256:46ed616d5fb42f98630ed70c3529541408166c22cdfd4540b88d5f21006b0eff",
+                "sha256:493d389a2b63c88ad56cdc35d0fa5752daac56ca755805b1b0c530f785767d5e",
+                "sha256:4ff0d20f2e670800d3ed2b220d40984162089a6e2c9646fdb09b85e6f9a8fc29",
+                "sha256:54accd4b8bc202966bafafd16e69da9d5640ff92389d33d28555c5fd4f25ccb7",
+                "sha256:56374914b132c702aa9aa9959c550004b8847148f95e1b824772d453ac204a72",
+                "sha256:578383d740457fa790fdf85e6d346fda1416a40549fe8db08e5e9bd281c6a475",
+                "sha256:58d7a75d731e8c63614222bcb21dd992b4ab01a399f1f09dd82af17bbfc2368a",
+                "sha256:5c5aa28df055697d7c37d2099a7bc09f559d5053c3349b1ad0c39000e611d317",
+                "sha256:5fc8e02f5984a55d2c653f5fea93531e9836abbd84342c1d1e17abc4a15084c2",
+                "sha256:63424c681923b9f3bfbc5e3205aafe790904053d42ddcc08542181a30a7a51bd",
+                "sha256:64b1df0f83706b4ef4cfb4fb0e4c2669100fd7ecacfb59e091fad300d4e04640",
+                "sha256:74934ebd71950e3db69960a7da29204f89624dde411afbfb3b4858c1409b1e98",
+                "sha256:75669d77bb2c071333417617a235324a1618dba66f82a750362eccbe5b61d248",
+                "sha256:75760a47c06b5974aa5e01949bf7e66d2af4d08cb8c1d6516af5e39595397f5e",
+                "sha256:76407ab327158c510f44ded207e2f76b657303e17cb7a572ffe2f5a8a48aa04d",
+                "sha256:76e9c727a874b4856d11a32fb0b389afc61ce8aaf281ada613713ddeadd1cfec",
+                "sha256:77d4c1b881076c3ba173484dfa53d3582c1c8ff1f914c6461ab70c8428b796c1",
+                "sha256:780c82a41dc493b62fc5884fb1d3a3b81106642c5c5c78d6a0d4cbe96d62ba7e",
+                "sha256:7dc0713bf81287a00516ef43137273b23ee414fe41a3c14be10dd95ed98a2df9",
+                "sha256:7eebcdbe3677e58dd4c0e03b4f2cfa346ed4049687d839adad68cc38bb559c92",
+                "sha256:896689fddba4f23ef7c718279e42f8834041a21342d95e56922e1c10c0cc7afb",
+                "sha256:96177eb5645b1c6985f5c11d03fc2dbda9ad24ec0f3a46dcce91445747e15094",
+                "sha256:96e25c8603a155559231c19c0349245eeb4ac0096fe3c1d0be5c47e075bd4f46",
+                "sha256:9d37ac69edc5614b90516807de32d08cb8e7b12260a285ee330955604ed9dd29",
+                "sha256:9ed6aa0726b9b60911f4aed8ec5b8dd7bf3491476015819f56473ffaef8959bd",
+                "sha256:a487f72a25904e2b4bbc0817ce7a8de94363bd7e79890510174da9d901c38705",
+                "sha256:a4cbb9ff5795cd66f0066bdf5947f170f5d63a9274f99bdbca02fd973adcf2a8",
+                "sha256:a74d56552ddbde46c246b5b89199cb3fd182f9c346c784e1a93e4dc3f5ec9975",
+                "sha256:a89ce3fd220ff144bd9d54da333ec0de0399b52c9ac3d2ce34b569cf1a5748fb",
+                "sha256:abd52a09d03adf9c763d706df707c343293d5d106aea53483e0ec8d9e310ad5e",
+                "sha256:abd8f36c99512755b8456047b7be10372fca271bf1467a1caa88db991e7c421b",
+                "sha256:af5bd9ccb188f6a5fdda9f1f09d9f4c86cc8a539bd48a0bfdc97723970348418",
+                "sha256:b02f21c1e2074943312d03d243ac4388319f2456576b2c6023041c4d57cd7019",
+                "sha256:b06fa97478a5f478fb05e1980980a7cdf2712015493b44d0c87606c1513ed5b1",
+                "sha256:b0724f05c396b0a4c36a3226c31648385deb6a65d8992644c12a4963c70326ba",
+                "sha256:b130fe77361d6771ecf5a219d8e0817d61b236b7d8b37cc045172e574ed219e6",
+                "sha256:b56d5519e470d3f2fe4aa7585f0632b060d532d0696c5bdfb5e8319e1d0f69a2",
+                "sha256:b67b819628e3b748fd3c2192c15fb951f549d0f47c0449af0764d7647302fda3",
+                "sha256:ba1711cda2d30634a7e452fc79eabcadaffedf241ff206db2ee93dd2c89a60e7",
+                "sha256:bbeccb1aa40ab88cd29e6c7d8585582c99548f55f9b2581dfc5ba68c59a85752",
+                "sha256:bd84395aab8e4d36263cd1b9308cd504f6cf713b7d6d3ce25ea55670baec5416",
+                "sha256:c99f4309f5145b93eca6e35ac1a988f0dc0a7ccf9ccdcd78d3c0adf57224e62f",
+                "sha256:ca1cccf838cd28d5a0883b342474c630ac48cac5df0ee6eacc9c7290f76b11c1",
+                "sha256:cd525e0e52a5ff16653a3fc9e3dd827981917d34996600bbc34c05d048ca35cc",
+                "sha256:cdb4f085756c96a3af04e6eca7f08b1345e94b53af8921b25c72f096e704e145",
+                "sha256:ce42618f67741d4697684e501ef02f29e758a123aa2d669e2d964ff734ee00ee",
+                "sha256:d06730c6aed78cee4126234cf2d071e01b44b915e725a6cb439a879ec9754a3a",
+                "sha256:d5fe3e099cf07d0fb5a1e23d399e5d4d1ca3e6dfcbe5c8570ccff3e9208274f7",
+                "sha256:d6bcbfc99f55655c3d93feb7ef3800bd5bbe963a755687cbf1f490a71fb7794b",
+                "sha256:d787272ed958a05b2c86311d3a4135d3c2aeea4fc655705f074130aa57d71653",
+                "sha256:e169e957c33576f47e21864cf3fc9ff47c223a4ebca8960079b8bd36cb014fd0",
+                "sha256:e20076a211cd6f9b44a6be58f7eeafa7ab5720eb796975d0c03f05b47d89eb90",
+                "sha256:e826aadda3cae59295b95343db8f3d965fb31059da7de01ee8d1c40a60398b29",
+                "sha256:eef4d64c650f33347c1f9266fa5ae001440b232ad9b98f1f43dfe7a79435c0a6",
+                "sha256:f2e69b3ed24544b0d3dbe2c5c0ba5153ce50dcebb576fdc4696d52aa22db6034",
+                "sha256:f87ec75864c37c4c6cb908d282e1969e79763e0d9becdfe9fe5473b7bb1e5f09",
+                "sha256:fbec11614dba0424ca72f4e8ba3c420dba07b4a7c206c8c8e4e73f2e98f4c559",
+                "sha256:fd69666217b62fa5d7c6aa88e507493a34dec4fa20c5bd925e4bc12fce586639"
+            ],
+            "markers": "python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'",
+            "version": "==1.15.0"
+        },
+        "xmltodict": {
+            "hashes": [
+                "sha256:341595a488e3e01a85a9d8911d8912fd922ede5fecc4dce437eb4b6c8d037e56",
+                "sha256:aa89e8fd76320154a40d19a0df04a4695fb9dc5ba977cbb68ab3e4eb225e7852"
+            ],
+            "markers": "python_version >= '3.4'",
+            "version": "==0.13.0"
+        },
+        "yarl": {
+            "hashes": [
+                "sha256:009a028127e0a1755c38b03244c0bea9d5565630db9c4cf9572496e947137a87",
+                "sha256:0414fd91ce0b763d4eadb4456795b307a71524dbacd015c657bb2a39db2eab89",
+                "sha256:0978f29222e649c351b173da2b9b4665ad1feb8d1daa9d971eb90df08702668a",
+                "sha256:0ef8fb25e52663a1c85d608f6dd72e19bd390e2ecaf29c17fb08f730226e3a08",
+                "sha256:10b08293cda921157f1e7c2790999d903b3fd28cd5c208cf8826b3b508026996",
+                "sha256:1684a9bd9077e922300ecd48003ddae7a7474e0412bea38d4631443a91d61077",
+                "sha256:1b372aad2b5f81db66ee7ec085cbad72c4da660d994e8e590c997e9b01e44901",
+                "sha256:1e21fb44e1eff06dd6ef971d4bdc611807d6bd3691223d9c01a18cec3677939e",
+                "sha256:2305517e332a862ef75be8fad3606ea10108662bc6fe08509d5ca99503ac2aee",
+                "sha256:24ad1d10c9db1953291f56b5fe76203977f1ed05f82d09ec97acb623a7976574",
+                "sha256:272b4f1599f1b621bf2aabe4e5b54f39a933971f4e7c9aa311d6d7dc06965165",
+                "sha256:2a1fca9588f360036242f379bfea2b8b44cae2721859b1c56d033adfd5893634",
+                "sha256:2b4fa2606adf392051d990c3b3877d768771adc3faf2e117b9de7eb977741229",
+                "sha256:3150078118f62371375e1e69b13b48288e44f6691c1069340081c3fd12c94d5b",
+                "sha256:326dd1d3caf910cd26a26ccbfb84c03b608ba32499b5d6eeb09252c920bcbe4f",
+                "sha256:34c09b43bd538bf6c4b891ecce94b6fa4f1f10663a8d4ca589a079a5018f6ed7",
+                "sha256:388a45dc77198b2460eac0aca1efd6a7c09e976ee768b0d5109173e521a19daf",
+                "sha256:3adeef150d528ded2a8e734ebf9ae2e658f4c49bf413f5f157a470e17a4a2e89",
+                "sha256:3edac5d74bb3209c418805bda77f973117836e1de7c000e9755e572c1f7850d0",
+                "sha256:3f6b4aca43b602ba0f1459de647af954769919c4714706be36af670a5f44c9c1",
+                "sha256:3fc056e35fa6fba63248d93ff6e672c096f95f7836938241ebc8260e062832fe",
+                "sha256:418857f837347e8aaef682679f41e36c24250097f9e2f315d39bae3a99a34cbf",
+                "sha256:42430ff511571940d51e75cf42f1e4dbdded477e71c1b7a17f4da76c1da8ea76",
+                "sha256:44ceac0450e648de86da8e42674f9b7077d763ea80c8ceb9d1c3e41f0f0a9951",
+                "sha256:47d49ac96156f0928f002e2424299b2c91d9db73e08c4cd6742923a086f1c863",
+                "sha256:48dd18adcf98ea9cd721a25313aef49d70d413a999d7d89df44f469edfb38a06",
+                "sha256:49d43402c6e3013ad0978602bf6bf5328535c48d192304b91b97a3c6790b1562",
+                "sha256:4d04acba75c72e6eb90745447d69f84e6c9056390f7a9724605ca9c56b4afcc6",
+                "sha256:57a7c87927a468e5a1dc60c17caf9597161d66457a34273ab1760219953f7f4c",
+                "sha256:58a3c13d1c3005dbbac5c9f0d3210b60220a65a999b1833aa46bd6677c69b08e",
+                "sha256:5df5e3d04101c1e5c3b1d69710b0574171cc02fddc4b23d1b2813e75f35a30b1",
+                "sha256:63243b21c6e28ec2375f932a10ce7eda65139b5b854c0f6b82ed945ba526bff3",
+                "sha256:64dd68a92cab699a233641f5929a40f02a4ede8c009068ca8aa1fe87b8c20ae3",
+                "sha256:6604711362f2dbf7160df21c416f81fac0de6dbcf0b5445a2ef25478ecc4c778",
+                "sha256:6c4fcfa71e2c6a3cb568cf81aadc12768b9995323186a10827beccf5fa23d4f8",
+                "sha256:6d88056a04860a98341a0cf53e950e3ac9f4e51d1b6f61a53b0609df342cc8b2",
+                "sha256:705227dccbe96ab02c7cb2c43e1228e2826e7ead880bb19ec94ef279e9555b5b",
+                "sha256:728be34f70a190566d20aa13dc1f01dc44b6aa74580e10a3fb159691bc76909d",
+                "sha256:74dece2bfc60f0f70907c34b857ee98f2c6dd0f75185db133770cd67300d505f",
+                "sha256:75c16b2a900b3536dfc7014905a128a2bea8fb01f9ee26d2d7d8db0a08e7cb2c",
+                "sha256:77e913b846a6b9c5f767b14dc1e759e5aff05502fe73079f6f4176359d832581",
+                "sha256:7a66c506ec67eb3159eea5096acd05f5e788ceec7b96087d30c7d2865a243918",
+                "sha256:8c46d3d89902c393a1d1e243ac847e0442d0196bbd81aecc94fcebbc2fd5857c",
+                "sha256:93202666046d9edadfe9f2e7bf5e0782ea0d497b6d63da322e541665d65a044e",
+                "sha256:97209cc91189b48e7cfe777237c04af8e7cc51eb369004e061809bcdf4e55220",
+                "sha256:a48f4f7fea9a51098b02209d90297ac324241bf37ff6be6d2b0149ab2bd51b37",
+                "sha256:a783cd344113cb88c5ff7ca32f1f16532a6f2142185147822187913eb989f739",
+                "sha256:ae0eec05ab49e91a78700761777f284c2df119376e391db42c38ab46fd662b77",
+                "sha256:ae4d7ff1049f36accde9e1ef7301912a751e5bae0a9d142459646114c70ecba6",
+                "sha256:b05df9ea7496df11b710081bd90ecc3a3db6adb4fee36f6a411e7bc91a18aa42",
+                "sha256:baf211dcad448a87a0d9047dc8282d7de59473ade7d7fdf22150b1d23859f946",
+                "sha256:bb81f753c815f6b8e2ddd2eef3c855cf7da193b82396ac013c661aaa6cc6b0a5",
+                "sha256:bcd7bb1e5c45274af9a1dd7494d3c52b2be5e6bd8d7e49c612705fd45420b12d",
+                "sha256:bf071f797aec5b96abfc735ab97da9fd8f8768b43ce2abd85356a3127909d146",
+                "sha256:c15163b6125db87c8f53c98baa5e785782078fbd2dbeaa04c6141935eb6dab7a",
+                "sha256:cb6d48d80a41f68de41212f3dfd1a9d9898d7841c8f7ce6696cf2fd9cb57ef83",
+                "sha256:ceff9722e0df2e0a9e8a79c610842004fa54e5b309fe6d218e47cd52f791d7ef",
+                "sha256:cfa2bbca929aa742b5084fd4663dd4b87c191c844326fcb21c3afd2d11497f80",
+                "sha256:d617c241c8c3ad5c4e78a08429fa49e4b04bedfc507b34b4d8dceb83b4af3588",
+                "sha256:d881d152ae0007809c2c02e22aa534e702f12071e6b285e90945aa3c376463c5",
+                "sha256:da65c3f263729e47351261351b8679c6429151ef9649bba08ef2528ff2c423b2",
+                "sha256:de986979bbd87272fe557e0a8fcb66fd40ae2ddfe28a8b1ce4eae22681728fef",
+                "sha256:df60a94d332158b444301c7f569659c926168e4d4aad2cfbf4bce0e8fb8be826",
+                "sha256:dfef7350ee369197106805e193d420b75467b6cceac646ea5ed3049fcc950a05",
+                "sha256:e59399dda559688461762800d7fb34d9e8a6a7444fd76ec33220a926c8be1516",
+                "sha256:e6f3515aafe0209dd17fb9bdd3b4e892963370b3de781f53e1746a521fb39fc0",
+                "sha256:e7fd20d6576c10306dea2d6a5765f46f0ac5d6f53436217913e952d19237efc4",
+                "sha256:ebb78745273e51b9832ef90c0898501006670d6e059f2cdb0e999494eb1450c2",
+                "sha256:efff27bd8cbe1f9bd127e7894942ccc20c857aa8b5a0327874f30201e5ce83d0",
+                "sha256:f37db05c6051eff17bc832914fe46869f8849de5b92dc4a3466cd63095d23dfd",
+                "sha256:f8ca8ad414c85bbc50f49c0a106f951613dfa5f948ab69c10ce9b128d368baf8",
+                "sha256:fb742dcdd5eec9f26b61224c23baea46c9055cf16f62475e11b9b15dfd5c117b",
+                "sha256:fc77086ce244453e074e445104f0ecb27530d6fd3a46698e33f6c38951d5a0f1",
+                "sha256:ff205b58dc2929191f68162633d5e10e8044398d7a45265f90a0f1d51f85f72c"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==1.8.2"
+        }
+    }
+}
